@@ -1,0 +1,251 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generation Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.6.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "production"
+      ]
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "slot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ledger_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "brief_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "pathway": {
+      "enum": [
+        "authentic_educational",
+        "authentic_general",
+        "original_authored",
+        "programmatic"
+      ]
+    },
+    "role": {
+      "enum": [
+        "direct_instruction",
+        "worked_application",
+        "controlled_application",
+        "contextual_reading",
+        "reinforcement",
+        "integration"
+      ]
+    },
+    "profile": {
+      "enum": [
+        "formal_oracle",
+        "reference_check",
+        "bounded_rubric",
+        "hybrid_composition",
+        "authentic_reading_review"
+      ]
+    },
+    "competency_contract_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "id",
+          "revision"
+        ]
+      }
+    },
+    "allowed_prior_competencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "approved_source_item_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "reference_evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "rights_decision_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "world_projection_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reserved_routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "group_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "route_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "group_id",
+          "route_id"
+        ]
+      }
+    },
+    "role_brief": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stage_brief": {
+      "type": "string",
+      "minLength": 1
+    },
+    "variation_axis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parameter_constraints": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exclusions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "expected_token_envelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "min": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "min",
+        "target",
+        "max"
+      ]
+    },
+    "generator_recipe_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "oracle_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "prompt_or_template_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "runtime_config": {
+      "type": "string",
+      "minLength": 1
+    },
+    "max_semantic_attempts": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "authorized_cost_usd": {
+      "type": "number",
+      "minimum": 0
+    },
+    "assessment_access": {
+      "const": "denied"
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "contract_id",
+    "revision",
+    "slot_id",
+    "ledger_sha256",
+    "brief_sha256",
+    "pathway",
+    "role",
+    "profile",
+    "competency_contract_refs",
+    "allowed_prior_competencies",
+    "approved_source_item_ids",
+    "reference_evidence_ids",
+    "rights_decision_ids",
+    "world_projection_id",
+    "reserved_routes",
+    "role_brief",
+    "stage_brief",
+    "variation_axis",
+    "parameter_constraints",
+    "exclusions",
+    "expected_token_envelope",
+    "generator_recipe_id",
+    "oracle_id",
+    "prompt_or_template_sha256",
+    "runtime_config",
+    "max_semantic_attempts",
+    "authorized_cost_usd",
+    "assessment_access"
+  ]
+}

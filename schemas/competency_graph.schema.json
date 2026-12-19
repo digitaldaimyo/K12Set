@@ -1,0 +1,384 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Proposed competency graph interchange format (P1)",
+  "description": "Planning draft: schema checks local shape; graph and pedagogical checks are separate.",
+  "$defs": {
+    "domain": {
+      "type": "object",
+      "required": [
+        "id",
+        "title"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^domain\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "family": {
+      "type": "object",
+      "required": [
+        "id",
+        "domain_id",
+        "title"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^family\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "domain_id": {
+          "type": "string",
+          "pattern": "^domain\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "concept": {
+      "type": "object",
+      "required": [
+        "id",
+        "domain_id",
+        "title",
+        "definition"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^concept\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "domain_id": {
+          "type": "string",
+          "pattern": "^domain\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "definition": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "competency": {
+      "type": "object",
+      "required": [
+        "id",
+        "revision",
+        "title",
+        "primary_family_id",
+        "additional_domain_ids",
+        "introduction_grade",
+        "type",
+        "concept_ids",
+        "outcome",
+        "conditions",
+        "evidence",
+        "exclusions",
+        "assessment_plan",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "primary_family_id": {
+          "type": "string",
+          "pattern": "^family\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "additional_domain_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^domain\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "introduction_grade": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 12
+        },
+        "type": {
+          "enum": [
+            "declarative",
+            "procedural",
+            "relational",
+            "interpretive",
+            "expressive",
+            "compositional"
+          ]
+        },
+        "concept_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^concept\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "outcome": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conditions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "exclusions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        },
+        "assessment_plan": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "reviewed",
+            "deprecated"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "route": {
+      "type": "object",
+      "required": [
+        "id",
+        "all_of"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "all_of": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "group": {
+      "type": "object",
+      "required": [
+        "id",
+        "rationale",
+        "routes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "routes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/route"
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "requirement": {
+      "type": "object",
+      "required": [
+        "target_id",
+        "groups"
+      ],
+      "properties": {
+        "target_id": {
+          "type": "string",
+          "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/group"
+          },
+          "minItems": 1,
+          "uniqueItems": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "support": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "target_id",
+        "rationale"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "target_id": {
+          "type": "string",
+          "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "co_introduction": {
+      "type": "object",
+      "required": [
+        "id",
+        "competency_ids",
+        "rationale"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "competency_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+          },
+          "minItems": 2,
+          "uniqueItems": true
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": [
+    "schema_version",
+    "fixture_status",
+    "domains",
+    "families",
+    "concepts",
+    "competencies",
+    "requirements",
+    "supports",
+    "co_introduction_groups"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.2.0-draft"
+    },
+    "fixture_status": {
+      "const": "illustrative_planning_fixture"
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/domain"
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "families": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/family"
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/concept"
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "competencies": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/competency"
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/requirement"
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "supports": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/support"
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "co_introduction_groups": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/co_introduction"
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    }
+  },
+  "additionalProperties": false
+}

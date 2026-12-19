@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Slot Selection",
+  "type": "object",
+  "required": [
+    "selection_id",
+    "revision",
+    "slot_id",
+    "plan_sha256",
+    "document_id",
+    "document_revision",
+    "record_sha256",
+    "text_sha256",
+    "rights_decision_ids",
+    "qa_review_ids",
+    "selected_by",
+    "decision_at",
+    "status",
+    "artifact_scope",
+    "rationale"
+  ],
+  "properties": {
+    "selection_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "slot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plan_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "document_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "document_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "record_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "text_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "rights_decision_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "qa_review_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "selected_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "enum": [
+        "selected_pre_freeze",
+        "revoked",
+        "superseded"
+      ]
+    },
+    "artifact_scope": {
+      "const": "production"
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false
+}

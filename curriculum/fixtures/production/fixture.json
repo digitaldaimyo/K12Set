@@ -1,0 +1,310 @@
+{
+  "status": "isolated_test_fixture_never_train",
+  "world": {
+    "schema_version": "0.6.0-draft",
+    "artifact_scope": "planning_fixture",
+    "instance_id": "fixture.world.storehouse",
+    "family_id": "fixture.family.storage",
+    "rules_revision": "fixture.1",
+    "generator_id": "fixture.static",
+    "seed": 0,
+    "channel": "fixture",
+    "facts": [
+      {
+        "fact_id": "f.total",
+        "subject": "storehouse",
+        "predicate": "counter_total",
+        "value": 24,
+        "unit": "counter",
+        "valid_time": "initial",
+        "channel": "fixture",
+        "dependency_fact_ids": []
+      },
+      {
+        "fact_id": "f.trays",
+        "subject": "storehouse",
+        "predicate": "tray_count",
+        "value": 6,
+        "unit": "tray",
+        "valid_time": "initial",
+        "channel": "fixture",
+        "dependency_fact_ids": []
+      },
+      {
+        "fact_id": "f.hidden",
+        "subject": "other_shelf",
+        "predicate": "counter_total",
+        "value": 91,
+        "unit": "counter",
+        "valid_time": "initial",
+        "channel": "private",
+        "dependency_fact_ids": []
+      }
+    ],
+    "rules": [
+      {
+        "rule_id": "r.equal",
+        "statement": "All counters are distributed equally among all trays, with none left over."
+      }
+    ],
+    "invariants": [
+      "whole nonnegative counter total",
+      "positive tray count",
+      "exact grouping"
+    ]
+  },
+  "projection": {
+    "schema_version": "0.6.0-draft",
+    "artifact_scope": "planning_fixture",
+    "projection_id": "fixture.reveal.1",
+    "instance_id": "fixture.world.storehouse",
+    "world_sha256": "4c5f289969bf0305d60a09d6b04ee152852f4b6eaac8aa5cc16c75bd3fb1994c",
+    "channel": "fixture",
+    "authorized_slot_id": "unit.pilot.g03.math.req.c04_controlled.slot.001",
+    "allowed_fact_ids": [
+      "f.total",
+      "f.trays"
+    ],
+    "allowed_rule_ids": [
+      "r.equal"
+    ],
+    "facts": [
+      {
+        "fact_id": "f.total",
+        "subject": "storehouse",
+        "predicate": "counter_total",
+        "value": 24,
+        "unit": "counter",
+        "valid_time": "initial",
+        "channel": "fixture",
+        "dependency_fact_ids": []
+      },
+      {
+        "fact_id": "f.trays",
+        "subject": "storehouse",
+        "predicate": "tray_count",
+        "value": 6,
+        "unit": "tray",
+        "valid_time": "initial",
+        "channel": "fixture",
+        "dependency_fact_ids": []
+      }
+    ],
+    "rules": [
+      {
+        "rule_id": "r.equal",
+        "statement": "All counters are distributed equally among all trays, with none left over."
+      }
+    ]
+  },
+  "generation_contract": {
+    "schema_version": "0.6.0-draft",
+    "artifact_scope": "planning_fixture",
+    "contract_id": "fixture.contract.1",
+    "revision": 1,
+    "slot_id": "unit.pilot.g03.math.req.c04_controlled.slot.001",
+    "ledger_sha256": "5dc2e9abc67be5984b9495da25478020cd7aa6dd489e089c8390ee6f12aeba4a",
+    "brief_sha256": "7d9c2fe0b0cf10987810437a4db4c49b769bf8cd330ddc97f018d41ba030c24e",
+    "pathway": "programmatic",
+    "role": "controlled_application",
+    "profile": "formal_oracle",
+    "competency_contract_refs": [
+      {
+        "id": "competency.math.divide_whole",
+        "revision": 1
+      }
+    ],
+    "allowed_prior_competencies": [
+      "competency.math.multiply_whole"
+    ],
+    "approved_source_item_ids": [],
+    "reference_evidence_ids": [],
+    "rights_decision_ids": [],
+    "world_projection_id": "fixture.reveal.1",
+    "reserved_routes": [],
+    "role_brief": "Fixture only: name a group size and explain inverse multiplication.",
+    "stage_brief": "Grade 3 exact whole-quantity grouping; fixture is shorter than planned estimate.",
+    "variation_axis": "given total and group count",
+    "parameter_constraints": "Nonnegative total <=999; positive divisor; exact quotient.",
+    "exclusions": [
+      "No remainder; no hidden facts; no assessment content"
+    ],
+    "expected_token_envelope": {
+      "min": 65,
+      "target": 115,
+      "max": 180
+    },
+    "generator_recipe_id": "fixture.static_renderer",
+    "oracle_id": "fixture.repeated_removal",
+    "prompt_or_template_sha256": "292ba8b8d447147ad897316d4a530d1a97e8891fb00491bb6330399a43e870c5",
+    "runtime_config": "Python fixture, no external requests",
+    "max_semantic_attempts": 1,
+    "authorized_cost_usd": 0,
+    "assessment_access": "denied"
+  },
+  "document": {
+    "schema_version": "0.6.0-draft",
+    "artifact_scope": "planning_fixture",
+    "document_id": "fixture.doc.grouping",
+    "revision": 1,
+    "slot_id": "unit.pilot.g03.math.req.c04_controlled.slot.001",
+    "requirement_id": "unit.pilot.g03.math.req.c04_controlled",
+    "unit_id": "unit.pilot.g03.math",
+    "unit_revision": 1,
+    "ledger_sha256": "5dc2e9abc67be5984b9495da25478020cd7aa6dd489e089c8390ee6f12aeba4a",
+    "role": "controlled_application",
+    "grade": 3,
+    "language": "en",
+    "genre": "worked_problem",
+    "pathway": "programmatic",
+    "authorship": "programmatic_template",
+    "text": "In a fictional storehouse, 24 counters are divided equally among 6 trays, with none left over. How many counters go in each tray? Because 6 × 4 = 24, each tray receives 4 counters.",
+    "text_sha256": "cf82f8b82b1e3cdb5162cbcab845fabe6dc21e19137043961b35e04e07cd550a",
+    "provenance": {
+      "source_parts": [],
+      "reference_evidence_ids": [],
+      "author_or_generator_run_id": "fixture.run.1",
+      "contract_id": "fixture.contract.1",
+      "rights_decision_ids": [],
+      "normalization_recipe": "fixture.nfc_lf",
+      "transformation_refs": []
+    },
+    "families": {
+      "original_work_ids": [],
+      "source_family_ids": [],
+      "template_family_ids": [
+        "fixture.template.grouping"
+      ],
+      "semantic_family_ids": [
+        "fixture.semantic.exact_group_size"
+      ],
+      "world_instance_ids": [
+        "fixture.world.storehouse"
+      ]
+    },
+    "exposures": [
+      {
+        "subject_id": "competency.math.divide_whole",
+        "kind": "guided_application",
+        "span": {
+          "start": 130,
+          "end": 180
+        },
+        "rationale": "Names the equal group size with an explicit multiplication witness."
+      }
+    ],
+    "required_prior_competency_ids": [
+      "competency.math.multiply_whole"
+    ],
+    "unmodeled_demands": [],
+    "routes": [
+      {
+        "target_id": "competency.math.divide_whole",
+        "group_id": "quotient",
+        "route_id": "inverse_product",
+        "span": {
+          "start": 130,
+          "end": 180
+        }
+      }
+    ],
+    "world_projection_id": "fixture.reveal.1",
+    "world_assertions": [
+      {
+        "span": {
+          "start": 0,
+          "end": 94
+        },
+        "fact_ids": [
+          "f.total",
+          "f.trays"
+        ],
+        "derivation_ref": null,
+        "statement": "In a fictional storehouse, 24 counters are divided equally among 6 trays, with none left over."
+      },
+      {
+        "span": {
+          "start": 130,
+          "end": 180
+        },
+        "fact_ids": [
+          "f.total",
+          "f.trays"
+        ],
+        "derivation_ref": "r.equal",
+        "statement": "Because 6 × 4 = 24, each tray receives 4 counters."
+      }
+    ],
+    "difficulty": {
+      "linguistic": 1,
+      "conceptual": 2,
+      "reasoning_depth": 1,
+      "context_dependency": 1,
+      "independence": 0,
+      "estimated_min_steps": 1,
+      "rationale": "Illustrative fixture ratings, not calibrated."
+    },
+    "validation_profile": "formal_oracle"
+  },
+  "review": {
+    "schema_version": "0.6.0-draft",
+    "artifact_scope": "planning_fixture",
+    "review_id": "fixture.review.1",
+    "document_id": "fixture.doc.grouping",
+    "revision": 1,
+    "record_sha256": "0eb6549540ad019e2177c48c46bbd6f38b69c298e32e03d4cff07606fee32c1b",
+    "text_sha256": "cf82f8b82b1e3cdb5162cbcab845fabe6dc21e19137043961b35e04e07cd550a",
+    "reviewer_id": "fixture.checker",
+    "author_id": "fixture.renderer",
+    "review_kind": "fixture_only",
+    "profile": "formal_oracle",
+    "checks": [
+      {
+        "gate_id": "Q0",
+        "outcome": "pass",
+        "evidence": "Simulated fixture result, NOT a real approval",
+        "severity": "hard"
+      },
+      {
+        "gate_id": "Q1",
+        "outcome": "pass",
+        "evidence": "Simulated fixture result, NOT a real approval",
+        "severity": "hard"
+      },
+      {
+        "gate_id": "Q2",
+        "outcome": "pass",
+        "evidence": "Simulated fixture result, NOT a real approval",
+        "severity": "hard"
+      },
+      {
+        "gate_id": "Q3",
+        "outcome": "pass",
+        "evidence": "Simulated fixture result, NOT a real approval",
+        "severity": "hard"
+      },
+      {
+        "gate_id": "Q4",
+        "outcome": "pass",
+        "evidence": "Simulated fixture result, NOT a real approval",
+        "severity": "hard"
+      },
+      {
+        "gate_id": "Q5",
+        "outcome": "pass",
+        "evidence": "Simulated fixture result, NOT a real approval",
+        "severity": "hard"
+      }
+    ],
+    "rubric": {
+      "outcome_alignment": 2,
+      "role_evidence": 2,
+      "prerequisite_stage": 2,
+      "correctness_completeness": 2,
+      "coherence_clarity": 2,
+      "variation_novelty": 2
+    },
+    "decision": "fixture_pass",
+    "reviewed_at": "2026-12-19T00:00:00Z"
+  }
+}

@@ -1,0 +1,1656 @@
+{
+  "version": "0.4.0-draft",
+  "scope_blueprint_version": "0.3.0-draft",
+  "status": "proposed_traceability",
+  "mapping_note": "One primary scope anchor per capability; ordinal references are versioned and carry exact source text. Related outcomes can be broader than the bounded competency. Topic-only records do not claim a direct outcome match. Thread tags are conceptual authoring anchors, not dependency edges. Integration-family IDs identify separate capstone targets.",
+  "rows": [
+    {
+      "competency_id": "competency.language.identify_statement",
+      "unit_id": "unit.pilot.g00.language",
+      "primary_scope_cell_id": "scope.g00.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g00.language",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Identify an explicitly stated person, object or property"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.identify_statement",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.compare_counts",
+      "unit_id": "unit.pilot.g00.math",
+      "primary_scope_cell_id": "scope.g00.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g00.math",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Associate small numerals with quantities and compare them"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.compare_counts",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.count_list",
+      "unit_id": "unit.pilot.g00.math",
+      "primary_scope_cell_id": "scope.g00.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g00.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Count a short list of objects"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.count_list",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.group_properties",
+      "unit_id": "unit.pilot.g00.reasoning",
+      "primary_scope_cell_id": "scope.g00.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g00.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Group items by an explicit rule"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T12"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.group_properties",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.recognize_roles",
+      "unit_id": "unit.pilot.g00.society",
+      "primary_scope_cell_id": "scope.g00.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g00.society",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Match a described role to an activity"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T11"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.recognize_roles",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.identify_actor_action",
+      "unit_id": "unit.pilot.g01.language",
+      "primary_scope_cell_id": "scope.g01.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g01.language",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Identify who did what in a sentence"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.identify_actor_action",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.add_counts",
+      "unit_id": "unit.pilot.g01.math",
+      "primary_scope_cell_id": "scope.g01.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g01.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Add or remove small quantities"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.add_counts",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.subtract_counts",
+      "unit_id": "unit.pilot.g01.math",
+      "primary_scope_cell_id": "scope.g01.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g01.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Add or remove small quantities"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.subtract_counts",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.apply_condition",
+      "unit_id": "unit.pilot.g01.reasoning",
+      "primary_scope_cell_id": "scope.g01.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g01.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Apply a stated conditional to an example"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T12"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.apply_condition",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.science.classify_states",
+      "unit_id": "unit.pilot.g01.science",
+      "primary_scope_cell_id": "scope.g01.science",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g01.science",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Classify physical states using described behavior"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T06"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.science.classify_states",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.identify_shared_rule",
+      "unit_id": "unit.pilot.g01.society",
+      "primary_scope_cell_id": "scope.g01.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g01.society",
+          "field": "topics",
+          "ordinal": 3,
+          "text": "Shared rules and fairness"
+        }
+      ],
+      "mapping_kind": "topic_anchor_only",
+      "thread_ids": [
+        "T11",
+        "T12"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.identify_shared_rule",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.order_events",
+      "unit_id": "unit.pilot.g02.language",
+      "primary_scope_cell_id": "scope.g02.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g02.language",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Recover ordered events and explicit cause/effect claims"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T12"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.order_events",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.read_labeled_table",
+      "unit_id": "unit.pilot.g02.language",
+      "primary_scope_cell_id": "scope.g02.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g02.language",
+          "field": "topics",
+          "ordinal": 4,
+          "text": "Brief informational and narrative texts"
+        }
+      ],
+      "mapping_kind": "topic_anchor_only",
+      "thread_ids": [
+        "T01",
+        "T05"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.read_labeled_table",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.add_whole",
+      "unit_id": "unit.pilot.g02.math",
+      "primary_scope_cell_id": "scope.g02.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g02.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Add and subtract multi-digit values in scoped problems"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.add_whole",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.equal_groups",
+      "unit_id": "unit.pilot.g02.math",
+      "primary_scope_cell_id": "scope.g02.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g02.math",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Count equal groups"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.equal_groups",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.place_value",
+      "unit_id": "unit.pilot.g02.math",
+      "primary_scope_cell_id": "scope.g02.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g02.math",
+          "field": "topics",
+          "ordinal": 1,
+          "text": "Place value and multi-digit arithmetic"
+        }
+      ],
+      "mapping_kind": "topic_anchor_only",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.place_value",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.subtract_whole",
+      "unit_id": "unit.pilot.g02.math",
+      "primary_scope_cell_id": "scope.g02.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g02.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Add and subtract multi-digit values in scoped problems"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.subtract_whole",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.trace_steps",
+      "unit_id": "unit.pilot.g02.reasoning",
+      "primary_scope_cell_id": "scope.g02.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g02.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 3,
+          "text": "Trace an instruction sequence using labeled state"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.trace_steps",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.science.describe_phase_change",
+      "unit_id": "unit.pilot.g02.science",
+      "primary_scope_cell_id": "scope.g02.science",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g02.science",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Describe qualitative state transitions"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T06",
+        "T08"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.science.describe_phase_change",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.identify_resource",
+      "unit_id": "unit.pilot.g02.society",
+      "primary_scope_cell_id": "scope.g02.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g02.society",
+          "field": "representative_outcomes",
+          "ordinal": 3,
+          "text": "Identify how a stated resource serves a need"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T11"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.identify_resource",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.interpret_route",
+      "unit_id": "unit.pilot.g02.society",
+      "primary_scope_cell_id": "scope.g02.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g02.society",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Interpret a simple textual map or coordinate-like legend"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T10",
+        "T12"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.interpret_route",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.write_description",
+      "unit_id": "unit.pilot.g03.language",
+      "primary_scope_cell_id": "scope.g03.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g03.language",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Compose a coherent paragraph using supplied facts"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T09"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.write_description",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.divide_whole",
+      "unit_id": "unit.pilot.g03.math",
+      "primary_scope_cell_id": "scope.g03.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g03.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Solve multiplication/division problems"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.divide_whole",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.measure_volume",
+      "unit_id": "unit.pilot.g03.math",
+      "primary_scope_cell_id": "scope.g03.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g03.math",
+          "field": "topics",
+          "ordinal": 4,
+          "text": "Perimeter, area and measurement"
+        }
+      ],
+      "mapping_kind": "topic_anchor_only",
+      "thread_ids": [
+        "T03",
+        "T04"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.measure_volume",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.multiply_whole",
+      "unit_id": "unit.pilot.g03.math",
+      "primary_scope_cell_id": "scope.g03.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g03.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Solve multiplication/division problems"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.multiply_whole",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.unit_fraction",
+      "unit_id": "unit.pilot.g03.math",
+      "primary_scope_cell_id": "scope.g03.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g03.math",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Interpret simple equal partitions"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.unit_fraction",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.repeat_steps",
+      "unit_id": "unit.pilot.g03.reasoning",
+      "primary_scope_cell_id": "scope.g03.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g03.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Trace a bounded repeated operation"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.repeat_steps",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.science.compare_observations",
+      "unit_id": "unit.pilot.g03.science",
+      "primary_scope_cell_id": "scope.g03.science",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g03.science",
+          "field": "representative_outcomes",
+          "ordinal": 3,
+          "text": "Record and compare stated measurements"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T04",
+        "T09"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.science.compare_observations",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.explain_sequence",
+      "unit_id": "unit.pilot.g04.language",
+      "primary_scope_cell_id": "scope.g04.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g04.language",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Explain connections among steps or ideas"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T09",
+        "T12"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.explain_sequence",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.summarize_passage",
+      "unit_id": "unit.pilot.g04.language",
+      "primary_scope_cell_id": "scope.g04.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g04.language",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Summarize a passage without changing key facts"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.summarize_passage",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.compare_fraction_values",
+      "unit_id": "unit.pilot.g04.math",
+      "primary_scope_cell_id": "scope.g04.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g04.math",
+          "field": "topics",
+          "ordinal": 1,
+          "text": "Fraction representation, equivalence and comparison"
+        }
+      ],
+      "mapping_kind": "topic_anchor_only",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.compare_fraction_values",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.convert_units",
+      "unit_id": "unit.pilot.g04.math",
+      "primary_scope_cell_id": "scope.g04.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g04.math",
+          "field": "representative_outcomes",
+          "ordinal": 3,
+          "text": "Compute simple conversions using stated conversion factors"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T04"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.convert_units",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.fraction_equivalence",
+      "unit_id": "unit.pilot.g04.math",
+      "primary_scope_cell_id": "scope.g04.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g04.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Justify equivalent fractions"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.fraction_equivalence",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.fraction_part_whole",
+      "unit_id": "unit.pilot.g04.math",
+      "primary_scope_cell_id": "scope.g04.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g04.math",
+          "field": "topics",
+          "ordinal": 1,
+          "text": "Fraction representation, equivalence and comparison"
+        }
+      ],
+      "mapping_kind": "topic_anchor_only",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.fraction_part_whole",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.update_variable",
+      "unit_id": "unit.pilot.g04.reasoning",
+      "primary_scope_cell_id": "scope.g04.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g04.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 3,
+          "text": "Follow value updates through a short sequence"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.update_variable",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.science.explain_water_cycle",
+      "unit_id": "unit.pilot.g04.science",
+      "primary_scope_cell_id": "scope.g04.science",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g04.science",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Explain state changes in a water-cycle sequence"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T06",
+        "T08",
+        "T12"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.science.explain_water_cycle",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.read_resource_record",
+      "unit_id": "unit.pilot.g04.society",
+      "primary_scope_cell_id": "scope.g04.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g04.society",
+          "field": "topics",
+          "ordinal": 3,
+          "text": "Exchange routes and goods"
+        }
+      ],
+      "mapping_kind": "topic_anchor_only",
+      "thread_ids": [
+        "T01",
+        "T05",
+        "T11"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.read_resource_record",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.compare_text_table",
+      "unit_id": "unit.pilot.g05.language",
+      "primary_scope_cell_id": "scope.g05.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g05.language",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Integrate relevant information across text and tables"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T05",
+        "T09"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.compare_text_table",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.decimal_add_sub",
+      "unit_id": "unit.pilot.g05.math",
+      "primary_scope_cell_id": "scope.g05.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g05.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Calculate with fractions/decimals"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.decimal_add_sub",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.ratio_from_quantities",
+      "unit_id": "unit.pilot.g05.math",
+      "primary_scope_cell_id": "scope.g05.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g05.math",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Express a ratio or compare scaling"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.ratio_from_quantities",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.trace_inventory",
+      "unit_id": "unit.pilot.g05.reasoning",
+      "primary_scope_cell_id": "scope.g05.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g05.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 3,
+          "text": "Update a simple represented system over discrete steps"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.trace_inventory",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.compare_exchange",
+      "unit_id": "unit.pilot.g05.society",
+      "primary_scope_cell_id": "scope.g05.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g05.society",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Explain how limited resources constrain exchange"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T11"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.compare_exchange",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.describe_scarcity",
+      "unit_id": "unit.pilot.g05.society",
+      "primary_scope_cell_id": "scope.g05.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g05.society",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Explain how limited resources constrain exchange"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T11",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.describe_scarcity",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.identify_claim_evidence",
+      "unit_id": "unit.pilot.g06.language",
+      "primary_scope_cell_id": "scope.g06.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g06.language",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Identify a claim and supporting evidence"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T09"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.identify_claim_evidence",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.signed_changes",
+      "unit_id": "unit.pilot.g06.math",
+      "primary_scope_cell_id": "scope.g06.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g06.math",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Use signed quantities and proportional reasoning in context"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.signed_changes",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.variable_expression",
+      "unit_id": "unit.pilot.g06.math",
+      "primary_scope_cell_id": "scope.g06.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g06.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Evaluate symbolic expressions"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T12"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.variable_expression",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.trace_program_state",
+      "unit_id": "unit.pilot.g06.reasoning",
+      "primary_scope_cell_id": "scope.g06.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g06.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Trace variable updates and conditionals"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.trace_program_state",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.science.control_variables",
+      "unit_id": "unit.pilot.g06.science",
+      "primary_scope_cell_id": "scope.g06.science",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g06.science",
+          "field": "representative_outcomes",
+          "ordinal": 3,
+          "text": "Identify independent/dependent/control factors"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T09"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.science.control_variables",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.science.interpret_measurement_data",
+      "unit_id": "unit.pilot.g06.science",
+      "primary_scope_cell_id": "scope.g06.science",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g06.science",
+          "field": "representative_outcomes",
+          "ordinal": 4,
+          "text": "Recognize limitations of measurements"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T04",
+        "T05",
+        "T09"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.science.interpret_measurement_data",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.compare_ratios",
+      "unit_id": "unit.pilot.g07.math",
+      "primary_scope_cell_id": "scope.g07.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g07.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Solve proportional and linear problems"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.compare_ratios",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.compare_unit_rates",
+      "unit_id": "unit.pilot.g07.math",
+      "primary_scope_cell_id": "scope.g07.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g07.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Solve proportional and linear problems"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T04"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.compare_unit_rates",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.solve_linear_rule",
+      "unit_id": "unit.pilot.g07.math",
+      "primary_scope_cell_id": "scope.g07.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g07.math",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Solve proportional and linear problems"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.solve_linear_rule",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.check_feasibility",
+      "unit_id": "unit.pilot.g07.reasoning",
+      "primary_scope_cell_id": "scope.g07.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g07.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Check all stated constraints"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.check_feasibility",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.check_test_case",
+      "unit_id": "unit.pilot.g07.reasoning",
+      "primary_scope_cell_id": "scope.g07.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g07.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 3,
+          "text": "Trace and test a short loop over a list"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T09",
+        "T12"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.check_test_case",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.trace_list_loop",
+      "unit_id": "unit.pilot.g07.reasoning",
+      "primary_scope_cell_id": "scope.g07.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g07.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 3,
+          "text": "Trace and test a short loop over a list"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.trace_list_loop",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.compare_transport_cost",
+      "unit_id": "unit.pilot.g07.society",
+      "primary_scope_cell_id": "scope.g07.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g07.society",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Analyze a stated trade route and incentives"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T10",
+        "T11"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.compare_transport_cost",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.compare_sources",
+      "unit_id": "unit.pilot.g08.language",
+      "primary_scope_cell_id": "scope.g08.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g08.language",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Synthesize agreeing/conflicting sources while preserving attribution"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T09"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.compare_sources",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.compare_algorithms",
+      "unit_id": "unit.pilot.g08.reasoning",
+      "primary_scope_cell_id": "scope.g08.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g08.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Compare two algorithms against stated criteria"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T09",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.compare_algorithms",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.compare_options",
+      "unit_id": "unit.pilot.g08.reasoning",
+      "primary_scope_cell_id": "scope.g08.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g08.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 4,
+          "text": "Choose an option satisfying constraints"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.compare_options",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.transfer_network_state",
+      "unit_id": "unit.pilot.g08.reasoning",
+      "primary_scope_cell_id": "scope.g08.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g08.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Represent a system state and update rule"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.transfer_network_state",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.science.interpret_water_system",
+      "unit_id": "unit.pilot.g08.science",
+      "primary_scope_cell_id": "scope.g08.science",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g08.science",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Calculate compatible reservoir totals and trace transfers"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T04",
+        "T06",
+        "T08"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.science.interpret_water_system",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.interpret_resource_network",
+      "unit_id": "unit.pilot.g08.society",
+      "primary_scope_cell_id": "scope.g08.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g08.society",
+          "field": "topics",
+          "ordinal": 4,
+          "text": "Markets and distribution"
+        }
+      ],
+      "mapping_kind": "topic_anchor_only",
+      "thread_ids": [
+        "T01",
+        "T05",
+        "T11",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.interpret_resource_network",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.evaluate_evidence",
+      "unit_id": "unit.pilot.g09.language",
+      "primary_scope_cell_id": "scope.g09.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g09.language",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Assess a factual claim against supplied evidence"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T09"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.evaluate_evidence",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.stock_balance",
+      "unit_id": "unit.pilot.g09.math",
+      "primary_scope_cell_id": "scope.g09.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g09.math",
+          "field": "topics",
+          "ordinal": 4,
+          "text": "Systems of equations and modeling"
+        }
+      ],
+      "mapping_kind": "topic_anchor_only",
+      "thread_ids": [
+        "T03",
+        "T04",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.stock_balance",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.trace_modular_procedure",
+      "unit_id": "unit.pilot.g09.reasoning",
+      "primary_scope_cell_id": "scope.g09.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g09.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Trace or write small modular pseudocode"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.trace_modular_procedure",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.write_bounded_procedure",
+      "unit_id": "unit.pilot.g09.reasoning",
+      "primary_scope_cell_id": "scope.g09.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g09.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Trace or write small modular pseudocode"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.write_bounded_procedure",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.science.compare_model_data",
+      "unit_id": "unit.pilot.g09.science",
+      "primary_scope_cell_id": "scope.g09.science",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g09.science",
+          "field": "topics",
+          "ordinal": 4,
+          "text": "Scientific evidence and model limits"
+        }
+      ],
+      "mapping_kind": "topic_anchor_only",
+      "thread_ids": [
+        "T01",
+        "T05",
+        "T09",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.science.compare_model_data",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.qualify_quant_claim",
+      "unit_id": "unit.pilot.g10.language",
+      "primary_scope_cell_id": "scope.g10.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g10.language",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Integrate a table/model result into a justified report"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T05",
+        "T09"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.qualify_quant_claim",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.math.interval_balance",
+      "unit_id": "unit.pilot.g10.math",
+      "primary_scope_cell_id": "scope.g10.math",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g10.math",
+          "field": "representative_outcomes",
+          "ordinal": 4,
+          "text": "Bound outputs of additive models"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T03",
+        "T05",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.math.interval_balance",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.design_edge_tests",
+      "unit_id": "unit.pilot.g10.reasoning",
+      "primary_scope_cell_id": "scope.g10.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g10.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Define cases and tests for a small procedure"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T09",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.design_edge_tests",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.compare_policy_options",
+      "unit_id": "unit.pilot.g10.society",
+      "primary_scope_cell_id": "scope.g10.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g10.society",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Compare economic policies or choices under supplied assumptions"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T11",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.compare_policy_options",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.society.explain_tradeoff",
+      "unit_id": "unit.pilot.g10.society",
+      "primary_scope_cell_id": "scope.g10.society",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g10.society",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Compare economic policies or choices under supplied assumptions"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T11",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.society.explain_tradeoff",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.language.write_justified_recommendation",
+      "unit_id": "unit.pilot.g11.language",
+      "primary_scope_cell_id": "scope.g11.language",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g11.language",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Develop a reasoned recommendation using multiple sources"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T09"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.language.write_justified_recommendation",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.optimize_transport_plan",
+      "unit_id": "unit.pilot.g11.reasoning",
+      "primary_scope_cell_id": "scope.g11.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g11.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 4,
+          "text": "Justify decision criteria"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.optimize_transport_plan",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.robust_option",
+      "unit_id": "unit.pilot.g11.reasoning",
+      "primary_scope_cell_id": "scope.g11.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g11.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 1,
+          "text": "Choose a feasible option robust to bounded uncertainty"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T05",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.robust_option",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.verify_inventory_procedure",
+      "unit_id": "unit.pilot.g11.reasoning",
+      "primary_scope_cell_id": "scope.g11.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g11.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Evaluate a simulation against limitations and test cases"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T09",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [],
+      "assessment_plan_id": "assessment_plan.reasoning.verify_inventory_procedure",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.inventory_transport_project",
+      "unit_id": "unit.pilot.g12.reasoning_transport",
+      "primary_scope_cell_id": "scope.g12.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g12.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Compose learned methods to solve it"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T09",
+        "T12",
+        "T13"
+      ],
+      "integration_family_ids": [
+        "I05"
+      ],
+      "assessment_plan_id": "assessment_plan.reasoning.inventory_transport_project",
+      "status": "proposed_trace_not_full_coverage"
+    },
+    {
+      "competency_id": "competency.reasoning.water_allocation_project",
+      "unit_id": "unit.pilot.g12.reasoning_water",
+      "primary_scope_cell_id": "scope.g12.reasoning",
+      "scope_refs": [
+        {
+          "scope_cell_id": "scope.g12.reasoning",
+          "field": "representative_outcomes",
+          "ordinal": 2,
+          "text": "Compose learned methods to solve it"
+        }
+      ],
+      "mapping_kind": "bounded_related_outcome",
+      "thread_ids": [
+        "T01",
+        "T03",
+        "T05",
+        "T06",
+        "T08",
+        "T09",
+        "T11",
+        "T13"
+      ],
+      "integration_family_ids": [
+        "I01"
+      ],
+      "assessment_plan_id": "assessment_plan.reasoning.water_allocation_project",
+      "status": "proposed_trace_not_full_coverage"
+    }
+  ]
+}

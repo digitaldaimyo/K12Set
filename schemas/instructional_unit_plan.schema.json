@@ -1,0 +1,475 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bounded pilot instructional unit planning contract",
+  "$defs": {
+    "budget": {
+      "type": "object",
+      "required": [
+        "min",
+        "target",
+        "max"
+      ],
+      "properties": {
+        "min": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "target": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "route_coverage": {
+      "type": "object",
+      "required": [
+        "group_id",
+        "route_id",
+        "min_slots"
+      ],
+      "properties": {
+        "group_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "route_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "min_slots": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "requirement": {
+      "type": "object",
+      "required": [
+        "id",
+        "role",
+        "target_competency_ids",
+        "planned_reinforcement_ids",
+        "document_slots",
+        "estimated_tokens_per_slot",
+        "candidate_acquisition_pathways",
+        "validation_profile",
+        "context_targets",
+        "material_brief",
+        "required_route_examples",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^unit\\.pilot\\.g(0[0-9]|1[0-2])\\.[a-z][a-z0-9_]*\\.req\\.[a-z][a-z0-9_]*$"
+        },
+        "role": {
+          "enum": [
+            "direct_instruction",
+            "worked_application",
+            "controlled_application",
+            "contextual_reading",
+            "reinforcement",
+            "integration"
+          ]
+        },
+        "target_competency_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "planned_reinforcement_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "document_slots": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "estimated_tokens_per_slot": {
+          "$ref": "#/$defs/budget"
+        },
+        "candidate_acquisition_pathways": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "authentic_educational",
+              "authentic_general",
+              "original_authored",
+              "programmatic"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "validation_profile": {
+          "enum": [
+            "formal_oracle",
+            "reference_check",
+            "bounded_rubric",
+            "hybrid_composition",
+            "authentic_reading_review"
+          ]
+        },
+        "context_targets": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "material_brief": {
+          "type": "string",
+          "minLength": 1
+        },
+        "required_route_examples": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/route_coverage"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "status": {
+          "const": "planned_not_materialized"
+        }
+      },
+      "additionalProperties": false
+    },
+    "step": {
+      "type": "object",
+      "required": [
+        "step_id",
+        "competency_id",
+        "required_direct_instruction_row_id"
+      ],
+      "properties": {
+        "step_id": {
+          "type": "string",
+          "pattern": "^unit\\.pilot\\.g(0[0-9]|1[0-2])\\.[a-z][a-z0-9_]*\\.step\\.[0-9]+$"
+        },
+        "competency_id": {
+          "type": "string",
+          "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "required_direct_instruction_row_id": {
+          "type": "string",
+          "pattern": "^unit\\.pilot\\.g(0[0-9]|1[0-2])\\.[a-z][a-z0-9_]*\\.req\\.[a-z][a-z0-9_]*$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "assessment_plan": {
+      "type": "object",
+      "required": [
+        "id",
+        "competency_id",
+        "unit_id",
+        "mode",
+        "family_design",
+        "status",
+        "separation"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^assessment_plan\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "competency_id": {
+          "type": "string",
+          "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "unit_id": {
+          "type": "string",
+          "pattern": "^unit\\.pilot\\.g(0[0-9]|1[0-2])\\.[a-z][a-z0-9_]*$"
+        },
+        "mode": {
+          "enum": [
+            "formal_oracle",
+            "reference_check",
+            "bounded_rubric",
+            "hybrid_composition",
+            "authentic_reading_review"
+          ]
+        },
+        "family_design": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "const": "planned_no_items"
+        },
+        "separation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "unit": {
+      "type": "object",
+      "required": [
+        "id",
+        "revision",
+        "title",
+        "grade",
+        "primary_domain_id",
+        "participating_domain_ids",
+        "primary_scope_cell_id",
+        "introduced_competency_ids",
+        "planned_review_competency_ids",
+        "concept_ids",
+        "introduction_steps",
+        "context_targets",
+        "knowledge_scope",
+        "assessment_plan_ids",
+        "requirements",
+        "planned_document_slots",
+        "planned_tokens_estimate",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^unit\\.pilot\\.g(0[0-9]|1[0-2])\\.[a-z][a-z0-9_]*$"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "grade": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 12
+        },
+        "primary_domain_id": {
+          "type": "string",
+          "pattern": "^domain\\.[a-z][a-z0-9_]*$"
+        },
+        "participating_domain_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^domain\\.[a-z][a-z0-9_]*$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "primary_scope_cell_id": {
+          "type": "string",
+          "pattern": "^scope\\.g(0[0-9]|1[0-2])\\.(language|math|science|society|reasoning)$"
+        },
+        "introduced_competency_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "planned_review_competency_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "concept_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^concept\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "introduction_steps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/step"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "context_targets": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "knowledge_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assessment_plan_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^assessment_plan\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "requirements": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/requirement"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "planned_document_slots": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "planned_tokens_estimate": {
+          "$ref": "#/$defs/budget"
+        },
+        "status": {
+          "const": "proposed_unit"
+        }
+      },
+      "additionalProperties": false
+    },
+    "witness": {
+      "type": "object",
+      "required": [
+        "competency_id",
+        "unit_id",
+        "step_id"
+      ],
+      "properties": {
+        "competency_id": {
+          "type": "string",
+          "pattern": "^competency\\.[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+        },
+        "unit_id": {
+          "type": "string",
+          "pattern": "^unit\\.pilot\\.g(0[0-9]|1[0-2])\\.[a-z][a-z0-9_]*$"
+        },
+        "step_id": {
+          "type": "string",
+          "pattern": "^unit\\.pilot\\.g(0[0-9]|1[0-2])\\.[a-z][a-z0-9_]*\\.step\\.[0-9]+$"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": [
+    "plan_version",
+    "status",
+    "registry_path",
+    "scope_blueprint_path",
+    "token_budget_basis",
+    "validation_profiles",
+    "units",
+    "assessment_family_plans",
+    "introduction_order_witness"
+  ],
+  "properties": {
+    "plan_version": {
+      "const": "0.4.0-draft"
+    },
+    "status": {
+      "const": "proposed_unit_requirements_not_documents"
+    },
+    "registry_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_blueprint_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "token_budget_basis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "validation_profiles": {
+      "type": "object",
+      "required": [
+        "formal_oracle",
+        "reference_check",
+        "bounded_rubric",
+        "hybrid_composition",
+        "authentic_reading_review"
+      ],
+      "properties": {
+        "formal_oracle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference_check": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bounded_rubric": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hybrid_composition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authentic_reading_review": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/unit"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "assessment_family_plans": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/assessment_plan"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "introduction_order_witness": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/witness"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false
+}

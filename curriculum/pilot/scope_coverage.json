@@ -1,0 +1,785 @@
+{
+  "version": "0.4.0-draft",
+  "status": "planned_selection_not_mastery_or_material_coverage",
+  "cells": [
+    {
+      "scope_cell_id": "scope.g00.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g00.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.identify_statement"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g00.math",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g00.math"
+      ],
+      "primary_competency_ids": [
+        "competency.math.count_list",
+        "competency.math.compare_counts"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g00.science",
+      "status": "deferred_from_bounded_pilot",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [],
+      "rationale": "Broad curriculum content intentionally outside initial pilot selection; may appear as reviewed/authentic context but not claimed instructed."
+    },
+    {
+      "scope_cell_id": "scope.g00.society",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g00.society"
+      ],
+      "primary_competency_ids": [
+        "competency.society.recognize_roles"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g00.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g00.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.group_properties"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g01.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g01.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.identify_actor_action"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g01.math",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g01.math"
+      ],
+      "primary_competency_ids": [
+        "competency.math.add_counts",
+        "competency.math.subtract_counts"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g01.science",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g01.science"
+      ],
+      "primary_competency_ids": [
+        "competency.science.classify_states"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g01.society",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g01.society"
+      ],
+      "primary_competency_ids": [
+        "competency.society.identify_shared_rule"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g01.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g01.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.apply_condition"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g02.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g02.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.order_events",
+        "competency.language.read_labeled_table"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g02.math",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g02.math"
+      ],
+      "primary_competency_ids": [
+        "competency.math.add_whole",
+        "competency.math.equal_groups",
+        "competency.math.place_value",
+        "competency.math.subtract_whole"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g02.science",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g02.science"
+      ],
+      "primary_competency_ids": [
+        "competency.science.describe_phase_change"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g02.society",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g02.society"
+      ],
+      "primary_competency_ids": [
+        "competency.society.identify_resource",
+        "competency.society.interpret_route"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g02.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g02.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.trace_steps"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g03.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g03.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.write_description"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g03.math",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g03.math"
+      ],
+      "primary_competency_ids": [
+        "competency.math.measure_volume",
+        "competency.math.multiply_whole",
+        "competency.math.unit_fraction",
+        "competency.math.divide_whole"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g03.science",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g03.science"
+      ],
+      "primary_competency_ids": [
+        "competency.science.compare_observations"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g03.society",
+      "status": "deferred_from_bounded_pilot",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [],
+      "rationale": "Broad curriculum content intentionally outside initial pilot selection; may appear as reviewed/authentic context but not claimed instructed."
+    },
+    {
+      "scope_cell_id": "scope.g03.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g03.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.repeat_steps"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g04.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g04.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.explain_sequence",
+        "competency.language.summarize_passage"
+      ],
+      "secondary_unit_ids": [
+        "unit.pilot.g04.science"
+      ],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g04.math",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g04.math"
+      ],
+      "primary_competency_ids": [
+        "competency.math.convert_units",
+        "competency.math.fraction_part_whole",
+        "competency.math.compare_fraction_values",
+        "competency.math.fraction_equivalence"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g04.science",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g04.science"
+      ],
+      "primary_competency_ids": [
+        "competency.science.explain_water_cycle"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g04.society",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g04.society"
+      ],
+      "primary_competency_ids": [
+        "competency.society.read_resource_record"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g04.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g04.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.update_variable"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g05.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g05.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.compare_text_table"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g05.math",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g05.math"
+      ],
+      "primary_competency_ids": [
+        "competency.math.decimal_add_sub",
+        "competency.math.ratio_from_quantities"
+      ],
+      "secondary_unit_ids": [
+        "unit.pilot.g05.society"
+      ],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g05.science",
+      "status": "deferred_from_bounded_pilot",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [],
+      "rationale": "Broad curriculum content intentionally outside initial pilot selection; may appear as reviewed/authentic context but not claimed instructed."
+    },
+    {
+      "scope_cell_id": "scope.g05.society",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g05.society"
+      ],
+      "primary_competency_ids": [
+        "competency.society.compare_exchange",
+        "competency.society.describe_scarcity"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g05.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g05.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.trace_inventory"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g06.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g06.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.identify_claim_evidence"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g06.math",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g06.math"
+      ],
+      "primary_competency_ids": [
+        "competency.math.signed_changes",
+        "competency.math.variable_expression"
+      ],
+      "secondary_unit_ids": [
+        "unit.pilot.g06.science"
+      ],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g06.science",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g06.science"
+      ],
+      "primary_competency_ids": [
+        "competency.science.control_variables",
+        "competency.science.interpret_measurement_data"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g06.society",
+      "status": "deferred_from_bounded_pilot",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [],
+      "rationale": "Broad curriculum content intentionally outside initial pilot selection; may appear as reviewed/authentic context but not claimed instructed."
+    },
+    {
+      "scope_cell_id": "scope.g06.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g06.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.trace_program_state"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g07.language",
+      "status": "deferred_from_bounded_pilot",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [],
+      "rationale": "Broad curriculum content intentionally outside initial pilot selection; may appear as reviewed/authentic context but not claimed instructed."
+    },
+    {
+      "scope_cell_id": "scope.g07.math",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g07.math"
+      ],
+      "primary_competency_ids": [
+        "competency.math.compare_ratios",
+        "competency.math.solve_linear_rule",
+        "competency.math.compare_unit_rates"
+      ],
+      "secondary_unit_ids": [
+        "unit.pilot.g07.reasoning",
+        "unit.pilot.g07.society"
+      ],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g07.science",
+      "status": "deferred_from_bounded_pilot",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [],
+      "rationale": "Broad curriculum content intentionally outside initial pilot selection; may appear as reviewed/authentic context but not claimed instructed."
+    },
+    {
+      "scope_cell_id": "scope.g07.society",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g07.society"
+      ],
+      "primary_competency_ids": [
+        "competency.society.compare_transport_cost"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g07.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g07.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.check_feasibility",
+        "competency.reasoning.check_test_case",
+        "competency.reasoning.trace_list_loop"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g08.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g08.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.compare_sources"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g08.math",
+      "status": "cross_domain_application_only",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [
+        "unit.pilot.g08.reasoning",
+        "unit.pilot.g08.science"
+      ],
+      "rationale": "No primary introduction; selected composition uses this domain, not full cell coverage."
+    },
+    {
+      "scope_cell_id": "scope.g08.science",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g08.science"
+      ],
+      "primary_competency_ids": [
+        "competency.science.interpret_water_system"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g08.society",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g08.society"
+      ],
+      "primary_competency_ids": [
+        "competency.society.interpret_resource_network"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g08.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g08.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.compare_algorithms",
+        "competency.reasoning.compare_options",
+        "competency.reasoning.transfer_network_state"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g09.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g09.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.evaluate_evidence"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g09.math",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g09.math"
+      ],
+      "primary_competency_ids": [
+        "competency.math.stock_balance"
+      ],
+      "secondary_unit_ids": [
+        "unit.pilot.g09.science"
+      ],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g09.science",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g09.science"
+      ],
+      "primary_competency_ids": [
+        "competency.science.compare_model_data"
+      ],
+      "secondary_unit_ids": [
+        "unit.pilot.g09.language"
+      ],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g09.society",
+      "status": "deferred_from_bounded_pilot",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [],
+      "rationale": "Broad curriculum content intentionally outside initial pilot selection; may appear as reviewed/authentic context but not claimed instructed."
+    },
+    {
+      "scope_cell_id": "scope.g09.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g09.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.trace_modular_procedure",
+        "competency.reasoning.write_bounded_procedure"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g10.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g10.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.qualify_quant_claim"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g10.math",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g10.math"
+      ],
+      "primary_competency_ids": [
+        "competency.math.interval_balance"
+      ],
+      "secondary_unit_ids": [
+        "unit.pilot.g10.society"
+      ],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g10.science",
+      "status": "deferred_from_bounded_pilot",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [],
+      "rationale": "Broad curriculum content intentionally outside initial pilot selection; may appear as reviewed/authentic context but not claimed instructed."
+    },
+    {
+      "scope_cell_id": "scope.g10.society",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g10.society"
+      ],
+      "primary_competency_ids": [
+        "competency.society.explain_tradeoff",
+        "competency.society.compare_policy_options"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g10.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g10.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.design_edge_tests"
+      ],
+      "secondary_unit_ids": [
+        "unit.pilot.g10.society"
+      ],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g11.language",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g11.language"
+      ],
+      "primary_competency_ids": [
+        "competency.language.write_justified_recommendation"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g11.math",
+      "status": "cross_domain_application_only",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [
+        "unit.pilot.g11.reasoning"
+      ],
+      "rationale": "No primary introduction; selected composition uses this domain, not full cell coverage."
+    },
+    {
+      "scope_cell_id": "scope.g11.science",
+      "status": "deferred_from_bounded_pilot",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [],
+      "rationale": "Broad curriculum content intentionally outside initial pilot selection; may appear as reviewed/authentic context but not claimed instructed."
+    },
+    {
+      "scope_cell_id": "scope.g11.society",
+      "status": "deferred_from_bounded_pilot",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [],
+      "rationale": "Broad curriculum content intentionally outside initial pilot selection; may appear as reviewed/authentic context but not claimed instructed."
+    },
+    {
+      "scope_cell_id": "scope.g11.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g11.reasoning"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.optimize_transport_plan",
+        "competency.reasoning.robust_option",
+        "competency.reasoning.verify_inventory_procedure"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    },
+    {
+      "scope_cell_id": "scope.g12.language",
+      "status": "cross_domain_application_only",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [
+        "unit.pilot.g12.reasoning_transport",
+        "unit.pilot.g12.reasoning_water"
+      ],
+      "rationale": "No primary introduction; selected composition uses this domain, not full cell coverage."
+    },
+    {
+      "scope_cell_id": "scope.g12.math",
+      "status": "cross_domain_application_only",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [
+        "unit.pilot.g12.reasoning_transport",
+        "unit.pilot.g12.reasoning_water"
+      ],
+      "rationale": "No primary introduction; selected composition uses this domain, not full cell coverage."
+    },
+    {
+      "scope_cell_id": "scope.g12.science",
+      "status": "cross_domain_application_only",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [
+        "unit.pilot.g12.reasoning_water"
+      ],
+      "rationale": "No primary introduction; selected composition uses this domain, not full cell coverage."
+    },
+    {
+      "scope_cell_id": "scope.g12.society",
+      "status": "cross_domain_application_only",
+      "primary_unit_ids": [],
+      "primary_competency_ids": [],
+      "secondary_unit_ids": [
+        "unit.pilot.g12.reasoning_transport",
+        "unit.pilot.g12.reasoning_water"
+      ],
+      "rationale": "No primary introduction; selected composition uses this domain, not full cell coverage."
+    },
+    {
+      "scope_cell_id": "scope.g12.reasoning",
+      "status": "selected_partial",
+      "primary_unit_ids": [
+        "unit.pilot.g12.reasoning_transport",
+        "unit.pilot.g12.reasoning_water"
+      ],
+      "primary_competency_ids": [
+        "competency.reasoning.inventory_transport_project",
+        "competency.reasoning.water_allocation_project"
+      ],
+      "secondary_unit_ids": [],
+      "rationale": "Bounded pilot contracts cover selected outcomes, not the entire scope cell."
+    }
+  ]
+}

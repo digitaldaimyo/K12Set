@@ -1,0 +1,175 @@
+{
+  "status": "planning_estimates_not_actual_corpus_statistics",
+  "competencies": 78,
+  "units": 50,
+  "assessment_family_plans": 78,
+  "requirement_rows": 411,
+  "by_grade": [
+    {
+      "grade": 0,
+      "units": 4,
+      "competencies": 5,
+      "slots": 63,
+      "min": 2520,
+      "target": 5015,
+      "max": 8190
+    },
+    {
+      "grade": 1,
+      "units": 5,
+      "competencies": 6,
+      "slots": 80,
+      "min": 4380,
+      "target": 8720,
+      "max": 14320
+    },
+    {
+      "grade": 2,
+      "units": 5,
+      "competencies": 10,
+      "slots": 138,
+      "min": 7110,
+      "target": 13930,
+      "max": 22920
+    },
+    {
+      "grade": 3,
+      "units": 4,
+      "competencies": 7,
+      "slots": 96,
+      "min": 6930,
+      "target": 12730,
+      "max": 20040
+    },
+    {
+      "grade": 4,
+      "units": 5,
+      "competencies": 9,
+      "slots": 134,
+      "min": 9685,
+      "target": 17840,
+      "max": 28140
+    },
+    {
+      "grade": 5,
+      "units": 4,
+      "competencies": 6,
+      "slots": 95,
+      "min": 9210,
+      "target": 15870,
+      "max": 25440
+    },
+    {
+      "grade": 6,
+      "units": 4,
+      "competencies": 6,
+      "slots": 91,
+      "min": 8850,
+      "target": 15270,
+      "max": 24480
+    },
+    {
+      "grade": 7,
+      "units": 3,
+      "competencies": 7,
+      "slots": 107,
+      "min": 12980,
+      "target": 22020,
+      "max": 34920
+    },
+    {
+      "grade": 8,
+      "units": 4,
+      "competencies": 6,
+      "slots": 104,
+      "min": 13040,
+      "target": 22580,
+      "max": 36000
+    },
+    {
+      "grade": 9,
+      "units": 4,
+      "competencies": 5,
+      "slots": 95,
+      "min": 15060,
+      "target": 25775,
+      "max": 41360
+    },
+    {
+      "grade": 10,
+      "units": 4,
+      "competencies": 5,
+      "slots": 100,
+      "min": 16020,
+      "target": 27625,
+      "max": 44440
+    },
+    {
+      "grade": 11,
+      "units": 2,
+      "competencies": 4,
+      "slots": 80,
+      "min": 15135,
+      "target": 25920,
+      "max": 41700
+    },
+    {
+      "grade": 12,
+      "units": 2,
+      "competencies": 2,
+      "slots": 60,
+      "min": 11550,
+      "target": 20010,
+      "max": 32280
+    }
+  ],
+  "by_role": {
+    "contextual_reading": {
+      "slots": 200,
+      "min": 24400,
+      "target": 46340,
+      "max": 74080
+    },
+    "controlled_application": {
+      "slots": 156,
+      "min": 14130,
+      "target": 24090,
+      "max": 38460
+    },
+    "direct_instruction": {
+      "slots": 172,
+      "min": 19290,
+      "target": 34410,
+      "max": 55660
+    },
+    "integration": {
+      "slots": 51,
+      "min": 9285,
+      "target": 17595,
+      "max": 29100
+    },
+    "reinforcement": {
+      "slots": 224,
+      "min": 25270,
+      "target": 42550,
+      "max": 67880
+    },
+    "worked_application": {
+      "slots": 440,
+      "min": 40095,
+      "target": 68320,
+      "max": 109050
+    }
+  },
+  "total": {
+    "slots": 1243,
+    "min": 132470,
+    "target": 233305,
+    "max": 374230
+  },
+  "scope_status_counts": {
+    "selected_partial": 49,
+    "deferred_from_bounded_pilot": 10,
+    "cross_domain_application_only": 6
+  }
+}

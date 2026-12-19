@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+runs/
+raw/
+quarantine/
+truth/
+assessments/private/
+artifacts/
+*.zip

@@ -1,0 +1,62 @@
+{
+  "version": "0.5.0-draft",
+  "status": "proposed",
+  "core_candidate_rights": [
+    "documented_public_domain_applicable_jurisdictions",
+    "CC0",
+    "CC-BY-4.0"
+  ],
+  "restricted_or_quarantine": [
+    "sharealike",
+    "noncommercial",
+    "no_derivatives",
+    "all_rights_reserved",
+    "unknown",
+    "conflicting",
+    "custom_pending_review"
+  ],
+  "actions": [
+    "automated_retrieval",
+    "manual_retrieval",
+    "raw_retention",
+    "local_processing",
+    "hosted_processing",
+    "extraction",
+    "adaptation",
+    "training",
+    "processed_corpus_redistribution",
+    "raw_redistribution",
+    "model_release"
+  ],
+  "action_statuses": [
+    "allowed",
+    "conditional",
+    "denied",
+    "unknown",
+    "not_requested"
+  ],
+  "core_required_actions": [
+    "raw_retention",
+    "local_processing",
+    "extraction",
+    "training",
+    "processed_corpus_redistribution"
+  ],
+  "core_requires_one_retrieval_action": [
+    "automated_retrieval",
+    "manual_retrieval"
+  ],
+  "core_contextual_allowed_paths": [
+    "authentic_educational",
+    "authentic_general"
+  ],
+  "contextual_generated_fallback": false,
+  "contextual_independent_source_families_target": 2,
+  "reference_data_auto_ingestion": false,
+  "model_release_independent_review": true,
+  "search_limits": {
+    "query_attempts": 3,
+    "source_families": 2,
+    "metadata_minutes": 15
+  }
+}

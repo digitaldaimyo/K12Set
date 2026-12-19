@@ -1,0 +1,395 @@
+{
+  "version": "0.3.0-draft",
+  "status": "candidate_mapping_not_approved_coverage",
+  "source_fixture": "curriculum/fixtures/water_resource_thread.graph.json",
+  "scope_blueprint": "curriculum/blueprint/k12_scope_sequence.json",
+  "method": "Map each existing P1 competency to its current introduction grade and primary family domain. This is a candidate placement only, not an assertion that any cell or outcome is adequately covered; cross-domain review and explicit pilot selection remain pending.",
+  "cells": [
+    {
+      "scope_cell_id": "scope.g00.language",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.language.identify_statement"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g00.math",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.math.count_list"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g00.science",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g00.society",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.society.recognize_roles"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g00.reasoning",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.reasoning.group_properties"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g01.language",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g01.math",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.math.add_counts",
+        "competency.math.subtract_counts"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g01.science",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.science.classify_states"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g01.society",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g01.reasoning",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g02.language",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.language.order_events"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g02.math",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g02.science",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.science.describe_phase_change"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g02.society",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.society.identify_resource"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g02.reasoning",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g03.language",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.language.write_description"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g03.math",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.math.measure_volume"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g03.science",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g03.society",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g03.reasoning",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g04.language",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.language.explain_sequence"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g04.math",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.math.fraction_equivalence",
+        "competency.math.fraction_part_whole"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g04.science",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.science.explain_water_cycle"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g04.society",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g04.reasoning",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g05.language",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g05.math",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.math.ratio_from_quantities"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g05.science",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g05.society",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.society.describe_scarcity"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g05.reasoning",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g06.language",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g06.math",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.math.variable_expression"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g06.science",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.science.control_variables"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g06.society",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g06.reasoning",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g07.language",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g07.math",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.math.compare_ratios",
+        "competency.math.compare_unit_rates"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g07.science",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g07.society",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g07.reasoning",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.reasoning.check_feasibility"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g08.language",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g08.math",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g08.science",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.science.interpret_water_system"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g08.society",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g08.reasoning",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.reasoning.compare_options"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g09.language",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.language.evaluate_evidence"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g09.math",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.math.stock_balance"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g09.science",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g09.society",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g09.reasoning",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g10.language",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g10.math",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.math.interval_balance"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g10.science",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g10.society",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.society.explain_tradeoff"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g10.reasoning",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g11.language",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.language.write_justified_recommendation"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g11.math",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g11.science",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g11.society",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g11.reasoning",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.reasoning.robust_option"
+      ]
+    },
+    {
+      "scope_cell_id": "scope.g12.language",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g12.math",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g12.science",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g12.society",
+      "status": "unmapped_pending_selection",
+      "candidate_competency_ids": []
+    },
+    {
+      "scope_cell_id": "scope.g12.reasoning",
+      "status": "seed_candidates",
+      "candidate_competency_ids": [
+        "competency.reasoning.water_allocation_project"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1583 @@
+{
+  "blueprint_version": "0.3.0-draft",
+  "status": "proposed_scope_not_competency_registry",
+  "domains": [
+    {
+      "id": "domain.language",
+      "title": "Language and communication"
+    },
+    {
+      "id": "domain.math",
+      "title": "Mathematics and quantitative reasoning"
+    },
+    {
+      "id": "domain.science",
+      "title": "Natural sciences"
+    },
+    {
+      "id": "domain.society",
+      "title": "Social sciences and human systems"
+    },
+    {
+      "id": "domain.reasoning",
+      "title": "Logic, problem-solving and synthesis"
+    }
+  ],
+  "grades": [
+    {
+      "grade": 0,
+      "label": "K",
+      "emphasis": "Recognition",
+      "integration_scenario": {
+        "title": "Shared garden inventory",
+        "design_intent": "Read short descriptions, classify represented items, count them and identify a stated community role.",
+        "task_boundaries": "Two or more explicit facts with simple categories and small counts."
+      },
+      "scope_cell_ids": [
+        "scope.g00.language",
+        "scope.g00.math",
+        "scope.g00.science",
+        "scope.g00.society",
+        "scope.g00.reasoning"
+      ]
+    },
+    {
+      "grade": 1,
+      "label": "1",
+      "emphasis": "Description",
+      "integration_scenario": {
+        "title": "Classroom supplies",
+        "design_intent": "Interpret a short story about shared materials, add/remove counts, explain a rule and follow simple instructions.",
+        "task_boundaries": "Add/subtract and descriptions, with one explicit rule."
+      },
+      "scope_cell_ids": [
+        "scope.g01.language",
+        "scope.g01.math",
+        "scope.g01.science",
+        "scope.g01.society",
+        "scope.g01.reasoning"
+      ]
+    },
+    {
+      "grade": 2,
+      "label": "2",
+      "emphasis": "Relationships",
+      "integration_scenario": {
+        "title": "Neighborhood route and weather",
+        "design_intent": "Read directions to a place, order events, interpret stated weather/conditions and compare supplies or times.",
+        "task_boundaries": "Small textual map or route, before/after and explicitly stated quantities."
+      },
+      "scope_cell_ids": [
+        "scope.g02.language",
+        "scope.g02.math",
+        "scope.g02.science",
+        "scope.g02.society",
+        "scope.g02.reasoning"
+      ]
+    },
+    {
+      "grade": 3,
+      "label": "3",
+      "emphasis": "Structured operations",
+      "integration_scenario": {
+        "title": "Garden plot records",
+        "design_intent": "Use a rectangular area or repeated groups, compare plant observations, explain a procedure and summarize resource use.",
+        "task_boundaries": "Given dimensions, units, observations and one simple table."
+      },
+      "scope_cell_ids": [
+        "scope.g03.language",
+        "scope.g03.math",
+        "scope.g03.science",
+        "scope.g03.society",
+        "scope.g03.reasoning"
+      ]
+    },
+    {
+      "grade": 4,
+      "label": "4",
+      "emphasis": "Composition",
+      "integration_scenario": {
+        "title": "Water cycle journal",
+        "design_intent": "Describe a process in order, interpret state changes, use equal partitions/measurement and explain a settlement's stated water source.",
+        "task_boundaries": "Explicit narrative and scientific facts; no quantitative reservoir dynamics required yet."
+      },
+      "scope_cell_ids": [
+        "scope.g04.language",
+        "scope.g04.math",
+        "scope.g04.science",
+        "scope.g04.society",
+        "scope.g04.reasoning"
+      ]
+    },
+    {
+      "grade": 5,
+      "label": "5",
+      "emphasis": "Systems",
+      "integration_scenario": {
+        "title": "Food supply or shared water needs",
+        "design_intent": "Calculate ratios or decimals for stated supply and demand, explain an ecological/resource relationship, compare allocation cases.",
+        "task_boundaries": "Small system, explicit resources and descriptive constraints; not formal optimization."
+      },
+      "scope_cell_ids": [
+        "scope.g05.language",
+        "scope.g05.math",
+        "scope.g05.science",
+        "scope.g05.society",
+        "scope.g05.reasoning"
+      ]
+    },
+    {
+      "grade": 6,
+      "label": "6",
+      "emphasis": "Abstraction",
+      "integration_scenario": {
+        "title": "Test a material or growth hypothesis",
+        "design_intent": "Read a paired comparison, identify changed/control factors, evaluate a symbolic expression and write an evidence-linked claim.",
+        "task_boundaries": "Controlled textual observations; stated quantities and assumptions."
+      },
+      "scope_cell_ids": [
+        "scope.g06.language",
+        "scope.g06.math",
+        "scope.g06.science",
+        "scope.g06.society",
+        "scope.g06.reasoning"
+      ]
+    },
+    {
+      "grade": 7,
+      "label": "7",
+      "emphasis": "Formal reasoning",
+      "integration_scenario": {
+        "title": "Community transport options",
+        "design_intent": "Compute unit rates or proportional costs, test explicit feasibility constraints and explain the evidence and trade-off.",
+        "task_boundaries": "Finite alternatives, same units, clear objective and no unprovided preferences."
+      },
+      "scope_cell_ids": [
+        "scope.g07.language",
+        "scope.g07.math",
+        "scope.g07.science",
+        "scope.g07.society",
+        "scope.g07.reasoning"
+      ]
+    },
+    {
+      "grade": 8,
+      "label": "8",
+      "emphasis": "Modeling",
+      "integration_scenario": {
+        "title": "Reservoir or local network model",
+        "design_intent": "Represent linked reservoirs/flows, use a linear update or constraint check and compare sources or alternatives.",
+        "task_boundaries": "Textual topology and state, supplied rules, fixed objectives."
+      },
+      "scope_cell_ids": [
+        "scope.g08.language",
+        "scope.g08.math",
+        "scope.g08.science",
+        "scope.g08.society",
+        "scope.g08.reasoning"
+      ]
+    },
+    {
+      "grade": 9,
+      "label": "9",
+      "emphasis": "Disciplinary analysis",
+      "integration_scenario": {
+        "title": "Population or ecosystem change",
+        "design_intent": "Interpret biological mechanisms, analyze supporting and conflicting observation records, fit or compare a scoped model and explain limitations.",
+        "task_boundaries": "Supplied data and mechanisms; distinguish association, inference and uncertainty."
+      },
+      "scope_cell_ids": [
+        "scope.g09.language",
+        "scope.g09.math",
+        "scope.g09.science",
+        "scope.g09.society",
+        "scope.g09.reasoning"
+      ]
+    },
+    {
+      "grade": 10,
+      "label": "10",
+      "emphasis": "Integration",
+      "integration_scenario": {
+        "title": "Materials and industrial trade-offs",
+        "design_intent": "Compute quantities in a chemistry or resource process, compare bounded options and evaluate historical/social evidence on costs.",
+        "task_boundaries": "Chemistry/model assumptions explicit; avoid unprovided causal claims."
+      },
+      "scope_cell_ids": [
+        "scope.g10.language",
+        "scope.g10.math",
+        "scope.g10.science",
+        "scope.g10.society",
+        "scope.g10.reasoning"
+      ]
+    },
+    {
+      "grade": 11,
+      "label": "11",
+      "emphasis": "Advanced reasoning",
+      "integration_scenario": {
+        "title": "Energy system choice",
+        "design_intent": "Use stated physical equations and uncertainty bounds to compare energy options under explicit limits; communicate a supported recommendation.",
+        "task_boundaries": "Finite candidates, given conversion factors, robust feasibility and evidence rubric."
+      },
+      "scope_cell_ids": [
+        "scope.g11.language",
+        "scope.g11.math",
+        "scope.g11.science",
+        "scope.g11.society",
+        "scope.g11.reasoning"
+      ]
+    },
+    {
+      "grade": 12,
+      "label": "12",
+      "emphasis": "Synthesis",
+      "integration_scenario": {
+        "title": "Water allocation and systems capstone",
+        "design_intent": "Compose water-system interpretation, bounded stock/flow calculations, trade-off reasoning, feasible option selection and evidence-grounded reporting.",
+        "task_boundaries": "Held-out parameter/topology combinations later; score components and integrated validity."
+      },
+      "scope_cell_ids": [
+        "scope.g12.language",
+        "scope.g12.math",
+        "scope.g12.science",
+        "scope.g12.society",
+        "scope.g12.reasoning"
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "id": "scope.g00.language",
+      "grade": 0,
+      "domain_id": "domain.language",
+      "topics": [
+        "Common words and written symbols",
+        "Short meaningful statements and questions",
+        "Simple narrative and dialogue",
+        "Naming, describing and location words"
+      ],
+      "representative_outcomes": [
+        "Identify an explicitly stated person, object or property",
+        "Resolve simple relations such as named ownership and location",
+        "Complete or produce a coherent short description"
+      ],
+      "revisit": [
+        "Familiar words recur across all strands",
+        "No prerequisite claim about oral recognition"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g00.math",
+      "grade": 0,
+      "domain_id": "domain.math",
+      "topics": [
+        "Counting and cardinality",
+        "Written numerals and comparison",
+        "Shapes and relative positions described in text",
+        "Sorting and small quantities"
+      ],
+      "representative_outcomes": [
+        "Count a short list of objects",
+        "Associate small numerals with quantities and compare them",
+        "Classify shapes from stated attributes"
+      ],
+      "revisit": [
+        "Textual names and positions",
+        "Repeated counting in stories"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g00.science",
+      "grade": 0,
+      "domain_id": "domain.science",
+      "topics": [
+        "Living/nonliving things",
+        "Everyday materials",
+        "Sensory properties described in text",
+        "Weather and basic needs"
+      ],
+      "representative_outcomes": [
+        "Classify a described item by stated properties",
+        "Relate common living things to basic needs",
+        "Identify an explicitly described weather condition"
+      ],
+      "revisit": [
+        "Familiar nouns, descriptions, categories"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g00.society",
+      "grade": 0,
+      "domain_id": "domain.society",
+      "topics": [
+        "People, roles and households",
+        "Community places",
+        "Shared rules and cooperation",
+        "Familiar cultural stories"
+      ],
+      "representative_outcomes": [
+        "Match a described role to an activity",
+        "Identify a place or rule from a short story",
+        "Describe a simple example of sharing"
+      ],
+      "revisit": [
+        "Vocabulary, objects and relations"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g00.reasoning",
+      "grade": 0,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Sameness, difference and membership",
+        "Patterns",
+        "Simple order and choices",
+        "Short instructions"
+      ],
+      "representative_outcomes": [
+        "Group items by an explicit rule",
+        "Continue an unambiguous short sequence",
+        "Follow one or two written instructions"
+      ],
+      "revisit": [
+        "Counts, descriptions and categories"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g01.language",
+      "grade": 1,
+      "domain_id": "domain.language",
+      "topics": [
+        "Sentence structure",
+        "Written word patterns and spelling",
+        "Pronoun reference",
+        "Narrative sequence and literal comprehension"
+      ],
+      "representative_outcomes": [
+        "Identify who did what in a sentence",
+        "Recover an explicitly stated event in a story",
+        "Write simple sentences with appropriate punctuation"
+      ],
+      "revisit": [
+        "Common vocabulary and object descriptions"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g01.math",
+      "grade": 1,
+      "domain_id": "domain.math",
+      "topics": [
+        "Addition and subtraction",
+        "Place value foundations",
+        "Equality and comparison",
+        "Length and time concepts"
+      ],
+      "representative_outcomes": [
+        "Add or remove small quantities",
+        "Interpret an equality with an unknown represented quantity",
+        "Compare lengths or times from stated measurements"
+      ],
+      "revisit": [
+        "Counting and numeral-quantity correspondence"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g01.science",
+      "grade": 1,
+      "domain_id": "domain.science",
+      "topics": [
+        "Plant and animal structures and functions",
+        "Solid, liquid and gas descriptions",
+        "Day/night and observable sky",
+        "Materials and uses"
+      ],
+      "representative_outcomes": [
+        "Relate a stated structure to a simple function",
+        "Classify physical states using described behavior",
+        "Explain a simple material choice using stated properties"
+      ],
+      "revisit": [
+        "Basic living/nonliving categories and everyday properties"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g01.society",
+      "grade": 1,
+      "domain_id": "domain.society",
+      "topics": [
+        "Neighborhood and community roles",
+        "Work, needs and wants",
+        "Shared rules and fairness",
+        "Simple family/community history"
+      ],
+      "representative_outcomes": [
+        "Distinguish a stated need from a want in a scenario",
+        "Sequence familiar community events",
+        "Explain why a stated rule helps a shared activity"
+      ],
+      "revisit": [
+        "Roles, routines and cooperation"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g01.reasoning",
+      "grade": 1,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Comparing properties",
+        "Ordered procedures",
+        "Simple if/then rules",
+        "Identifying a missing step"
+      ],
+      "representative_outcomes": [
+        "Apply a stated conditional to an example",
+        "Follow an ordered procedure and identify its result",
+        "Find a rule violation in a small set"
+      ],
+      "revisit": [
+        "Grouping, patterns and short instructions"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g02.language",
+      "grade": 2,
+      "domain_id": "domain.language",
+      "topics": [
+        "Vocabulary in context",
+        "Events and causal connectives",
+        "Expanded sentences",
+        "Brief informational and narrative texts"
+      ],
+      "representative_outcomes": [
+        "Recover ordered events and explicit cause/effect claims",
+        "Infer a word meaning from supplied context",
+        "Retell a short story or summarize explicit information"
+      ],
+      "revisit": [
+        "Sentence relations, pronouns and punctuation"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g02.math",
+      "grade": 2,
+      "domain_id": "domain.math",
+      "topics": [
+        "Place value and multi-digit arithmetic",
+        "Equal groups and repeated addition",
+        "Money and time quantities",
+        "Tables and simple measurement"
+      ],
+      "representative_outcomes": [
+        "Add and subtract multi-digit values in scoped problems",
+        "Count equal groups",
+        "Read a small text table and compare entries"
+      ],
+      "revisit": [
+        "Small arithmetic, equality, lengths and times"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g02.science",
+      "grade": 2,
+      "domain_id": "domain.science",
+      "topics": [
+        "Water states and temperature change",
+        "Habitats and simple food relations",
+        "Weather patterns",
+        "Earth materials and observable changes"
+      ],
+      "representative_outcomes": [
+        "Describe qualitative state transitions",
+        "Relate habitat conditions to organism needs",
+        "Distinguish a repeated observation from a single event"
+      ],
+      "revisit": [
+        "Material states, structures and weather"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g02.society",
+      "grade": 2,
+      "domain_id": "domain.society",
+      "topics": [
+        "Map legends and locations",
+        "Local geography and resources",
+        "Past versus present",
+        "Exchange and community needs"
+      ],
+      "representative_outcomes": [
+        "Interpret a simple textual map or coordinate-like legend",
+        "Sequence dated events",
+        "Identify how a stated resource serves a need"
+      ],
+      "revisit": [
+        "Community roles, needs/wants and rules"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g02.reasoning",
+      "grade": 2,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Multiple conditions",
+        "Explicit cause/effect versus sequence",
+        "Simple records and data labels",
+        "Procedure tracing"
+      ],
+      "representative_outcomes": [
+        "Apply two stated conditions",
+        "Distinguish temporal order from an explicit causal claim",
+        "Trace an instruction sequence using labeled state"
+      ],
+      "revisit": [
+        "If/then rules, event order and categories"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g03.language",
+      "grade": 3,
+      "domain_id": "domain.language",
+      "topics": [
+        "Paragraph structure and main idea",
+        "Descriptive and procedural writing",
+        "Word parts and multiple meanings",
+        "Poems, stories and informational passages"
+      ],
+      "representative_outcomes": [
+        "Find a main idea and relevant supporting detail",
+        "Compose a coherent paragraph using supplied facts",
+        "Explain a simple process in correct order"
+      ],
+      "revisit": [
+        "Event ordering, sentence relations and context clues"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g03.math",
+      "grade": 3,
+      "domain_id": "domain.math",
+      "topics": [
+        "Multiplication and division",
+        "Factors and equal groups",
+        "Unit fractions and number lines represented in text",
+        "Perimeter, area and measurement",
+        "Frequency tables"
+      ],
+      "representative_outcomes": [
+        "Solve multiplication/division problems",
+        "Interpret simple equal partitions",
+        "Calculate perimeter or area in stated rectangular contexts",
+        "Read counts in a table"
+      ],
+      "revisit": [
+        "Repeated addition, place value, compatible measurements"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g03.science",
+      "grade": 3,
+      "domain_id": "domain.science",
+      "topics": [
+        "Life cycles and organisms",
+        "Forces from pushes/pulls",
+        "Measurement of matter and conditions",
+        "Rocks, soils and surface changes"
+      ],
+      "representative_outcomes": [
+        "Explain a simple life-cycle sequence",
+        "Predict qualitative effect of a stated push/pull under simple conditions",
+        "Record and compare stated measurements"
+      ],
+      "revisit": [
+        "Habitat needs, material states and observations"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g03.society",
+      "grade": 3,
+      "domain_id": "domain.society",
+      "topics": [
+        "Regions, landforms and settlement",
+        "Agriculture and goods",
+        "Historical chronology and artifacts",
+        "Cultural practices, stories and local governance"
+      ],
+      "representative_outcomes": [
+        "Interpret region descriptions and locate relative places",
+        "Explain a stated link between resources and settlement",
+        "Extract evidence from a short historical account"
+      ],
+      "revisit": [
+        "Map legends, resource use and timelines"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g03.reasoning",
+      "grade": 3,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Multi-step instructions and decomposition",
+        "Sequence algorithms",
+        "Repetition and input/output",
+        "Simple evidence comparison"
+      ],
+      "representative_outcomes": [
+        "Decompose a task into ordered steps",
+        "Trace a bounded repeated operation",
+        "Compare two descriptions and identify agreement/disagreement"
+      ],
+      "revisit": [
+        "Conditions, data labels and basic arithmetic"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g04.language",
+      "grade": 4,
+      "domain_id": "domain.language",
+      "topics": [
+        "Summarizing and paraphrasing",
+        "Text structure and transitions",
+        "Grammar in longer sentences",
+        "Fiction, drama and poetry",
+        "Technical instructions"
+      ],
+      "representative_outcomes": [
+        "Summarize a passage without changing key facts",
+        "Explain connections among steps or ideas",
+        "Identify a narrative perspective or explicitly supported theme"
+      ],
+      "revisit": [
+        "Paragraphs, main ideas and contextual vocabulary"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g04.math",
+      "grade": 4,
+      "domain_id": "domain.math",
+      "topics": [
+        "Fraction representation, equivalence and comparison",
+        "Multi-digit computation",
+        "Angles, symmetry and geometry",
+        "Metric units and conversions",
+        "Tables and representations"
+      ],
+      "representative_outcomes": [
+        "Justify equivalent fractions",
+        "Solve scoped multi-digit problems",
+        "Compute simple conversions using stated conversion factors",
+        "Interpret shape relations from textual specifications"
+      ],
+      "revisit": [
+        "Unit fractions, factors, measurement and tables"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g04.science",
+      "grade": 4,
+      "domain_id": "domain.science",
+      "topics": [
+        "Water cycle and reservoirs",
+        "Energy transfer through heat/light/sound",
+        "Food chains and adaptation examples",
+        "Earth processes and simple mechanisms"
+      ],
+      "representative_outcomes": [
+        "Explain state changes in a water-cycle sequence",
+        "Describe qualitative energy transfer",
+        "Trace food-chain relations",
+        "Compare mechanisms using supplied observations"
+      ],
+      "revisit": [
+        "Life cycles, materials, forces and measurement"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g04.society",
+      "grade": 4,
+      "domain_id": "domain.society",
+      "topics": [
+        "Physical/human geography",
+        "Early agriculture and ancient societies in multiple regions",
+        "Exchange routes and goods",
+        "Community institutions, arts and historical sources"
+      ],
+      "representative_outcomes": [
+        "Compare how geography influenced described settlements",
+        "Place representative societies/events on a supplied timeline",
+        "Explain a stated trade relation and identify evidence"
+      ],
+      "revisit": [
+        "Settlement, maps, resources and historical records"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g04.reasoning",
+      "grade": 4,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Rules, exceptions and classification",
+        "Flow-like textual procedures",
+        "Variables as named stored values",
+        "Debugging simple sequences"
+      ],
+      "representative_outcomes": [
+        "Trace and repair a short rule-based procedure",
+        "Distinguish exception from rule",
+        "Follow value updates through a short sequence"
+      ],
+      "revisit": [
+        "Repetition, data labels and decomposition"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g05.language",
+      "grade": 5,
+      "domain_id": "domain.language",
+      "topics": [
+        "Longer informational and narrative texts",
+        "Reading tables alongside prose",
+        "Comparing sources and genres",
+        "Explanation and evidence-linked writing"
+      ],
+      "representative_outcomes": [
+        "Integrate relevant information across text and tables",
+        "Compare authors' claims or viewpoints using text",
+        "Produce an organized explanation with evidence"
+      ],
+      "revisit": [
+        "Summaries, text structures and grammar"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g05.math",
+      "grade": 5,
+      "domain_id": "domain.math",
+      "topics": [
+        "Fraction operations",
+        "Decimal arithmetic",
+        "Ratios and multiplicative comparison",
+        "Volume and unit conversion",
+        "Mean, median and data displays described in text"
+      ],
+      "representative_outcomes": [
+        "Calculate with fractions/decimals",
+        "Express a ratio or compare scaling",
+        "Compute rectangular volume and compatible unit conversions",
+        "Summarize a small numerical dataset"
+      ],
+      "revisit": [
+        "Operations, equivalence, geometry and measurement"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g05.science",
+      "grade": 5,
+      "domain_id": "domain.science",
+      "topics": [
+        "Ecosystems and material cycles",
+        "Matter conservation and mixtures",
+        "Earth systems and weather",
+        "Solar system and scale"
+      ],
+      "representative_outcomes": [
+        "Trace material movement through a simple ecosystem",
+        "Distinguish mixture processes from state changes",
+        "Relate interacting Earth systems",
+        "Explain stated relative astronomical scales"
+      ],
+      "revisit": [
+        "Food chains, water cycle, energy and measurement"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g05.society",
+      "grade": 5,
+      "domain_id": "domain.society",
+      "topics": [
+        "Civilizations, networks and trade",
+        "Migration and cultural exchange",
+        "Scarcity, markets and basic institutions",
+        "Comparative governance and cultural works"
+      ],
+      "representative_outcomes": [
+        "Compare two societies using explicit dimensions",
+        "Explain how limited resources constrain exchange",
+        "Interpret a historical source in its context"
+      ],
+      "revisit": [
+        "Ancient societies, maps, institutions and timelines"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g05.reasoning",
+      "grade": 5,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Nested conditions and iteration",
+        "Representing simple systems",
+        "Testing examples and counterexamples",
+        "Structured data and rule-based simulation"
+      ],
+      "representative_outcomes": [
+        "Trace a short conditional loop",
+        "Identify a counterexample to a general claim",
+        "Update a simple represented system over discrete steps"
+      ],
+      "revisit": [
+        "Stored values, procedures, arithmetic and rules"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g06.language",
+      "grade": 6,
+      "domain_id": "domain.language",
+      "topics": [
+        "Claim/evidence/reasoning",
+        "Academic vocabulary and morphology",
+        "Summaries of multiple passages",
+        "Informative, argumentative and literary reading"
+      ],
+      "representative_outcomes": [
+        "Identify a claim and supporting evidence",
+        "Distinguish an assertion from a quotation or paraphrase",
+        "Write a concise supported explanation with clear references"
+      ],
+      "revisit": [
+        "Evidence links, author viewpoint and source comparison"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g06.math",
+      "grade": 6,
+      "domain_id": "domain.math",
+      "topics": [
+        "Signed numbers and rational operations",
+        "Variables and expressions",
+        "Ratios, rates and percentages",
+        "Coordinate representations and descriptive statistics"
+      ],
+      "representative_outcomes": [
+        "Evaluate symbolic expressions",
+        "Use signed quantities and proportional reasoning in context",
+        "Interpret coordinate pairs or text tables",
+        "Explain variability in small datasets"
+      ],
+      "revisit": [
+        "Fractions, decimals, ratios and measurement"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g06.science",
+      "grade": 6,
+      "domain_id": "domain.science",
+      "topics": [
+        "Cells and organization of living systems",
+        "Particles and states of matter",
+        "Energy in systems",
+        "Experimental controls, measurement and uncertainty"
+      ],
+      "representative_outcomes": [
+        "Relate cell structures to functions from text",
+        "Explain particle-level accounts of material changes",
+        "Identify independent/dependent/control factors",
+        "Recognize limitations of measurements"
+      ],
+      "revisit": [
+        "Organisms, materials, energy and observations"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g06.society",
+      "grade": 6,
+      "domain_id": "domain.society",
+      "topics": [
+        "Historical inquiry and chronology across regions",
+        "Geography, human/environment relationships",
+        "Institutions and political authority",
+        "Production, specialization and exchange"
+      ],
+      "representative_outcomes": [
+        "Distinguish primary/secondary evidence by context",
+        "Compare stated explanations for settlement or change",
+        "Trace a simple supply chain and institutional roles"
+      ],
+      "revisit": [
+        "Ancient societies, scarcity and maps"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g06.reasoning",
+      "grade": 6,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Variables, data types and expressions",
+        "Assertions and logical connectives",
+        "Hypothesis versus evidence",
+        "Algorithms using state, inputs and outputs"
+      ],
+      "representative_outcomes": [
+        "Evaluate simple logical expressions",
+        "Trace variable updates and conditionals",
+        "State a testable hypothesis and identify relevant evidence"
+      ],
+      "revisit": [
+        "Conditions, counters, procedural traces and evidence"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g07.language",
+      "grade": 7,
+      "domain_id": "domain.language",
+      "topics": [
+        "Argument and counterargument",
+        "Figurative language and narrative structure",
+        "Technical explanation",
+        "Evaluating source relevance"
+      ],
+      "representative_outcomes": [
+        "State and address a counterargument",
+        "Interpret figurative expression with textual support",
+        "Identify evidence relevant to a technical claim"
+      ],
+      "revisit": [
+        "Claim/evidence separation and multi-passage summaries"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g07.math",
+      "grade": 7,
+      "domain_id": "domain.math",
+      "topics": [
+        "Proportionality and unit rates",
+        "Linear equations and inequalities",
+        "Scale, circles and geometry",
+        "Probability and sampling foundations"
+      ],
+      "representative_outcomes": [
+        "Solve proportional and linear problems",
+        "Interpret inequality constraints",
+        "Calculate geometry from given dimensions",
+        "Compare simple probabilities and flag biased samples"
+      ],
+      "revisit": [
+        "Variables, ratio/rate, coordinate and data operations"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g07.science",
+      "grade": 7,
+      "domain_id": "domain.science",
+      "topics": [
+        "Motion, forces and interactions",
+        "Energy transfer and conservation in simple systems",
+        "Reproduction and inherited/environmental traits",
+        "Ecosystem populations"
+      ],
+      "representative_outcomes": [
+        "Use stated quantities to reason about simple motion or forces",
+        "Trace energy flows",
+        "Distinguish inherited/environmental influences from examples",
+        "Explain a population interaction"
+      ],
+      "revisit": [
+        "Cells, energy, particles and controlled comparisons"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g07.society",
+      "grade": 7,
+      "domain_id": "domain.society",
+      "topics": [
+        "Trade networks and state formation",
+        "Institutions, law and civic participation",
+        "Historical change and contact",
+        "Prices, incentives and resource constraints"
+      ],
+      "representative_outcomes": [
+        "Analyze a stated trade route and incentives",
+        "Compare institutional rules without assuming one model universal",
+        "Explain a historical change using multiple supported causes"
+      ],
+      "revisit": [
+        "Historical inquiry, geography and exchange"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g07.reasoning",
+      "grade": 7,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Logical inference and counterexamples",
+        "Feasibility and constraints",
+        "Pseudocode, loops and collections",
+        "Testing and debugging"
+      ],
+      "representative_outcomes": [
+        "Determine whether a conclusion follows from stated premises",
+        "Check all stated constraints",
+        "Trace and test a short loop over a list",
+        "Identify a counterexample in a bounded domain"
+      ],
+      "revisit": [
+        "Data types, logical connectives and hypothesis testing"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g08.language",
+      "grade": 8,
+      "domain_id": "domain.language",
+      "topics": [
+        "Multi-source synthesis",
+        "Rhetoric and argument structure",
+        "Textual analysis across genres",
+        "Precise technical writing and data interpretation"
+      ],
+      "representative_outcomes": [
+        "Synthesize agreeing/conflicting sources while preserving attribution",
+        "Identify rhetorical choices and limitations",
+        "Produce a structured explanation grounded in text and tables"
+      ],
+      "revisit": [
+        "Counterarguments, source relevance and explanation"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g08.math",
+      "grade": 8,
+      "domain_id": "domain.math",
+      "topics": [
+        "Functions and linear models",
+        "Systems of linear equations",
+        "Transformations, similarity and Pythagorean relationships",
+        "Scatter data and association"
+      ],
+      "representative_outcomes": [
+        "Relate rules, tables and textual graph descriptions",
+        "Solve small linear systems",
+        "Use similarity/geometry in context",
+        "Distinguish association from established causation"
+      ],
+      "revisit": [
+        "Equations, inequalities, proportionality and coordinates"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g08.science",
+      "grade": 8,
+      "domain_id": "domain.science",
+      "topics": [
+        "Atoms and molecules",
+        "Physical/chemical changes and conservation",
+        "Earth-climate systems and linked reservoirs",
+        "Evolution evidence and ecological change"
+      ],
+      "representative_outcomes": [
+        "Explain rearrangement of matter using a simple particle model",
+        "Calculate compatible reservoir totals and trace transfers",
+        "Interpret supplied evidence of ecological or evolutionary change"
+      ],
+      "revisit": [
+        "Energy, cells, traits, material cycles and data"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g08.society",
+      "grade": 8,
+      "domain_id": "domain.society",
+      "topics": [
+        "Comparative societies and governance",
+        "Cultural encounters and historical continuity/change",
+        "Population and migration",
+        "Markets and distribution"
+      ],
+      "representative_outcomes": [
+        "Compare institutional arrangements and their stipulated consequences",
+        "Interpret demographic data and multiple historical accounts",
+        "Explain trade-offs in allocation"
+      ],
+      "revisit": [
+        "Law, trade, historical evidence and maps"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g08.reasoning",
+      "grade": 8,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Modeling, feedback and interacting parts",
+        "Algorithm design, parameters and functions",
+        "Data analysis and simulation",
+        "Selecting feasible alternatives"
+      ],
+      "representative_outcomes": [
+        "Represent a system state and update rule",
+        "Compare two algorithms against stated criteria",
+        "Use a model to predict a new case",
+        "Choose an option satisfying constraints"
+      ],
+      "revisit": [
+        "Pseudocode, constraints, variables, rates and test cases"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g09.language",
+      "grade": 9,
+      "domain_id": "domain.language",
+      "topics": [
+        "Literary interpretation and analytical essays",
+        "Discipline-specific nonfiction",
+        "Source credibility and citation",
+        "Distinguishing evidence from inference"
+      ],
+      "representative_outcomes": [
+        "Support a literary interpretation with relevant textual detail",
+        "Assess a factual claim against supplied evidence",
+        "Write a coherent analysis using source attribution"
+      ],
+      "revisit": [
+        "Multi-source synthesis, rhetoric and argument"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g09.math",
+      "grade": 9,
+      "domain_id": "domain.math",
+      "topics": [
+        "Algebraic equivalence",
+        "Quadratic functions and polynomial operations",
+        "Geometry reasoning and proof",
+        "Systems of equations and modeling",
+        "Distributions and statistics"
+      ],
+      "representative_outcomes": [
+        "Transform and solve scoped algebraic equations",
+        "Interpret linear/quadratic model behavior",
+        "Justify a geometric conclusion from stated premises",
+        "Analyze a data distribution"
+      ],
+      "revisit": [
+        "Functions, similarity, coordinate and linear modeling"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g09.science",
+      "grade": 9,
+      "domain_id": "domain.science",
+      "topics": [
+        "Cellular processes and metabolism",
+        "Genetics and variation",
+        "Natural selection and ecosystems",
+        "Scientific evidence and model limits"
+      ],
+      "representative_outcomes": [
+        "Interpret basic inheritance models probabilistically",
+        "Explain cellular material/energy relationships",
+        "Compare evidence for evolutionary or ecological explanations",
+        "Identify model assumptions"
+      ],
+      "revisit": [
+        "Cells, traits, populations, conservation and evidence"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g09.society",
+      "grade": 9,
+      "domain_id": "domain.society",
+      "topics": [
+        "Global early modern encounters and exchange",
+        "Scientific and technological change",
+        "Colonialism, institutions and historical perspectives",
+        "Historical data and geography"
+      ],
+      "representative_outcomes": [
+        "Contextualize events using chronology and geographical connections",
+        "Compare primary evidence and interpretations",
+        "Explain technological or institutional change with multiple factors"
+      ],
+      "revisit": [
+        "Trade networks, migration and inquiry"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g09.reasoning",
+      "grade": 9,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Formal reasoning and proof/counterexample",
+        "Modular algorithms and functions",
+        "Representation choices and data structures",
+        "Experiment and model comparison"
+      ],
+      "representative_outcomes": [
+        "Evaluate validity independently of plausibility",
+        "Trace or write small modular pseudocode",
+        "Compare representations for a given task",
+        "Diagnose a model's mismatch with data"
+      ],
+      "revisit": [
+        "Logic, simulation, parameterized functions and evidence"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g10.language",
+      "grade": 10,
+      "domain_id": "domain.language",
+      "topics": [
+        "Advanced argument and source evaluation",
+        "Comparative literature and essays",
+        "Technical reports and revision",
+        "Quantitative claims in prose"
+      ],
+      "representative_outcomes": [
+        "Compare conflicting accounts and indicate uncertainty",
+        "Integrate a table/model result into a justified report",
+        "Revise for accuracy, clarity and audience"
+      ],
+      "revisit": [
+        "Source attribution, literary analysis and evidence"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g10.math",
+      "grade": 10,
+      "domain_id": "domain.math",
+      "topics": [
+        "Exponents, exponentials and logarithms foundations",
+        "Nonlinear models",
+        "Counting and conditional probability",
+        "Sampling variability",
+        "Bounds and interval reasoning"
+      ],
+      "representative_outcomes": [
+        "Compare growth models",
+        "Solve scoped exponential/logarithmic problems",
+        "Calculate conditional probabilities with stated assumptions",
+        "Bound outputs of additive models"
+      ],
+      "revisit": [
+        "Quadratics, functions, statistics and proportionality"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g10.science",
+      "grade": 10,
+      "domain_id": "domain.science",
+      "topics": [
+        "Atomic structure and periodic relationships",
+        "Chemical bonding and reactions",
+        "Balancing equations, amount and energy",
+        "Climate and material systems"
+      ],
+      "representative_outcomes": [
+        "Interpret periodic or bonding patterns from supplied facts",
+        "Balance simple chemical equations and reason about conserved quantities",
+        "Use proportional quantities in reaction models",
+        "State assumptions in chemical/environmental explanations"
+      ],
+      "revisit": [
+        "Atoms, particles, conservation, ratios and energy"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g10.society",
+      "grade": 10,
+      "domain_id": "domain.society",
+      "topics": [
+        "Industrialization, urbanization and labor",
+        "Modern institutions and global conflicts in broad context",
+        "Economics, opportunity cost and market behavior",
+        "Media, culture and demographic evidence"
+      ],
+      "representative_outcomes": [
+        "Analyze causes/consequences of industrial or institutional change",
+        "Compare economic policies or choices under supplied assumptions",
+        "Evaluate historical and media evidence and identify bias/limitations"
+      ],
+      "revisit": [
+        "Institutions, cultural encounters, prices and source analysis"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g10.reasoning",
+      "grade": 10,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Algorithmic abstraction and complexity intuition",
+        "Structured programming and tests",
+        "Confounding and inference",
+        "Multi-criteria model evaluation"
+      ],
+      "representative_outcomes": [
+        "Trace algorithm costs for simple bounded inputs",
+        "Define cases and tests for a small procedure",
+        "Identify confounding in a reported result",
+        "Compare models by explicit evidence and constraints"
+      ],
+      "revisit": [
+        "Formal logic, modularity, simulation and probability"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g11.language",
+      "grade": 11,
+      "domain_id": "domain.language",
+      "topics": [
+        "Advanced analytical and creative writing",
+        "Scientific and historical source synthesis",
+        "Rhetoric across audiences",
+        "Research proposal and evidence-grounded recommendation"
+      ],
+      "representative_outcomes": [
+        "Develop a reasoned recommendation using multiple sources",
+        "Qualify claims according to evidence strength",
+        "Explain audience and rhetorical choices",
+        "Write a bounded research proposal"
+      ],
+      "revisit": [
+        "Technical reports, source evaluation and uncertainty"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g11.math",
+      "grade": 11,
+      "domain_id": "domain.math",
+      "topics": [
+        "Trigonometry and vectors",
+        "Advanced functions, rates of change and discrete sequences",
+        "Inferential statistics foundations",
+        "Model fitting and error"
+      ],
+      "representative_outcomes": [
+        "Use trig/vector components in scoped numerical tasks",
+        "Interpret rate of change from data or equations",
+        "Compare estimates and sampling variability",
+        "Quantify model error under supplied rules"
+      ],
+      "revisit": [
+        "Geometry, nonlinear models, probability and algebra"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g11.science",
+      "grade": 11,
+      "domain_id": "domain.science",
+      "topics": [
+        "Mechanics and conservation laws",
+        "Waves and electricity",
+        "Quantitative energy and matter models",
+        "Measurement, error and engineering constraints"
+      ],
+      "representative_outcomes": [
+        "Apply simplified mechanics or circuit models with given values",
+        "Compare energy/wave quantities",
+        "Check conservation and units",
+        "Evaluate predictions against observations"
+      ],
+      "revisit": [
+        "Forces, chemistry, functions, trigonometry and evidence"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g11.society",
+      "grade": 11,
+      "domain_id": "domain.society",
+      "topics": [
+        "Government institutions, rights and competing perspectives",
+        "Micro/macro economic mechanisms",
+        "Modern global interdependence",
+        "Public evidence and policy trade-offs"
+      ],
+      "representative_outcomes": [
+        "Compare governance mechanisms in their stated contexts",
+        "Reason about economic effects under explicit assumptions",
+        "Interpret conflicting public evidence and qualify conclusions"
+      ],
+      "revisit": [
+        "Industrial/social change, market behavior, history and data"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g11.reasoning",
+      "grade": 11,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Robustness, optimization and trade-offs",
+        "Algorithm verification and simulation",
+        "Statistical inference and causal limits",
+        "Multi-source decision analysis"
+      ],
+      "representative_outcomes": [
+        "Choose a feasible option robust to bounded uncertainty",
+        "Evaluate a simulation against limitations and test cases",
+        "Distinguish causal interpretations from association",
+        "Justify decision criteria"
+      ],
+      "revisit": [
+        "Constraints, programming, probability, model evaluation and evidence"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g12.language",
+      "grade": 12,
+      "domain_id": "domain.language",
+      "topics": [
+        "Research synthesis and technical communication",
+        "Literary/cultural synthesis",
+        "Argument revision and critique",
+        "Documentation and explicit uncertainty"
+      ],
+      "representative_outcomes": [
+        "Synthesize a bounded evidence collection into a defensible report",
+        "Distinguish result, interpretation, limitation and future work",
+        "Produce and critique precise documentation or analytical writing"
+      ],
+      "revisit": [
+        "All preceding literacy, genre and argument capabilities"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g12.math",
+      "grade": 12,
+      "domain_id": "domain.math",
+      "topics": [
+        "Integrated quantitative modeling and estimation",
+        "Optimization under stated constraints",
+        "Sensitivity and uncertainty",
+        "Introductory limiting/change concepts as appropriate"
+      ],
+      "representative_outcomes": [
+        "Choose and justify a mathematical representation",
+        "Solve a multi-step model using earlier algebra/geometry/probability",
+        "Compare solutions under changed parameters",
+        "Report units and uncertainty"
+      ],
+      "revisit": [
+        "Operations through functions, statistics, trigonometry and bounds"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g12.science",
+      "grade": 12,
+      "domain_id": "domain.science",
+      "topics": [
+        "Integrated Earth/life/physical systems",
+        "Engineering design and conservation",
+        "Research methods and reproducible evidence",
+        "Model limitations"
+      ],
+      "representative_outcomes": [
+        "Combine scientific principles in a constrained engineering/environmental task",
+        "Evaluate and revise a model using new evidence",
+        "Specify a reproducible investigation with measurable outcomes"
+      ],
+      "revisit": [
+        "Scientific mechanisms, experiments, quantitative models and error"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g12.society",
+      "grade": 12,
+      "domain_id": "domain.society",
+      "topics": [
+        "Comparative political/economic and historical systems",
+        "Community and environmental resource decisions",
+        "Technology and society",
+        "Cultural narratives and public reasoning"
+      ],
+      "representative_outcomes": [
+        "Analyze competing policy/resource options with explicit costs and benefits",
+        "Integrate historical/contextual evidence with data",
+        "Explain uncertainties and distinct stakeholder perspectives"
+      ],
+      "revisit": [
+        "Historical inquiry, economics, geography, civics and source evaluation"
+      ],
+      "status": "proposed_scope"
+    },
+    {
+      "id": "scope.g12.reasoning",
+      "grade": 12,
+      "domain_id": "domain.reasoning",
+      "topics": [
+        "Interdisciplinary composition and design",
+        "Algorithmic/model integration",
+        "Verification, optimization and robustness",
+        "Research and alternative explanations"
+      ],
+      "representative_outcomes": [
+        "Decompose an unfamiliar integrated problem",
+        "Compose learned methods to solve it",
+        "Verify constraints and test sensitivity",
+        "Compare explanations and present limitations"
+      ],
+      "revisit": [
+        "Formal logic, computation, simulation, uncertainty and evidence"
+      ],
+      "status": "proposed_scope"
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "catalog_version": "0.5.0-draft",
+  "status": "unapproved_collection_candidates",
+  "sources": [
+    {
+      "id": "src.storyweaver",
+      "name": "StoryWeaver (Pratham Books)",
+      "source_family_id": "family.pratham",
+      "discovery_url": "https://storyweaver.org.in/",
+      "policy_evidence_urls": [
+        "https://prathambooks.org/cc/",
+        "https://www.pratham.org/2020/11/16/9859/"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "core_screening_candidate",
+      "expected_rights": "CC BY 4.0 candidate; verify work/translation",
+      "grade_min": 0,
+      "grade_max": 5,
+      "domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "language",
+        "society"
+      ],
+      "candidate_pathways": [
+        "authentic_educational",
+        "authentic_general"
+      ],
+      "proposed_access_method": "approved publisher item download/manual",
+      "review_notes": "Check text origin, translation, illustration and third-party terms; early readership does not imply precise grade fit.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.african_storybook",
+      "name": "African Storybook",
+      "source_family_id": "family.african_storybook",
+      "discovery_url": "https://africanstorybook.org/",
+      "policy_evidence_urls": [
+        "https://www.africanstorybook.org/privacy.html"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "core_screening_candidate",
+      "expected_rights": "Mixed open terms; CC BY eligible items only; NC separate",
+      "grade_min": 0,
+      "grade_max": 5,
+      "domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "language",
+        "society"
+      ],
+      "candidate_pathways": [
+        "authentic_educational",
+        "authentic_general"
+      ],
+      "proposed_access_method": "approved publisher item download/manual",
+      "review_notes": "Verify exact item, translator, illustrator and license.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.im_2019_2021",
+      "name": "Illustrative Mathematics curriculum (2019\u20132021 edition)",
+      "source_family_id": "family.illustrative_math",
+      "discovery_url": "https://im.kendallhunt.com/",
+      "policy_evidence_urls": [
+        "https://illustrativemathematics.org/licensing-information/",
+        "https://illustrativemathematics.org/terms-of-use/"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "core_screening_candidate",
+      "expected_rights": "Publisher identifies 2019\u20132021 edition as CC BY 4.0",
+      "grade_min": 0,
+      "grade_max": 12,
+      "domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "math",
+        "reasoning"
+      ],
+      "candidate_pathways": [
+        "authentic_educational"
+      ],
+      "proposed_access_method": "authorized edition-specific access/download/manual",
+      "review_notes": "Confirm actual version/grade availability; third-party exclusions; do not substitute 2024 edition.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.gutenberg",
+      "name": "Project Gutenberg",
+      "source_family_id": "family.gutenberg_original_works",
+      "discovery_url": "https://www.gutenberg.org/",
+      "policy_evidence_urls": [
+        "https://www.gutenberg.org/policy/license",
+        "https://www.gutenberg.org/policy/robot_access.html"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "core_screening_candidate",
+      "expected_rights": "Per-work US PD or explicit license; jurisdiction check",
+      "grade_min": 0,
+      "grade_max": 12,
+      "domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "language"
+      ],
+      "candidate_pathways": [
+        "authentic_general",
+        "authentic_educational"
+      ],
+      "proposed_access_method": "official permitted harvest endpoint/mirror or manual access",
+      "review_notes": "No robot scraping ordinary pages; per-title status, edition, notices and original work lineage.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.loc_books",
+      "name": "Library of Congress selected digitized books and local history",
+      "source_family_id": "family.loc_collections",
+      "discovery_url": "https://www.loc.gov/collections/selected-digitized-books/",
+      "policy_evidence_urls": [
+        "https://www.loc.gov/collections/selected-digitized-books/about-this-collection/rights-and-access/",
+        "https://www.loc.gov/collections/united-states-local-history-collection/about-this-collection/rights-and-access/",
+        "https://www.loc.gov/legal/"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "core_screening_candidate",
+      "expected_rights": "Item-specific PD or cleared rights",
+      "grade_min": 0,
+      "grade_max": 12,
+      "domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "society",
+        "language"
+      ],
+      "candidate_pathways": [
+        "authentic_general",
+        "authentic_educational"
+      ],
+      "proposed_access_method": "authorized item API/download/manual",
+      "review_notes": "Historical age and OCR quality, third-party rights, original works.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.nara",
+      "name": "National Archives records",
+      "source_family_id": "family.nara_original_records",
+      "discovery_url": "https://www.archives.gov/",
+      "policy_evidence_urls": [
+        "https://www.archives.gov/faqs",
+        "https://www.archives.gov/research/still-pictures/permissions"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "core_screening_candidate",
+      "expected_rights": "US government-origin PD candidate; donated/third-party exceptions",
+      "grade_min": 4,
+      "grade_max": 12,
+      "domains": [
+        "language",
+        "society",
+        "math",
+        "science",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "society"
+      ],
+      "candidate_pathways": [
+        "authentic_general"
+      ],
+      "proposed_access_method": "approved catalog download/manual",
+      "review_notes": "Per-record rights; historical context, identity and privacy; no individual records by default.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.usgs_water",
+      "name": "USGS Water Science School",
+      "source_family_id": "family.usgs",
+      "discovery_url": "https://www.usgs.gov/special-topics/water-science-school/learn-about-water",
+      "policy_evidence_urls": [
+        "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+        "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "core_screening_candidate",
+      "expected_rights": "USGS-produced PD in US; third-party exceptions",
+      "grade_min": 1,
+      "grade_max": 12,
+      "domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "science"
+      ],
+      "candidate_pathways": [
+        "authentic_educational",
+        "authentic_general"
+      ],
+      "proposed_access_method": "authorized public passage extraction/manual",
+      "review_notes": "Verify authorship and rights, exclude third-party figures/captions, stage review.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.noaa_education",
+      "name": "NOAA education resource collections",
+      "source_family_id": "family.noaa",
+      "discovery_url": "https://www.noaa.gov/education/resource-collections",
+      "policy_evidence_urls": [
+        "https://www.noaa.gov/office-education/outreach-communication/faq",
+        "https://oceanservice.noaa.gov/disclaimer.html"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "core_screening_candidate",
+      "expected_rights": "NOAA-produced PD candidate except indicated third-party content",
+      "grade_min": 1,
+      "grade_max": 12,
+      "domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "science"
+      ],
+      "candidate_pathways": [
+        "authentic_educational",
+        "authentic_general"
+      ],
+      "proposed_access_method": "authorized public passage extraction/manual",
+      "review_notes": "Partner resources independently reviewed; credit and mark edits.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.carpentries",
+      "name": "The Carpentries lessons",
+      "source_family_id": "family.carpentries",
+      "discovery_url": "https://carpentries.org/",
+      "policy_evidence_urls": [
+        "https://carpentries.org/license/"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "core_screening_candidate",
+      "expected_rights": "Site text CC BY default; lesson/part terms verified separately",
+      "grade_min": 6,
+      "grade_max": 12,
+      "domains": [
+        "reasoning",
+        "language",
+        "math",
+        "science"
+      ],
+      "preferred_domains": [
+        "reasoning"
+      ],
+      "candidate_pathways": [
+        "authentic_educational"
+      ],
+      "proposed_access_method": "authorized lesson snapshot/download",
+      "review_notes": "Verify actual lesson/version, code/prose rights, complexity and prerequisites.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.census_data",
+      "name": "Census public aggregate data",
+      "source_family_id": "family.census",
+      "discovery_url": "https://data.census.gov/",
+      "policy_evidence_urls": [
+        "https://www.census.gov/about/policies/citation.html"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "reference_data_review",
+      "expected_rights": "Per-dataset rights and access review",
+      "grade_min": 4,
+      "grade_max": 12,
+      "domains": [
+        "math",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "math",
+        "society"
+      ],
+      "candidate_pathways": [],
+      "proposed_access_method": "authorized aggregate dataset download/API",
+      "review_notes": "Reference-only by default; no microdata; citation guidance is not license.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.world_bank_data",
+      "name": "World Bank open data",
+      "source_family_id": "family.world_bank",
+      "discovery_url": "https://datacatalog.worldbank.org/",
+      "policy_evidence_urls": [
+        "https://datacatalog.worldbank.org/public-licenses",
+        "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "reference_data_review",
+      "expected_rights": "CC BY 4.0 default for applicable WB-produced open data; additional terms/exceptions",
+      "grade_min": 6,
+      "grade_max": 12,
+      "domains": [
+        "math",
+        "society",
+        "science",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "math",
+        "society"
+      ],
+      "candidate_pathways": [],
+      "proposed_access_method": "authorized aggregate dataset download/API",
+      "review_notes": "Reference-only until item terms and additional conditions cleared.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.im_2024",
+      "name": "Illustrative Mathematics v.360 (2024)",
+      "source_family_id": "family.illustrative_math",
+      "discovery_url": "https://illustrativemathematics.org/",
+      "policy_evidence_urls": [
+        "https://illustrativemathematics.org/licensing-information/"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "separate_noncommercial",
+      "expected_rights": "CC BY-NC 4.0 publisher edition notice",
+      "grade_min": 0,
+      "grade_max": 12,
+      "domains": [
+        "math",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "math"
+      ],
+      "candidate_pathways": [
+        "authentic_educational"
+      ],
+      "proposed_access_method": "not authorized for core",
+      "review_notes": "Separate NC review only.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.core_knowledge",
+      "name": "Core Knowledge Foundation",
+      "source_family_id": "family.core_knowledge",
+      "discovery_url": "https://www.coreknowledge.org/",
+      "policy_evidence_urls": [
+        "https://www.coreknowledge.org/terms-of-use/"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "separate_noncommercial",
+      "expected_rights": "Designated CC BY-NC-SA 4.0 materials",
+      "grade_min": 0,
+      "grade_max": 8,
+      "domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "candidate_pathways": [
+        "authentic_educational"
+      ],
+      "proposed_access_method": "not authorized for core",
+      "review_notes": "Per-item exceptions; separate NC/SA review.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.openstax",
+      "name": "OpenStax textbooks",
+      "source_family_id": "family.openstax",
+      "discovery_url": "https://openstax.org/",
+      "policy_evidence_urls": [
+        "https://help.openstax.org/s/article/Licensing-information-of-OpenStax-textbooks"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "separate_noncommercial",
+      "expected_rights": "Current licensing guidance NC-SA; exact title/edition review",
+      "grade_min": 9,
+      "grade_max": 12,
+      "domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "math",
+        "science",
+        "society"
+      ],
+      "candidate_pathways": [
+        "authentic_educational"
+      ],
+      "proposed_access_method": "not authorized for core",
+      "review_notes": "Earlier editions may differ; separate review and catalog revision before inclusion.",
+      "status": "candidate_unapproved"
+    },
+    {
+      "id": "src.wikibooks",
+      "name": "Wikibooks",
+      "source_family_id": "family.wikibooks",
+      "discovery_url": "https://en.wikibooks.org/",
+      "policy_evidence_urls": [
+        "https://en.wikibooks.org/wiki/Wikibooks:Copyrights"
+      ],
+      "policy_review_date": "2026-12-17",
+      "pool": "separate_sharealike",
+      "expected_rights": "Most text CC BY-SA 4.0/GFDL; exceptions",
+      "grade_min": 4,
+      "grade_max": 12,
+      "domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "preferred_domains": [
+        "language",
+        "math",
+        "science",
+        "society",
+        "reasoning"
+      ],
+      "candidate_pathways": [
+        "authentic_educational"
+      ],
+      "proposed_access_method": "not authorized for core",
+      "review_notes": "Separate reciprocal pool; exact revision and contributor credit.",
+      "status": "candidate_unapproved"
+    }
+  ]
+}

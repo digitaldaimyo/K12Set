@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "P2 grade-by-domain planning blueprint",
+  "type": "object",
+  "properties": {
+    "blueprint_version": {
+      "const": "0.3.0-draft"
+    },
+    "status": {
+      "const": "proposed_scope_not_competency_registry"
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "enum": [
+              "domain.language",
+              "domain.math",
+              "domain.science",
+              "domain.society",
+              "domain.reasoning"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "title"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 5,
+      "uniqueItems": true,
+      "maxItems": 5
+    },
+    "grades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "grade": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 12
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "emphasis": {
+            "type": "string",
+            "minLength": 1
+          },
+          "integration_scenario": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "design_intent": {
+                "type": "string",
+                "minLength": 1
+              },
+              "task_boundaries": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "title",
+              "design_intent",
+              "task_boundaries"
+            ],
+            "additionalProperties": false
+          },
+          "scope_cell_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^scope\\.g(0[0-9]|1[0-2])\\.(language|math|science|society|reasoning)$"
+            },
+            "minItems": 5,
+            "uniqueItems": true,
+            "maxItems": 5
+          }
+        },
+        "required": [
+          "grade",
+          "label",
+          "emphasis",
+          "integration_scenario",
+          "scope_cell_ids"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 13,
+      "uniqueItems": true,
+      "maxItems": 13
+    },
+    "cells": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^scope\\.g(0[0-9]|1[0-2])\\.(language|math|science|society|reasoning)$"
+          },
+          "grade": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 12
+          },
+          "domain_id": {
+            "enum": [
+              "domain.language",
+              "domain.math",
+              "domain.science",
+              "domain.society",
+              "domain.reasoning"
+            ]
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "representative_outcomes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "revisit": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "status": {
+            "const": "proposed_scope"
+          }
+        },
+        "required": [
+          "id",
+          "grade",
+          "domain_id",
+          "topics",
+          "representative_outcomes",
+          "revisit",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 65,
+      "uniqueItems": true,
+      "maxItems": 65
+    }
+  },
+  "required": [
+    "blueprint_version",
+    "status",
+    "domains",
+    "grades",
+    "cells"
+  ],
+  "additionalProperties": false
+}

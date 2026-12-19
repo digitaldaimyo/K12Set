@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Quality Review",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.6.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "production"
+      ]
+    },
+    "review_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "document_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "record_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "text_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "reviewer_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "author_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "review_kind": {
+      "enum": [
+        "fixture_only",
+        "automated",
+        "independent_semantic",
+        "adjudication"
+      ]
+    },
+    "profile": {
+      "enum": [
+        "formal_oracle",
+        "reference_check",
+        "bounded_rubric",
+        "hybrid_composition",
+        "authentic_reading_review"
+      ]
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gate_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outcome": {
+            "enum": [
+              "pass",
+              "fail",
+              "pending",
+              "not_applicable"
+            ]
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "severity": {
+            "enum": [
+              "hard",
+              "soft"
+            ]
+          }
+        },
+        "required": [
+          "gate_id",
+          "outcome",
+          "evidence",
+          "severity"
+        ]
+      },
+      "minItems": 1
+    },
+    "rubric": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "outcome_alignment": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "role_evidence": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "prerequisite_stage": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "correctness_completeness": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "coherence_clarity": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "variation_novelty": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        }
+      },
+      "required": [
+        "outcome_alignment",
+        "role_evidence",
+        "prerequisite_stage",
+        "correctness_completeness",
+        "coherence_clarity",
+        "variation_novelty"
+      ]
+    },
+    "decision": {
+      "enum": [
+        "fixture_pass",
+        "eligible_candidate",
+        "rejected",
+        "quarantined",
+        "pending"
+      ]
+    },
+    "reviewed_at": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "review_id",
+    "document_id",
+    "revision",
+    "record_sha256",
+    "text_sha256",
+    "reviewer_id",
+    "author_id",
+    "review_kind",
+    "profile",
+    "checks",
+    "rubric",
+    "decision",
+    "reviewed_at"
+  ]
+}

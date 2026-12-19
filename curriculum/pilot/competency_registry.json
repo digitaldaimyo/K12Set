@@ -1,0 +1,3551 @@
+{
+  "schema_version": "0.4.0-draft",
+  "domains": [
+    {
+      "id": "domain.language",
+      "title": "Language and communication"
+    },
+    {
+      "id": "domain.math",
+      "title": "Mathematics and quantitative reasoning"
+    },
+    {
+      "id": "domain.science",
+      "title": "Natural sciences"
+    },
+    {
+      "id": "domain.society",
+      "title": "Social sciences and human systems"
+    },
+    {
+      "id": "domain.reasoning",
+      "title": "Logic, problem-solving and synthesis"
+    }
+  ],
+  "families": [
+    {
+      "id": "family.language.communication",
+      "domain_id": "domain.language",
+      "title": "Textual communication"
+    },
+    {
+      "id": "family.language.evidence",
+      "domain_id": "domain.language",
+      "title": "Argument and sources"
+    },
+    {
+      "id": "family.math.quantity",
+      "domain_id": "domain.math",
+      "title": "Numbers and quantities"
+    },
+    {
+      "id": "family.math.modeling",
+      "domain_id": "domain.math",
+      "title": "Quantitative modeling"
+    },
+    {
+      "id": "family.science.matter",
+      "domain_id": "domain.science",
+      "title": "Matter and water"
+    },
+    {
+      "id": "family.science.inquiry",
+      "domain_id": "domain.science",
+      "title": "Scientific inquiry"
+    },
+    {
+      "id": "family.society.community",
+      "domain_id": "domain.society",
+      "title": "Communities and resources"
+    },
+    {
+      "id": "family.reasoning.logic",
+      "domain_id": "domain.reasoning",
+      "title": "Logical and systems reasoning"
+    },
+    {
+      "id": "family.reasoning.synthesis",
+      "domain_id": "domain.reasoning",
+      "title": "Interdisciplinary decision-making"
+    },
+    {
+      "id": "family.reasoning.computation",
+      "domain_id": "domain.reasoning",
+      "title": "Algorithms and stateful computation"
+    },
+    {
+      "id": "family.society.geography",
+      "domain_id": "domain.society",
+      "title": "Places and transport networks"
+    },
+    {
+      "id": "family.language.reading",
+      "domain_id": "domain.language",
+      "title": "Text and data comprehension"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "concept.language.statement",
+      "domain_id": "domain.language",
+      "title": "Statement",
+      "definition": "A sentence expressing a claim or description."
+    },
+    {
+      "id": "concept.language.sequence",
+      "domain_id": "domain.language",
+      "title": "Sequence",
+      "definition": "Ordered relations among events, steps, or statements."
+    },
+    {
+      "id": "concept.language.evidence",
+      "domain_id": "domain.language",
+      "title": "Evidence",
+      "definition": "Information used to support or challenge a claim."
+    },
+    {
+      "id": "concept.language.argument",
+      "domain_id": "domain.language",
+      "title": "Justification",
+      "definition": "A reasoned connection between claims, evidence, and conclusions."
+    },
+    {
+      "id": "concept.math.count",
+      "domain_id": "domain.math",
+      "title": "Quantity",
+      "definition": "Number of discrete represented objects or units."
+    },
+    {
+      "id": "concept.math.addition",
+      "domain_id": "domain.math",
+      "title": "Addition",
+      "definition": "Combination of compatible quantities."
+    },
+    {
+      "id": "concept.math.measurement",
+      "domain_id": "domain.math",
+      "title": "Measurement",
+      "definition": "A quantitative value expressed with a unit."
+    },
+    {
+      "id": "concept.math.fraction",
+      "domain_id": "domain.math",
+      "title": "Fraction",
+      "definition": "A number representing a ratio or part of a reference quantity."
+    },
+    {
+      "id": "concept.math.ratio",
+      "domain_id": "domain.math",
+      "title": "Ratio",
+      "definition": "Multiplicative comparison of quantities."
+    },
+    {
+      "id": "concept.math.unit_rate",
+      "domain_id": "domain.math",
+      "title": "Unit rate",
+      "definition": "A rate expressed per one unit of the reference quantity."
+    },
+    {
+      "id": "concept.math.variable",
+      "domain_id": "domain.math",
+      "title": "Variable",
+      "definition": "A symbol representing a quantity that may take values."
+    },
+    {
+      "id": "concept.math.balance",
+      "domain_id": "domain.math",
+      "title": "Balance",
+      "definition": "Stock change explained by inflows and outflows."
+    },
+    {
+      "id": "concept.math.uncertainty",
+      "domain_id": "domain.math",
+      "title": "Uncertainty",
+      "definition": "Limits on precision or certainty in a quantity or prediction."
+    },
+    {
+      "id": "concept.science.material",
+      "domain_id": "domain.science",
+      "title": "Material state",
+      "definition": "Physical state such as solid, liquid or gas."
+    },
+    {
+      "id": "concept.science.phase_change",
+      "domain_id": "domain.science",
+      "title": "Phase change",
+      "definition": "Transition between states of matter."
+    },
+    {
+      "id": "concept.science.water_cycle",
+      "domain_id": "domain.science",
+      "title": "Water cycle",
+      "definition": "Movement and transformations of water through environmental reservoirs."
+    },
+    {
+      "id": "concept.science.variable",
+      "domain_id": "domain.science",
+      "title": "Experimental variable",
+      "definition": "A factor measured, changed or controlled in an experiment."
+    },
+    {
+      "id": "concept.society.community",
+      "domain_id": "domain.society",
+      "title": "Community",
+      "definition": "A group of people with shared activities or institutions."
+    },
+    {
+      "id": "concept.society.resource",
+      "domain_id": "domain.society",
+      "title": "Resource",
+      "definition": "A usable but potentially limited supply."
+    },
+    {
+      "id": "concept.society.tradeoff",
+      "domain_id": "domain.society",
+      "title": "Trade-off",
+      "definition": "A cost or forgone benefit accompanying a choice."
+    },
+    {
+      "id": "concept.reasoning.category",
+      "domain_id": "domain.reasoning",
+      "title": "Category",
+      "definition": "A class based on shared properties."
+    },
+    {
+      "id": "concept.reasoning.constraint",
+      "domain_id": "domain.reasoning",
+      "title": "Constraint",
+      "definition": "A condition that restricts feasible alternatives."
+    },
+    {
+      "id": "concept.reasoning.feasibility",
+      "domain_id": "domain.reasoning",
+      "title": "Feasibility",
+      "definition": "Satisfaction of specified constraints."
+    },
+    {
+      "id": "concept.reasoning.decision",
+      "domain_id": "domain.reasoning",
+      "title": "Decision",
+      "definition": "Selection among alternatives under stated goals and constraints."
+    },
+    {
+      "id": "concept.math.subtraction",
+      "domain_id": "domain.math",
+      "title": "Subtraction",
+      "definition": "Difference between two quantities, including removal of a quantity from an initial amount."
+    },
+    {
+      "id": "concept.math.comparison",
+      "domain_id": "domain.math",
+      "title": "Quantity comparison",
+      "definition": "Relative ordering of numerical amounts."
+    },
+    {
+      "id": "concept.math.place_value",
+      "domain_id": "domain.math",
+      "title": "Place value",
+      "definition": "The value of a digit determined by its position in a base-ten numeral."
+    },
+    {
+      "id": "concept.math.multiplication",
+      "domain_id": "domain.math",
+      "title": "Multiplication",
+      "definition": "Product operation, including accumulation of equal-sized groups."
+    },
+    {
+      "id": "concept.math.division",
+      "domain_id": "domain.math",
+      "title": "Division",
+      "definition": "Operation relating a total to a factor, quotient, or equal grouping."
+    },
+    {
+      "id": "concept.math.decimal",
+      "domain_id": "domain.math",
+      "title": "Decimal notation",
+      "definition": "Base-ten positional representation of fractional quantities."
+    },
+    {
+      "id": "concept.math.signed_change",
+      "domain_id": "domain.math",
+      "title": "Signed change",
+      "definition": "A positive or negative quantity representing an increase or decrease."
+    },
+    {
+      "id": "concept.math.conversion",
+      "domain_id": "domain.math",
+      "title": "Unit conversion",
+      "definition": "Expressing the same physical quantity in a different compatible unit."
+    },
+    {
+      "id": "concept.math.linear_rule",
+      "domain_id": "domain.math",
+      "title": "Linear update rule",
+      "definition": "An additive or affine relation determining an output from stated inputs."
+    },
+    {
+      "id": "concept.language.reference",
+      "domain_id": "domain.language",
+      "title": "Textual reference",
+      "definition": "A word or phrase referring to an entity already introduced in a text."
+    },
+    {
+      "id": "concept.language.table",
+      "domain_id": "domain.language",
+      "title": "Textual data table",
+      "definition": "Labeled rows and columns that associate values with entities or fields."
+    },
+    {
+      "id": "concept.language.summary",
+      "domain_id": "domain.language",
+      "title": "Summary",
+      "definition": "Concise preservation of a text’s main claims or events."
+    },
+    {
+      "id": "concept.language.claim",
+      "domain_id": "domain.language",
+      "title": "Claim",
+      "definition": "A proposition that may be assessed against relevant evidence."
+    },
+    {
+      "id": "concept.science.observation",
+      "domain_id": "domain.science",
+      "title": "Observation",
+      "definition": "A recorded property or measurement of a phenomenon."
+    },
+    {
+      "id": "concept.science.model",
+      "domain_id": "domain.science",
+      "title": "Model",
+      "definition": "A simplified representation of selected features or relations of a system."
+    },
+    {
+      "id": "concept.society.place",
+      "domain_id": "domain.society",
+      "title": "Place and route",
+      "definition": "A location or ordered connection among locations."
+    },
+    {
+      "id": "concept.society.exchange",
+      "domain_id": "domain.society",
+      "title": "Exchange",
+      "definition": "Transfer of goods, services or resources among parties."
+    },
+    {
+      "id": "concept.society.institution",
+      "domain_id": "domain.society",
+      "title": "Shared rule or institution",
+      "definition": "A stated arrangement that constrains or coordinates community activity."
+    },
+    {
+      "id": "concept.reasoning.rule",
+      "domain_id": "domain.reasoning",
+      "title": "Rule",
+      "definition": "A stated instruction or conditional mapping specifying how to act or classify."
+    },
+    {
+      "id": "concept.reasoning.state",
+      "domain_id": "domain.reasoning",
+      "title": "State",
+      "definition": "The represented values describing a system at a particular step."
+    },
+    {
+      "id": "concept.reasoning.iteration",
+      "domain_id": "domain.reasoning",
+      "title": "Iteration",
+      "definition": "Repeated application of a specified procedure."
+    },
+    {
+      "id": "concept.reasoning.algorithm",
+      "domain_id": "domain.reasoning",
+      "title": "Algorithm",
+      "definition": "Finite, specified steps intended to carry out a task."
+    },
+    {
+      "id": "concept.reasoning.test",
+      "domain_id": "domain.reasoning",
+      "title": "Test case",
+      "definition": "An input or circumstance with an expected behavior used to evaluate a procedure."
+    },
+    {
+      "id": "concept.reasoning.network",
+      "domain_id": "domain.reasoning",
+      "title": "Network",
+      "definition": "A set of named nodes and connections on which defined operations may occur."
+    },
+    {
+      "id": "concept.reasoning.cost",
+      "domain_id": "domain.reasoning",
+      "title": "Procedure cost",
+      "definition": "A specified count or quantity consumed by executing an algorithm or route."
+    },
+    {
+      "id": "concept.reasoning.module",
+      "domain_id": "domain.reasoning",
+      "title": "Subprocedure",
+      "definition": "A named reusable procedure with specified inputs and outputs."
+    },
+    {
+      "id": "concept.reasoning.invariant",
+      "domain_id": "domain.reasoning",
+      "title": "Invariant",
+      "definition": "A condition that is required to hold across specified states or operations."
+    }
+  ],
+  "competencies": [
+    {
+      "id": "competency.language.identify_statement",
+      "revision": 1,
+      "title": "Identify a described property",
+      "primary_family_id": "family.language.communication",
+      "additional_domain_ids": [],
+      "introduction_grade": 0,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.language.statement"
+      ],
+      "outcome": "Extract an explicitly stated property of an object from a short sentence.",
+      "conditions": "Short textual descriptions using common words.",
+      "evidence": [
+        "Returns the named property"
+      ],
+      "exclusions": [
+        "Inference about a property not stated"
+      ],
+      "assessment_plan": "Simple descriptions with changing property positions.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.compare_counts",
+      "revision": 1,
+      "title": "Compare small counts",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 0,
+      "type": "relational",
+      "concept_ids": [
+        "concept.math.count",
+        "concept.math.comparison"
+      ],
+      "outcome": "Determine which of two explicitly counted groups is larger or whether they are equal.",
+      "conditions": "Two named lists each with at most ten object tokens.",
+      "evidence": [
+        "Correct comparison including ties."
+      ],
+      "exclusions": [
+        "Comparing spelling or item order rather than count."
+      ],
+      "assessment_plan": "Balanced greater, smaller and equal cases with novel labels.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.count_list",
+      "revision": 1,
+      "title": "Count textual objects",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 0,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.count"
+      ],
+      "outcome": "Count the members of a short list of represented objects.",
+      "conditions": "Lists of 1 to 10 unambiguous object tokens.",
+      "evidence": [
+        "Correct total"
+      ],
+      "exclusions": [
+        "Counting letters in object labels"
+      ],
+      "assessment_plan": "New short lists with varied object names.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.group_properties",
+      "revision": 1,
+      "title": "Group by a named property",
+      "primary_family_id": "family.reasoning.logic",
+      "additional_domain_ids": [],
+      "introduction_grade": 0,
+      "type": "relational",
+      "concept_ids": [
+        "concept.reasoning.category"
+      ],
+      "outcome": "Group described items according to one stated property.",
+      "conditions": "Explicit property for each item and one grouping rule.",
+      "evidence": [
+        "Membership follows the rule"
+      ],
+      "exclusions": [
+        "Grouping by word similarity instead of property"
+      ],
+      "assessment_plan": "Novel item names and balanced categories.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.recognize_roles",
+      "revision": 1,
+      "title": "Recognize familiar community roles",
+      "primary_family_id": "family.society.community",
+      "additional_domain_ids": [],
+      "introduction_grade": 0,
+      "type": "declarative",
+      "concept_ids": [
+        "concept.society.community"
+      ],
+      "outcome": "Match a simple described community activity to a role.",
+      "conditions": "Short explicit descriptions of familiar activities.",
+      "evidence": [
+        "Appropriate functional role"
+      ],
+      "exclusions": [
+        "Stereotypes or unprovided personal attributes"
+      ],
+      "assessment_plan": "Varied descriptive activities and role labels.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.identify_actor_action",
+      "revision": 1,
+      "title": "Identify actor and action",
+      "primary_family_id": "family.language.reading",
+      "additional_domain_ids": [],
+      "introduction_grade": 1,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.language.statement",
+        "concept.language.reference"
+      ],
+      "outcome": "Identify who performed an explicitly stated action and what the action was.",
+      "conditions": "One or two simple sentences with unambiguous referents.",
+      "evidence": [
+        "Correct actor and action."
+      ],
+      "exclusions": [
+        "Treating the first named entity as necessarily the actor."
+      ],
+      "assessment_plan": "Varied word order and actor/action combinations.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.add_counts",
+      "revision": 1,
+      "title": "Add small counts",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 1,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.count",
+        "concept.math.addition"
+      ],
+      "outcome": "Compute the total when two disjoint groups are combined.",
+      "conditions": "Nonnegative integer counts within 20; no overlap.",
+      "evidence": [
+        "Correct numerical total"
+      ],
+      "exclusions": [
+        "Concatenating digits"
+      ],
+      "assessment_plan": "New count pairs and contexts.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.subtract_counts",
+      "revision": 1,
+      "title": "Subtract small counts",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 1,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.count",
+        "concept.math.subtraction"
+      ],
+      "outcome": "Compute how many objects remain after a specified subset is removed.",
+      "conditions": "Whole-number initial counts and removals within 20, with removal no greater than initial count.",
+      "evidence": [
+        "Correct remaining count"
+      ],
+      "exclusions": [
+        "Concatenation or addition when removal is stated"
+      ],
+      "assessment_plan": "New removal and remainder instances with varied numerical values.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.apply_condition",
+      "revision": 1,
+      "title": "Apply a stated conditional rule",
+      "primary_family_id": "family.reasoning.logic",
+      "additional_domain_ids": [],
+      "introduction_grade": 1,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.reasoning.rule",
+        "concept.reasoning.category"
+      ],
+      "outcome": "Given a written if/then rule, decide its specified output for one described input.",
+      "conditions": "One explicit condition and an explicit alternative output.",
+      "evidence": [
+        "Correct branch and output."
+      ],
+      "exclusions": [
+        "Inferring an unprovided converse."
+      ],
+      "assessment_plan": "Balanced true/false inputs with novel labels and rule wording.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.science.classify_states",
+      "revision": 1,
+      "title": "Classify material states",
+      "primary_family_id": "family.science.matter",
+      "additional_domain_ids": [],
+      "introduction_grade": 1,
+      "type": "declarative",
+      "concept_ids": [
+        "concept.science.material"
+      ],
+      "outcome": "Classify a described material as solid, liquid or gas using its stated behavior.",
+      "conditions": "Text descriptions with diagnostic properties; no physical experiment required.",
+      "evidence": [
+        "Correct state and relevant property"
+      ],
+      "exclusions": [
+        "Relying on familiar name when stated properties contradict it"
+      ],
+      "assessment_plan": "Familiar and fictional material names with stated properties.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.identify_shared_rule",
+      "revision": 1,
+      "title": "Interpret a shared community rule",
+      "primary_family_id": "family.society.community",
+      "additional_domain_ids": [],
+      "introduction_grade": 1,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.society.institution",
+        "concept.reasoning.rule"
+      ],
+      "outcome": "Identify whether a described action follows a stated shared rule and identify the relevant rule.",
+      "conditions": "Familiar fictional or factual community context; text supplies rule and action.",
+      "evidence": [
+        "Accurate rule reference and compliant/noncompliant judgment."
+      ],
+      "exclusions": [
+        "Personal moral judgments or unstated legal requirements."
+      ],
+      "assessment_plan": "Novel community descriptions with balanced compliant and noncompliant cases.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.order_events",
+      "revision": 1,
+      "title": "Order explicitly linked events",
+      "primary_family_id": "family.language.communication",
+      "additional_domain_ids": [],
+      "introduction_grade": 2,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.language.sequence"
+      ],
+      "outcome": "Recover an event order from clear before/after statements.",
+      "conditions": "Two to four explicitly linked events.",
+      "evidence": [
+        "Correct event ordering"
+      ],
+      "exclusions": [
+        "Ordering by position in the prompt regardless of temporal cues"
+      ],
+      "assessment_plan": "Permuted descriptions with before/after cues.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.read_labeled_table",
+      "revision": 1,
+      "title": "Read a labeled text table",
+      "primary_family_id": "family.language.reading",
+      "additional_domain_ids": [],
+      "introduction_grade": 2,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.language.table"
+      ],
+      "outcome": "Retrieve a stated value for a named row and column.",
+      "conditions": "Small text tables with unique labels and clearly aligned cells.",
+      "evidence": [
+        "Correct value and associated field."
+      ],
+      "exclusions": [
+        "Selecting adjacent rows or treating missing as zero."
+      ],
+      "assessment_plan": "Permuted rows/columns, labels, and missing-entry cases when explicitly represented.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.add_whole",
+      "revision": 1,
+      "title": "Add whole-number quantities",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 2,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.addition",
+        "concept.math.place_value"
+      ],
+      "outcome": "Add explicitly specified disjoint whole-number quantities.",
+      "conditions": "Up to three inputs; nonnegative integer sum at most 999; same meaning/units when contextualized.",
+      "evidence": [
+        "Correct sum and appropriate unit if supplied."
+      ],
+      "exclusions": [
+        "Concatenation or unjustified mixing of units."
+      ],
+      "assessment_plan": "Varied magnitudes, carry cases, number of inputs and contexts.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.equal_groups",
+      "revision": 1,
+      "title": "Identify quantity in equal groups",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 2,
+      "type": "relational",
+      "concept_ids": [
+        "concept.math.count",
+        "concept.math.multiplication"
+      ],
+      "outcome": "Determine the number of groups and count per group in a textually represented equal-group arrangement.",
+      "conditions": "At most ten groups of at most ten items; groups explicitly equal.",
+      "evidence": [
+        "Correct group count and group size."
+      ],
+      "exclusions": [
+        "Confusing total count with group size."
+      ],
+      "assessment_plan": "New arrangements with balanced group counts and sizes.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.place_value",
+      "revision": 1,
+      "title": "Interpret base-ten place value",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 2,
+      "type": "relational",
+      "concept_ids": [
+        "concept.math.place_value"
+      ],
+      "outcome": "Represent a whole number using hundreds, tens and ones and recover its numeral from such a representation.",
+      "conditions": "Values from 0 through 999; no fractional parts.",
+      "evidence": [
+        "Correct digit-position mapping and numerical value."
+      ],
+      "exclusions": [
+        "Reversing digits or treating a leading zero as a new amount."
+      ],
+      "assessment_plan": "Novel digit compositions, including internal zeros.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.subtract_whole",
+      "revision": 1,
+      "title": "Subtract whole-number quantities",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 2,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.subtraction",
+        "concept.math.place_value"
+      ],
+      "outcome": "Find a remaining quantity or nonnegative difference.",
+      "conditions": "Whole numbers 0 through 999, minuend not smaller than subtrahend; compatible units.",
+      "evidence": [
+        "Correct difference and unit if supplied."
+      ],
+      "exclusions": [
+        "Reversing subtraction or treating difference as addition."
+      ],
+      "assessment_plan": "Novel borrowing, zero, equal and nonzero cases.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.trace_steps",
+      "revision": 1,
+      "title": "Trace ordered steps",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 2,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.reasoning.algorithm",
+        "concept.reasoning.state"
+      ],
+      "outcome": "Apply a specified finite list of nonnumeric symbol or location updates and report final state.",
+      "conditions": "Two to five unambiguous sequential instructions; no loops or hidden branches.",
+      "evidence": [
+        "Correct ordered intermediate or final state."
+      ],
+      "exclusions": [
+        "Reordering steps or inferring unprovided rules."
+      ],
+      "assessment_plan": "Novel states, actions and step sequences.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.science.describe_phase_change",
+      "revision": 1,
+      "title": "Describe water state transitions",
+      "primary_family_id": "family.science.matter",
+      "additional_domain_ids": [],
+      "introduction_grade": 2,
+      "type": "relational",
+      "concept_ids": [
+        "concept.science.material",
+        "concept.science.phase_change"
+      ],
+      "outcome": "Relate named state changes of water to their starting and ending states.",
+      "conditions": "Ordinary water phase changes; qualitative temperature direction.",
+      "evidence": [
+        "Correct starting/ending state and transition"
+      ],
+      "exclusions": [
+        "Conflating evaporation with disappearance"
+      ],
+      "assessment_plan": "New narratives about freezing, melting, evaporation and condensation.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.identify_resource",
+      "revision": 1,
+      "title": "Identify resource use",
+      "primary_family_id": "family.society.community",
+      "additional_domain_ids": [],
+      "introduction_grade": 2,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.society.resource",
+        "concept.society.community"
+      ],
+      "outcome": "Identify the resource needed for a described community activity.",
+      "conditions": "Short activity descriptions with explicit needs.",
+      "evidence": [
+        "Identifies relevant limited resource"
+      ],
+      "exclusions": [
+        "Inferring a complex economic system"
+      ],
+      "assessment_plan": "New scenarios linking activities to resources.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.interpret_route",
+      "revision": 1,
+      "title": "Interpret a textual route",
+      "primary_family_id": "family.society.geography",
+      "additional_domain_ids": [],
+      "introduction_grade": 2,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.society.place",
+        "concept.language.sequence"
+      ],
+      "outcome": "Determine named start/end and ordered intermediate locations from a described route.",
+      "conditions": "Two to five explicit connected locations; no external map needed.",
+      "evidence": [
+        "Correct ordered route and endpoints."
+      ],
+      "exclusions": [
+        "Assuming real geography or inventing an unlisted connection."
+      ],
+      "assessment_plan": "New networks and reversed descriptions with explicit edges.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.write_description",
+      "revision": 1,
+      "title": "Write a supported description",
+      "primary_family_id": "family.language.communication",
+      "additional_domain_ids": [],
+      "introduction_grade": 3,
+      "type": "expressive",
+      "concept_ids": [
+        "concept.language.statement",
+        "concept.language.evidence"
+      ],
+      "outcome": "Combine supplied observations into a coherent short description without inventing facts.",
+      "conditions": "Two or three explicit observations.",
+      "evidence": [
+        "Includes relevant facts and does not introduce unsupported claims"
+      ],
+      "exclusions": [
+        "Mere repetition of unrelated prompt text"
+      ],
+      "assessment_plan": "Held-out observation sets with factuality rubric.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.divide_whole",
+      "revision": 1,
+      "title": "Divide whole quantities exactly",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 3,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.division",
+        "concept.math.multiplication"
+      ],
+      "outcome": "Find an equal group size or number of equal groups given total and a positive divisor.",
+      "conditions": "Nonnegative total at most 999; integer quotient; named grouping direction.",
+      "evidence": [
+        "Correct quotient with its role."
+      ],
+      "exclusions": [
+        "Swapping total and divisor or silently discarding remainder."
+      ],
+      "assessment_plan": "Novel exact quotient and grouping cases, including zero total.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.measure_volume",
+      "revision": 2,
+      "title": "Combine compatible volume measurements",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 3,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.measurement",
+        "concept.math.addition"
+      ],
+      "outcome": "Calculate total volume and label it with the correct unit.",
+      "conditions": "Whole-number volumes in the same stated unit; total at most 999.",
+      "evidence": [
+        "Correct total with unit"
+      ],
+      "exclusions": [
+        "Adding incompatible units without conversion"
+      ],
+      "assessment_plan": "Novel same-unit volume examples.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.multiply_whole",
+      "revision": 1,
+      "title": "Multiply whole quantities",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 3,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.multiplication",
+        "concept.math.count"
+      ],
+      "outcome": "Calculate the total in equal-size groups or an explicit multiplication.",
+      "conditions": "Nonnegative factors; product no greater than 999; group count/size or factors explicitly provided.",
+      "evidence": [
+        "Correct product and interpretation of factors when contextualized."
+      ],
+      "exclusions": [
+        "Adding factors instead of multiplying."
+      ],
+      "assessment_plan": "New factor pairs, zero/one and varied grouping contexts.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.unit_fraction",
+      "revision": 1,
+      "title": "Recognize one equal part",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 3,
+      "type": "relational",
+      "concept_ids": [
+        "concept.math.fraction"
+      ],
+      "outcome": "Identify the unit fraction represented by one of several equal parts.",
+      "conditions": "Two to twelve equal parts expressed in text; exactly one selected.",
+      "evidence": [
+        "Correct 1/n and reference whole."
+      ],
+      "exclusions": [
+        "Treating unequal partitions as equal."
+      ],
+      "assessment_plan": "New textual partitions with varied sizes and shapes described in words.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.repeat_steps",
+      "revision": 1,
+      "title": "Trace bounded repeated instructions",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 3,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.reasoning.iteration",
+        "concept.reasoning.state"
+      ],
+      "outcome": "Apply a stated instruction the specified number of times.",
+      "conditions": "One update rule, two to six repetitions, finite state or whole-number values within 999.",
+      "evidence": [
+        "Correct final state and repetition count."
+      ],
+      "exclusions": [
+        "Applying only once or one extra iteration."
+      ],
+      "assessment_plan": "Novel start values, repetitions and symbolic/numeric updates.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.science.compare_observations",
+      "revision": 1,
+      "title": "Compare recorded observations",
+      "primary_family_id": "family.science.inquiry",
+      "additional_domain_ids": [],
+      "introduction_grade": 3,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.science.observation",
+        "concept.math.measurement"
+      ],
+      "outcome": "Read two or more supplied observations and identify a stated property that differs or remains alike.",
+      "conditions": "Small comparable text records; numerical comparisons have compatible units.",
+      "evidence": [
+        "Correct compared observation and relation."
+      ],
+      "exclusions": [
+        "Inferring causation or fabricating measurements."
+      ],
+      "assessment_plan": "Novel observations, ties, categorical and numeric variation.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.explain_sequence",
+      "revision": 1,
+      "title": "Explain a process in sequence",
+      "primary_family_id": "family.language.communication",
+      "additional_domain_ids": [],
+      "introduction_grade": 4,
+      "type": "expressive",
+      "concept_ids": [
+        "concept.language.sequence",
+        "concept.language.evidence"
+      ],
+      "outcome": "Express supplied ordered process steps coherently and accurately.",
+      "conditions": "Three to five given steps, possibly presented out of order.",
+      "evidence": [
+        "Correct sequence, supported connective language"
+      ],
+      "exclusions": [
+        "Inventing steps or merely listing unrelated observations"
+      ],
+      "assessment_plan": "Varied process contexts and shuffled descriptions.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.summarize_passage",
+      "revision": 1,
+      "title": "Summarize a short informative passage",
+      "primary_family_id": "family.language.reading",
+      "additional_domain_ids": [],
+      "introduction_grade": 4,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.language.summary",
+        "concept.language.statement"
+      ],
+      "outcome": "State the central claim or process and essential supporting facts without adding unrelated detail.",
+      "conditions": "Short supplied passage with one main focus; no outside sources needed.",
+      "evidence": [
+        "Main idea retained, essential fact(s) retained, no fabricated claims."
+      ],
+      "exclusions": [
+        "Copying unrelated details or inventing facts."
+      ],
+      "assessment_plan": "Novel passages with independent factual and completeness rubrics.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.compare_fraction_values",
+      "revision": 1,
+      "title": "Compare nonnegative fractional values",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 4,
+      "type": "relational",
+      "concept_ids": [
+        "concept.math.fraction",
+        "concept.math.comparison"
+      ],
+      "outcome": "Compare two nonnegative fractions and justify the order or equality.",
+      "conditions": "Positive integer denominators; cross-products at most 999; exact values, familiar notation.",
+      "evidence": [
+        "Correct ordering, including equality, and valid justification"
+      ],
+      "exclusions": [
+        "Comparing numerator or denominator alone without valid context"
+      ],
+      "assessment_plan": "Held-out balanced fraction comparisons, including different denominators, equality and valid alternative methods.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.convert_units",
+      "revision": 1,
+      "title": "Convert compatible units",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 4,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.measurement",
+        "concept.math.conversion"
+      ],
+      "outcome": "Convert quantities between compatible named units using an explicitly supplied factor.",
+      "conditions": "Whole-number inputs; multiplication or exact division, outputs below 1000; conversion direction clear.",
+      "evidence": [
+        "Correct numerical value and target unit."
+      ],
+      "exclusions": [
+        "Changing physical quantity or using conversion in wrong direction."
+      ],
+      "assessment_plan": "New unit pairs and both conversion directions using provided factors.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.fraction_equivalence",
+      "revision": 2,
+      "title": "Recognize and justify equivalent fractions",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 4,
+      "type": "relational",
+      "concept_ids": [
+        "concept.math.fraction"
+      ],
+      "outcome": "Determine whether two fractions have equal value and justify the result.",
+      "conditions": "Positive integer denominators and nonnegative integer numerators; cross-products no greater than 999; familiar notation.",
+      "evidence": [
+        "Correct judgment and mathematically valid justification"
+      ],
+      "exclusions": [
+        "A correct guess without justification or requiring one particular algorithm"
+      ],
+      "assessment_plan": "Balanced equivalent and nonequivalent pairs with novel operands.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.fraction_part_whole",
+      "revision": 1,
+      "title": "Represent equal parts as fractions",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 4,
+      "type": "relational",
+      "concept_ids": [
+        "concept.math.count",
+        "concept.math.fraction"
+      ],
+      "outcome": "Represent a specified number of equal parts relative to the whole as a fraction.",
+      "conditions": "Finite sets or text descriptions of equally sized partitions.",
+      "evidence": [
+        "Correct numerator and denominator"
+      ],
+      "exclusions": [
+        "Treating unequal parts as interchangeable"
+      ],
+      "assessment_plan": "New part-whole contexts and partitions.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.update_variable",
+      "revision": 1,
+      "title": "Trace named value updates",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 4,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.variable",
+        "concept.reasoning.state"
+      ],
+      "outcome": "Track an explicitly named stored value through assignments and simple whole-number updates.",
+      "conditions": "One or two named values, initial values supplied, sequential add/subtract updates remain 0–999.",
+      "evidence": [
+        "Correct values after updates; respects assignment order."
+      ],
+      "exclusions": [
+        "Treating assignment as simultaneous equation or confusing names."
+      ],
+      "assessment_plan": "New initial states, names and update sequences.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.science.explain_water_cycle",
+      "revision": 1,
+      "title": "Explain a water-cycle sequence",
+      "primary_family_id": "family.science.matter",
+      "additional_domain_ids": [
+        "domain.language"
+      ],
+      "introduction_grade": 4,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.science.water_cycle",
+        "concept.science.phase_change",
+        "concept.language.sequence"
+      ],
+      "outcome": "Explain how water moves through a simple cycle, connecting specified reservoirs and state changes.",
+      "conditions": "A short scenario with evaporation, condensation and return of water.",
+      "evidence": [
+        "Correct ordering and state-transition links"
+      ],
+      "exclusions": [
+        "Treating matter as destroyed when water evaporates"
+      ],
+      "assessment_plan": "Novel weather and reservoir scenarios with required steps.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.read_resource_record",
+      "revision": 1,
+      "title": "Interpret a resource record",
+      "primary_family_id": "family.society.community",
+      "additional_domain_ids": [],
+      "introduction_grade": 4,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.society.resource",
+        "concept.language.table"
+      ],
+      "outcome": "Identify named suppliers, users and quantities from a supplied community record.",
+      "conditions": "Small labeled table or prose ledger; quantities and roles explicit.",
+      "evidence": [
+        "Correct mapping of source, recipient and amount."
+      ],
+      "exclusions": [
+        "Assuming a transfer or relationship not recorded."
+      ],
+      "assessment_plan": "Novel records with permuted entities and field order.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.compare_text_table",
+      "revision": 1,
+      "title": "Cross-check prose against a data table",
+      "primary_family_id": "family.language.reading",
+      "additional_domain_ids": [],
+      "introduction_grade": 5,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.language.table",
+        "concept.language.claim"
+      ],
+      "outcome": "Determine which explicit quantitative statement agrees with a supplied text table.",
+      "conditions": "Small labeled table; statements use one cited value or a direct comparison of two entries.",
+      "evidence": [
+        "Correct agreement/disagreement with field reference."
+      ],
+      "exclusions": [
+        "Choosing plausible statements absent from the data."
+      ],
+      "assessment_plan": "New tables and paraphrased true/false claims with balanced labels.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.decimal_add_sub",
+      "revision": 1,
+      "title": "Add and subtract decimals",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 5,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.decimal",
+        "concept.math.addition",
+        "concept.math.subtraction"
+      ],
+      "outcome": "Compute a sum or nonnegative difference of decimal amounts in compatible units.",
+      "conditions": "Decimal quantities to two places; results 0–999; up to three inputs.",
+      "evidence": [
+        "Correct decimal result and unit if given."
+      ],
+      "exclusions": [
+        "Misaligning place values or mixing units."
+      ],
+      "assessment_plan": "Novel decimal carry/borrow, trailing-zero and mixed whole/decimal cases.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.ratio_from_quantities",
+      "revision": 1,
+      "title": "Express a ratio of quantities",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 5,
+      "type": "relational",
+      "concept_ids": [
+        "concept.math.ratio",
+        "concept.math.fraction"
+      ],
+      "outcome": "Represent a comparison of two quantities as a ratio with clear order.",
+      "conditions": "Nonnegative integer quantities with positive reference quantity.",
+      "evidence": [
+        "Correct ordered comparison"
+      ],
+      "exclusions": [
+        "Reversing the reference quantity"
+      ],
+      "assessment_plan": "Novel comparison contexts and equivalent ratio notation.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.trace_inventory",
+      "revision": 1,
+      "title": "Trace repeated inventory updates",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 5,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.reasoning.state",
+        "concept.reasoning.iteration",
+        "concept.math.balance"
+      ],
+      "outcome": "Track stock through specified receipt/removal events and report stock after each event.",
+      "conditions": "Initial stock and ordered events; nonnegative whole-unit stock throughout, at most six events, bounds 0–999.",
+      "evidence": [
+        "Correct intermediate/final stock and event order."
+      ],
+      "exclusions": [
+        "Ignoring removal or updating all events against initial stock."
+      ],
+      "assessment_plan": "New receipt/removal sequences with varied contexts and endpoints.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.compare_exchange",
+      "revision": 1,
+      "title": "Compare goods exchanged",
+      "primary_family_id": "family.society.community",
+      "additional_domain_ids": [],
+      "introduction_grade": 5,
+      "type": "relational",
+      "concept_ids": [
+        "concept.society.exchange",
+        "concept.math.comparison"
+      ],
+      "outcome": "Describe what each party gives and receives and compare stated costs using compatible quantities.",
+      "conditions": "Two explicit exchanges; no prices or preferences inferred; whole-number same-unit comparisons.",
+      "evidence": [
+        "Correct roles, transfers and comparison."
+      ],
+      "exclusions": [
+        "Confusing sender and receiver or unstated value judgment."
+      ],
+      "assessment_plan": "Novel exchanges with swapped roles and comparative costs.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.describe_scarcity",
+      "revision": 1,
+      "title": "Recognize scarcity from described needs",
+      "primary_family_id": "family.society.community",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 5,
+      "type": "relational",
+      "concept_ids": [
+        "concept.society.resource",
+        "concept.reasoning.constraint"
+      ],
+      "outcome": "Identify when a limited supply cannot meet all explicitly described needs.",
+      "conditions": "Small whole-number requests and one stated resource supply.",
+      "evidence": [
+        "Correct shortage judgment and relevant quantities"
+      ],
+      "exclusions": [
+        "Assuming a resource is unlimited or inventing unmet needs"
+      ],
+      "assessment_plan": "Balanced sufficient and insufficient resource scenarios.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.identify_claim_evidence",
+      "revision": 1,
+      "title": "Distinguish claim and evidence",
+      "primary_family_id": "family.language.evidence",
+      "additional_domain_ids": [],
+      "introduction_grade": 6,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.language.claim",
+        "concept.language.evidence"
+      ],
+      "outcome": "Identify a stated claim and which provided observations or statements are offered in support.",
+      "conditions": "Short passages with clearly labeled or expressed claims and evidence; support may be incomplete.",
+      "evidence": [
+        "Correct claim/evidence separation and relevant reference."
+      ],
+      "exclusions": [
+        "Treating an unsupported assertion as observation."
+      ],
+      "assessment_plan": "Novel passages with irrelevant evidence and incomplete claims.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.signed_changes",
+      "revision": 1,
+      "title": "Apply signed quantitative changes",
+      "primary_family_id": "family.math.modeling",
+      "additional_domain_ids": [],
+      "introduction_grade": 6,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.signed_change",
+        "concept.math.addition",
+        "concept.math.subtraction"
+      ],
+      "outcome": "Interpret positive/negative changes and add or subtract signed whole numbers.",
+      "conditions": "Integer values within -999 to 999, results within bounds; explicit direction of change.",
+      "evidence": [
+        "Correct signs and resulting values."
+      ],
+      "exclusions": [
+        "Treating negative changes as always impossible or reversing sign."
+      ],
+      "assessment_plan": "Novel increases, decreases, zero crossings and signed-number combinations.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.variable_expression",
+      "revision": 2,
+      "title": "Represent quantity relations using variables",
+      "primary_family_id": "family.math.modeling",
+      "additional_domain_ids": [],
+      "introduction_grade": 6,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.variable",
+        "concept.math.addition"
+      ],
+      "outcome": "Write and evaluate a one-variable additive expression from a given rule.",
+      "conditions": "Simple additive rule and integer substitution, resulting signed values within -999..999.",
+      "evidence": [
+        "Expression represents the rule and evaluation is correct"
+      ],
+      "exclusions": [
+        "Treating variable as a fixed unknown regardless of rule"
+      ],
+      "assessment_plan": "Novel symbol names, rules and values.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.trace_program_state",
+      "revision": 1,
+      "title": "Trace conditional state updates",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 6,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.reasoning.rule",
+        "concept.reasoning.state",
+        "concept.math.variable"
+      ],
+      "outcome": "Apply small pseudocode with named variables and if/else branches.",
+      "conditions": "Two named numerical variables, deterministic bounded updates within -999..999; syntax/semantics supplied.",
+      "evidence": [
+        "Correct branch and resulting values."
+      ],
+      "exclusions": [
+        "Ignoring assignment order or executing both branches."
+      ],
+      "assessment_plan": "Novel conditions, starts, branches and equivalent instruction wording.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.science.control_variables",
+      "revision": 1,
+      "title": "Identify controlled experimental comparisons",
+      "primary_family_id": "family.science.inquiry",
+      "additional_domain_ids": [],
+      "introduction_grade": 6,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.science.variable"
+      ],
+      "outcome": "Identify which comparison isolates a specified changed factor.",
+      "conditions": "Textual paired experimental descriptions with stated conditions.",
+      "evidence": [
+        "Changed factor isolated and named control conditions identified"
+      ],
+      "exclusions": [
+        "Treating correlation as proof of cause"
+      ],
+      "assessment_plan": "Novel paired comparisons with confounded and controlled designs.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.science.interpret_measurement_data",
+      "revision": 1,
+      "title": "Interpret measured data and units",
+      "primary_family_id": "family.science.inquiry",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 6,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.science.observation",
+        "concept.math.measurement",
+        "concept.language.table"
+      ],
+      "outcome": "Compare measurements in a labeled observation table and report the observed relation with units.",
+      "conditions": "Small table with all measurements in the same compatible unit; no causal conclusion required. A conversion variant is later reinforcement under its own scope, not required by this base task.",
+      "evidence": [
+        "Correct comparison, units and distinction from explanation."
+      ],
+      "exclusions": [
+        "Inferring causation or treating unrecorded values as measurements."
+      ],
+      "assessment_plan": "Novel same-unit tables, ties and varied labels with reference oracle.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.compare_ratios",
+      "revision": 2,
+      "title": "Compare multiplicative ratios",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 7,
+      "type": "relational",
+      "concept_ids": [
+        "concept.math.ratio",
+        "concept.math.fraction"
+      ],
+      "outcome": "Determine which of two positive ratios is larger and provide a valid comparison.",
+      "conditions": "Positive integer terms, comparable reference quantities, cross-products no greater than 999.",
+      "evidence": [
+        "Correct ordering with valid proportional comparison"
+      ],
+      "exclusions": [
+        "Comparing numerator alone when denominators differ"
+      ],
+      "assessment_plan": "New ratio pairs with balanced ordering.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.compare_unit_rates",
+      "revision": 2,
+      "title": "Compare options using unit rates",
+      "primary_family_id": "family.math.quantity",
+      "additional_domain_ids": [],
+      "introduction_grade": 7,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.unit_rate",
+        "concept.math.measurement",
+        "concept.math.ratio"
+      ],
+      "outcome": "Compute comparable per-unit rates and determine the better option under a stated objective.",
+      "conditions": "Positive integer quantities in compatible units, terminating decimal unit rates at most two places or exact rational representations; explicit maximize/minimize goal; arithmetic bounded as for the pilot.",
+      "evidence": [
+        "Correct per-unit values and comparison"
+      ],
+      "exclusions": [
+        "Comparing totals without normalizing"
+      ],
+      "assessment_plan": "Varied rate, volume and demand examples.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.solve_linear_rule",
+      "revision": 1,
+      "title": "Solve a one-variable linear relation",
+      "primary_family_id": "family.math.modeling",
+      "additional_domain_ids": [],
+      "introduction_grade": 7,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.math.variable",
+        "concept.math.linear_rule"
+      ],
+      "outcome": "Solve for the unknown in a stated relation of the form ax+b=c and verify the result.",
+      "conditions": "Nonzero integer a; integer solution and exact arithmetic within bounds; explicit equation.",
+      "evidence": [
+        "Correct solution and substitution check."
+      ],
+      "exclusions": [
+        "Dividing before undoing additive offset without equivalent algebra."
+      ],
+      "assessment_plan": "Novel coefficients, signs and values including zero solution.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.check_feasibility",
+      "revision": 2,
+      "title": "Check an option against resource constraints",
+      "primary_family_id": "family.reasoning.logic",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 7,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.reasoning.constraint",
+        "concept.reasoning.feasibility"
+      ],
+      "outcome": "Determine whether an option satisfies all supplied numerical limits and state violating constraints.",
+      "conditions": "Two or three explicit additive bounds on compatible nonnegative whole-number quantities, aggregate totals at most 999.",
+      "evidence": [
+        "Correct feasibility and violation identification"
+      ],
+      "exclusions": [
+        "Checking only one constraint"
+      ],
+      "assessment_plan": "New constraint sets with feasible and infeasible options.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.check_test_case",
+      "revision": 1,
+      "title": "Check a procedure against a test case",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 7,
+      "type": "relational",
+      "concept_ids": [
+        "concept.reasoning.test",
+        "concept.reasoning.algorithm"
+      ],
+      "outcome": "Compare the computed behavior of a small procedure to a stated expected result.",
+      "conditions": "Deterministic finite procedure using previously taught operations; input and expected behavior supplied.",
+      "evidence": [
+        "Correct observed output and pass/fail judgment."
+      ],
+      "exclusions": [
+        "Treating one passing case as proof for all inputs."
+      ],
+      "assessment_plan": "Matched passing/failing cases with novel programs.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.trace_list_loop",
+      "revision": 1,
+      "title": "Trace a loop over a list",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 7,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.reasoning.iteration",
+        "concept.reasoning.state",
+        "concept.reasoning.algorithm"
+      ],
+      "outcome": "Trace a deterministic loop over an explicitly given short list, updating output or accumulator.",
+      "conditions": "Up to six entries, one bounded if/else per iteration, state within -999..999.",
+      "evidence": [
+        "Correct per-entry execution and result."
+      ],
+      "exclusions": [
+        "Off-by-one or skipping a branch."
+      ],
+      "assessment_plan": "Held-out lists and rules, including empty list and boundary values.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.compare_transport_cost",
+      "revision": 1,
+      "title": "Compare stated transport cost rates",
+      "primary_family_id": "family.society.geography",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 7,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.society.place",
+        "concept.society.exchange",
+        "concept.math.unit_rate"
+      ],
+      "outcome": "Select the lower cost per unit of delivered quantity among given transport options and explain the comparison.",
+      "conditions": "Positive delivered quantities and compatible currency/count units; no unstated travel preference.",
+      "evidence": [
+        "Correct per-unit costs and lower-cost choice."
+      ],
+      "exclusions": [
+        "Comparing only total costs when deliveries differ."
+      ],
+      "assessment_plan": "New routes/options with varying totals, quantities and ties.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.compare_sources",
+      "revision": 1,
+      "title": "Compare claims across sources",
+      "primary_family_id": "family.language.evidence",
+      "additional_domain_ids": [],
+      "introduction_grade": 8,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.language.claim",
+        "concept.language.evidence"
+      ],
+      "outcome": "Identify agreement, disagreement or insufficient comparable evidence between two supplied accounts.",
+      "conditions": "Two short source excerpts with attribution and a common topic.",
+      "evidence": [
+        "Correct comparison with specific references to each source."
+      ],
+      "exclusions": [
+        "Conflating source agreement with truth or attributing statements to wrong source."
+      ],
+      "assessment_plan": "Novel agreeing/conflicting/underdetermined excerpts.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.compare_algorithms",
+      "revision": 1,
+      "title": "Compare bounded procedures",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 8,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.reasoning.algorithm",
+        "concept.reasoning.test",
+        "concept.reasoning.cost"
+      ],
+      "outcome": "Trace two defined procedures on provided inputs and compare correctness and operation counts under a stated counting rule.",
+      "conditions": "Deterministic bounded loops or sequences; few inputs and explicit expected results/cost rule.",
+      "evidence": [
+        "Correct traces, counts and correctness comparison."
+      ],
+      "exclusions": [
+        "Equating one test success with universal correctness or inferring runtime from unstated hardware."
+      ],
+      "assessment_plan": "Novel procedure pairs, test inputs and cost criteria.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.compare_options",
+      "revision": 2,
+      "title": "Select a feasible efficient option",
+      "primary_family_id": "family.reasoning.synthesis",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 8,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.reasoning.constraint",
+        "concept.reasoning.feasibility",
+        "concept.math.ratio",
+        "concept.math.unit_rate"
+      ],
+      "outcome": "Select a feasible option that optimizes a stated per-unit objective; justify comparison by ratios or unit rates.",
+      "conditions": "Finite list of options, compatible quantities, explicit additive bounds, positive denominators, exact rational comparisons or terminating decimals within pilot numeric scope; unique optimum or ties explicitly accepted.",
+      "evidence": [
+        "Correct feasible choice and valid quantitative justification"
+      ],
+      "exclusions": [
+        "Selecting infeasible optimum or arbitrary method restriction"
+      ],
+      "assessment_plan": "Held-out option sets; independent feasibility and objective checks.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.transfer_network_state",
+      "revision": 1,
+      "title": "Trace transfers through a stated network",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 8,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.reasoning.network",
+        "concept.reasoning.state",
+        "concept.math.balance"
+      ],
+      "outcome": "Update named node stocks after a specified ordered series of lossless transfers and verify total conserved quantity.",
+      "conditions": "Small directed network with explicit valid transfers and compatible whole-unit stocks, total at most 999.",
+      "evidence": [
+        "Correct state at each node and total invariance."
+      ],
+      "exclusions": [
+        "Applying a sequential update simultaneously or inventing flow."
+      ],
+      "assessment_plan": "Novel topologies, transfers and conservation tests.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.science.interpret_water_system",
+      "revision": 2,
+      "title": "Interpret linked water reservoirs",
+      "primary_family_id": "family.science.matter",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 8,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.science.water_cycle",
+        "concept.math.measurement"
+      ],
+      "outcome": "Explain how a specified water-cycle flow changes linked reservoirs; compute total stated volume before and after a lossless transfer.",
+      "conditions": "Simplified cycle-linked reservoirs and transfer/phase-change directions; compatible whole-number volumes with total at most 999; no unprovided losses.",
+      "evidence": [
+        "Correct directional/state-change explanation",
+        "Correct total volumes before and after",
+        "Conservation-consistent interpretation"
+      ],
+      "exclusions": [
+        "Inventing flows or treating transferred water as destroyed"
+      ],
+      "assessment_plan": "Novel network descriptions with varied state changes, flow directions and compatible volumes.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.interpret_resource_network",
+      "revision": 1,
+      "title": "Interpret a community resource network",
+      "primary_family_id": "family.society.geography",
+      "additional_domain_ids": [],
+      "introduction_grade": 8,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.society.resource",
+        "concept.reasoning.network",
+        "concept.language.table"
+      ],
+      "outcome": "Identify named origin/destination and allocation quantities in a stated resource network and detect an explicitly undeliverable connection.",
+      "conditions": "Textual nodes, directed connections and stated capacities; no unstated routes.",
+      "evidence": [
+        "Correct relevant connections, quantities and constraint reference."
+      ],
+      "exclusions": [
+        "Assuming a connection or supply not given."
+      ],
+      "assessment_plan": "Novel node sets, capacities and broken links.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.evaluate_evidence",
+      "revision": 1,
+      "title": "Evaluate evidence for a claim",
+      "primary_family_id": "family.language.evidence",
+      "additional_domain_ids": [
+        "domain.science"
+      ],
+      "introduction_grade": 9,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.language.evidence",
+        "concept.language.argument",
+        "concept.science.variable"
+      ],
+      "outcome": "Compare supplied evidence and identify whether the stated claim is supported, contradicted or underdetermined.",
+      "conditions": "Short sources with relevant observations and possible confounds.",
+      "evidence": [
+        "Evidence-linked judgment and limitation as applicable"
+      ],
+      "exclusions": [
+        "Treating unsupported correlation as proof"
+      ],
+      "assessment_plan": "Claims with supportive, contradictory and insufficient evidence.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.stock_balance",
+      "revision": 2,
+      "title": "Compute a stock balance",
+      "primary_family_id": "family.math.modeling",
+      "additional_domain_ids": [],
+      "introduction_grade": 9,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.math.balance",
+        "concept.math.variable",
+        "concept.math.measurement"
+      ],
+      "outcome": "Compute final stock from initial stock and stated inflows/outflows using a valid balance relation.",
+      "conditions": "Explicit compatible whole-number units and one interval, nonnegative physical stocks, signed intermediate changes and quantities within -999..999; no unprovided processes.",
+      "evidence": [
+        "Correct relation, signs, result and units"
+      ],
+      "exclusions": [
+        "Adding outflows or inferring missing sources"
+      ],
+      "assessment_plan": "New stock-and-flow instances with balanced sign cases.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.trace_modular_procedure",
+      "revision": 1,
+      "title": "Trace subprocedure calls",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 9,
+      "type": "procedural",
+      "concept_ids": [
+        "concept.reasoning.module",
+        "concept.reasoning.algorithm",
+        "concept.reasoning.state"
+      ],
+      "outcome": "Evaluate a small procedure that invokes named subprocedures with supplied input/output contracts.",
+      "conditions": "Nonrecursive bounded pseudocode, deterministic values and explicit parameter/return semantics.",
+      "evidence": [
+        "Correct argument binding, returns and final state."
+      ],
+      "exclusions": [
+        "Confusing caller and local variables or ignoring return values."
+      ],
+      "assessment_plan": "New procedure compositions and argument orders.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.write_bounded_procedure",
+      "revision": 1,
+      "title": "Specify a bounded inventory procedure",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 9,
+      "type": "expressive",
+      "concept_ids": [
+        "concept.reasoning.algorithm",
+        "concept.reasoning.module",
+        "concept.reasoning.state"
+      ],
+      "outcome": "Write pseudocode that updates stock for a supplied sequence and rejects an invalid removal.",
+      "conditions": "Finite list of receipt/removal events, initial stock supplied; no negative stock allowed; pseudocode grammar supplied.",
+      "evidence": [
+        "Correct updates, invalid-case check and output under reference tests."
+      ],
+      "exclusions": [
+        "Hardcoding sample values or allowing negative stock."
+      ],
+      "assessment_plan": "New event lists with independent oracle-backed tests.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.science.compare_model_data",
+      "revision": 1,
+      "title": "Compare model predictions with observations",
+      "primary_family_id": "family.science.inquiry",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 9,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.science.model",
+        "concept.science.observation",
+        "concept.language.table"
+      ],
+      "outcome": "Compare supplied predicted and observed values and identify where the model deviates.",
+      "conditions": "Small aligned table, compatible units, explicit error as signed or absolute difference.",
+      "evidence": [
+        "Correct discrepancies and bounded interpretation; no unsupported causal claim."
+      ],
+      "exclusions": [
+        "Ignoring units, reversing error convention or claiming a mechanism from one mismatch."
+      ],
+      "assessment_plan": "Novel model/data pairs including exact fits and deviations.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.qualify_quant_claim",
+      "revision": 1,
+      "title": "Qualify a quantitative claim",
+      "primary_family_id": "family.language.evidence",
+      "additional_domain_ids": [],
+      "introduction_grade": 10,
+      "type": "expressive",
+      "concept_ids": [
+        "concept.language.claim",
+        "concept.language.evidence",
+        "concept.math.uncertainty"
+      ],
+      "outcome": "State a data-supported quantitative conclusion and distinguish observation, uncertainty and unstated causal possibilities.",
+      "conditions": "Small supplied table or interval summary, comparison objective and evidence context.",
+      "evidence": [
+        "Accurate quantities and limitations; avoids unprovided causal inference."
+      ],
+      "exclusions": [
+        "Reporting point estimate as guarantee or inventing evidence."
+      ],
+      "assessment_plan": "Novel interval/data summaries and constrained explanatory rubric.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.math.interval_balance",
+      "revision": 2,
+      "title": "Bound stock under uncertain inflows",
+      "primary_family_id": "family.math.modeling",
+      "additional_domain_ids": [],
+      "introduction_grade": 10,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.math.balance",
+        "concept.math.uncertainty"
+      ],
+      "outcome": "Calculate a conservative interval for final stock using independently bounded inflows and outflows.",
+      "conditions": "Given closed whole-number bounds and additive stock equation; independent extrema explicitly attainable or conservative bounds requested; arithmetic within pilot range.",
+      "evidence": [
+        "Correct lower and upper bounds and interpretation"
+      ],
+      "exclusions": [
+        "Treating a point estimate as guarantee"
+      ],
+      "assessment_plan": "Held-out intervals where bounds change feasibility.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.design_edge_tests",
+      "revision": 1,
+      "title": "Design boundary and invalid-input tests",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 10,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.reasoning.test",
+        "concept.reasoning.constraint",
+        "concept.reasoning.algorithm"
+      ],
+      "outcome": "Specify test inputs and expected results covering stated normal, boundary and invalid cases for a small deterministic procedure.",
+      "conditions": "Procedure contract, input bounds, output/error behavior and valid cases supplied.",
+      "evidence": [
+        "Each required case class covered and expected results correct."
+      ],
+      "exclusions": [
+        "Duplicating nominal cases or leaving expected output undefined."
+      ],
+      "assessment_plan": "New contracts with verifiable expected outputs and independently withheld cases.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.compare_policy_options",
+      "revision": 1,
+      "title": "Compare stated community allocation policies",
+      "primary_family_id": "family.society.community",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 10,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.society.institution",
+        "concept.society.tradeoff",
+        "concept.reasoning.constraint"
+      ],
+      "outcome": "Compare two or more proposed allocations against stated resource limits and describe each feasible option's specified trade-off.",
+      "conditions": "Finite candidate allocations, finite compatible supply, stated limits and explicit competing benefits.",
+      "evidence": [
+        "Accurate feasibility and trade-off comparison without invented preferences."
+      ],
+      "exclusions": [
+        "Calling an infeasible option acceptable or choosing ideology over supplied criteria."
+      ],
+      "assessment_plan": "New allocations, bounds and explicit benefit tables.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.society.explain_tradeoff",
+      "revision": 1,
+      "title": "Explain a resource allocation trade-off",
+      "primary_family_id": "family.society.community",
+      "additional_domain_ids": [
+        "domain.reasoning"
+      ],
+      "introduction_grade": 10,
+      "type": "interpretive",
+      "concept_ids": [
+        "concept.society.tradeoff",
+        "concept.society.resource"
+      ],
+      "outcome": "Identify the limiting resource, explain the benefit gained and opportunity forgone by choosing one of two feasible allocations.",
+      "conditions": "Competing community needs, one limited supply, two feasible allocations and explicit consequences.",
+      "evidence": [
+        "Correctly identifies a specific forgone benefit and rationale"
+      ],
+      "exclusions": [
+        "Inventing objectives or claiming every choice improves all outcomes"
+      ],
+      "assessment_plan": "New allocations under stated competing needs.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.language.write_justified_recommendation",
+      "revision": 1,
+      "title": "Write an evidence-grounded recommendation",
+      "primary_family_id": "family.language.evidence",
+      "additional_domain_ids": [],
+      "introduction_grade": 11,
+      "type": "expressive",
+      "concept_ids": [
+        "concept.language.evidence",
+        "concept.language.argument"
+      ],
+      "outcome": "Recommend an option in a short argument using supplied evidence and acknowledging material uncertainty.",
+      "conditions": "Given options, evidence and specified decision objective.",
+      "evidence": [
+        "Claim supported by relevant evidence; uncertainty stated; no invented facts"
+      ],
+      "exclusions": [
+        "Persuasive fluency without relevant evidence"
+      ],
+      "assessment_plan": "Held-out evidence sets with argument rubric.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.optimize_transport_plan",
+      "revision": 1,
+      "title": "Select feasible transport plan with stated costs",
+      "primary_family_id": "family.reasoning.synthesis",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 11,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.reasoning.network",
+        "concept.reasoning.feasibility",
+        "concept.reasoning.cost"
+      ],
+      "outcome": "Evaluate given sequences of transfers and select a feasible plan minimizing stated total cost.",
+      "conditions": "Finite candidate ordered plans; capacities, initial stocks, deliveries and additive costs stated; all quantities whole and bounded.",
+      "evidence": [
+        "Correct state updates, capacity checks, total costs and optimum or justified tie."
+      ],
+      "exclusions": [
+        "Ignoring resource conservation or considering an unstated route."
+      ],
+      "assessment_plan": "New network/plan sets including no-feasible and tie cases where explicitly allowed.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.robust_option",
+      "revision": 2,
+      "title": "Choose an option robust to bounded uncertainty",
+      "primary_family_id": "family.reasoning.synthesis",
+      "additional_domain_ids": [
+        "domain.math"
+      ],
+      "introduction_grade": 11,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.reasoning.feasibility",
+        "concept.math.uncertainty",
+        "concept.reasoning.decision"
+      ],
+      "outcome": "Select a feasible option satisfying stated bounds throughout an uncertainty interval, then optimize the stated per-unit objective.",
+      "conditions": "Finite candidate list, explicit independent attainable bounds or conservative model and nonambiguous per-unit objective within pilot arithmetic scope; unique optimum or ties explicitly accepted.",
+      "evidence": [
+        "Identifies robustly feasible option and provides valid bounds reasoning"
+      ],
+      "exclusions": [
+        "Selecting an option feasible only at a midpoint"
+      ],
+      "assessment_plan": "New candidate sets with uncertainty changing optimal choice.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.verify_inventory_procedure",
+      "revision": 1,
+      "title": "Verify inventory procedure on bounded evidence",
+      "primary_family_id": "family.reasoning.computation",
+      "additional_domain_ids": [],
+      "introduction_grade": 11,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.reasoning.test",
+        "concept.reasoning.invariant",
+        "concept.reasoning.algorithm"
+      ],
+      "outcome": "Evaluate a deterministic inventory/transport procedure against provided normal/boundary tests and a nonnegative-stock or conservation invariant, identify a counterexample if present.",
+      "conditions": "Small bounded finite inputs or explicit traces, oracle and invariant supplied; no general proof claim.",
+      "evidence": [
+        "Correct test outcomes and invariant checks; valid counterexample or limited no-violation statement."
+      ],
+      "exclusions": [
+        "Concluding universal correctness from finite tests."
+      ],
+      "assessment_plan": "New procedures and bounded enumerations with passing and violating states.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.inventory_transport_project",
+      "revision": 1,
+      "title": "Design and justify a bounded inventory transport solution",
+      "primary_family_id": "family.reasoning.synthesis",
+      "additional_domain_ids": [
+        "domain.math",
+        "domain.language",
+        "domain.society"
+      ],
+      "introduction_grade": 12,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.reasoning.network",
+        "concept.reasoning.algorithm",
+        "concept.reasoning.invariant",
+        "concept.language.argument"
+      ],
+      "outcome": "Select a feasible transport plan, specify a stock-update/check procedure, test it on provided boundary cases and justify resource trade-offs.",
+      "conditions": "Explicit finite network, candidate plans, capacities, demands, costs, procedure syntax/rules and bounded tests; no unprovided external facts.",
+      "evidence": [
+        "Correct plan and costs; valid procedure behavior; tests and invariant checks; evidence-linked justification."
+      ],
+      "exclusions": [
+        "Hardcoding a sample, untested general correctness, feasibility violation or unsupported persuasion."
+      ],
+      "assessment_plan": "Held-out network topologies, events, candidate combinations and procedure tests with component/joint scoring.",
+      "status": "draft"
+    },
+    {
+      "id": "competency.reasoning.water_allocation_project",
+      "revision": 2,
+      "title": "Develop a justified water allocation plan",
+      "primary_family_id": "family.reasoning.synthesis",
+      "additional_domain_ids": [
+        "domain.math",
+        "domain.science",
+        "domain.society",
+        "domain.language"
+      ],
+      "introduction_grade": 12,
+      "type": "compositional",
+      "concept_ids": [
+        "concept.science.water_cycle",
+        "concept.math.balance",
+        "concept.math.uncertainty",
+        "concept.society.tradeoff",
+        "concept.reasoning.decision",
+        "concept.language.argument"
+      ],
+      "outcome": "Choose and justify a robust water allocation from stated alternatives accounting for storage, transfer, competing needs and bounded uncertainty.",
+      "conditions": "Textual community water-cycle reservoirs including a specified state transition, explicit whole-number inflow/outflow bounds, candidate allocations, competing stated needs, limits and per-unit objective within pilot numeric scope; at least one feasible optimum; ties explicitly accepted.",
+      "evidence": [
+        "Conservation-consistent calculation; feasibility across bounds; trade-off explanation; evidence-grounded recommendation"
+      ],
+      "exclusions": [
+        "Inventing flows, ignoring uncertainty, selecting infeasible allocation, or unsupported persuasion"
+      ],
+      "assessment_plan": "Held-out system topologies, parameter sets and combinations; score component and integrated correctness.",
+      "status": "draft"
+    }
+  ],
+  "requirements": [
+    {
+      "target_id": "competency.math.compare_counts",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Compare the cardinalities of explicitly listed items.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.count_list"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.add_counts",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Counting is constituent competence of combining represented discrete groups.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.count_list"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.subtract_counts",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "The target uses discrete quantity counts.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.count_list"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.society.identify_shared_rule",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Judge a stated action using supplied conditional rule.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.apply_condition"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.equal_groups",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Count groups and members using the stated grouping.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.count_list"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.science.describe_phase_change",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "The target distinguishes initial and final states.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.science.classify_states"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.society.interpret_route",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Determine sequence of explicitly ordered locations.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.order_events"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.language.write_description",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "The supplied observations must be interpreted accurately.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.identify_statement"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.divide_whole",
+      "groups": [
+        {
+          "id": "quotient",
+          "rationale": "The exact-group quotient can use inverse product or repeated removal with a bounded nonnegative remainder.",
+          "routes": [
+            {
+              "id": "inverse_product",
+              "all_of": [
+                "competency.math.multiply_whole"
+              ]
+            },
+            {
+              "id": "repeated_removal",
+              "all_of": [
+                "competency.math.subtract_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.measure_volume",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Combine compatible whole-number amounts within stated bounds.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.add_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.multiply_whole",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Represent equal groups and compute their product; earlier equal-group competence is used in contextual instances.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.equal_groups"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.unit_fraction",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Identify one selected part and count the equal parts.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.count_list"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.repeat_steps",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Apply the stated sequential update repeatedly.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.trace_steps"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.science.compare_observations",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Retrieve recorded facts and compare the stated properties.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.identify_statement"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.language.explain_sequence",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Construct the description in a coherent order using supplied facts.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.order_events",
+                "competency.language.write_description"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.compare_fraction_values",
+      "groups": [
+        {
+          "id": "representation",
+          "rationale": "Interpret the fractional values being compared.",
+          "routes": [
+            {
+              "id": "fractions",
+              "all_of": [
+                "competency.math.fraction_part_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.convert_units",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Use explicit conversion factors via multiplication or exact division.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.multiply_whole",
+                "competency.math.divide_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.fraction_equivalence",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Interpret fraction representation; one can reason by equal partitions/scaling without demanding a specific method.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.fraction_part_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.fraction_part_whole",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Count the reference whole/selected equal parts and understand one equal part.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.unit_fraction"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.update_variable",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Track ordered updates and perform whole-number addition/subtraction.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.trace_steps",
+                "competency.math.add_whole",
+                "competency.math.subtract_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.science.explain_water_cycle",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Explaining the specified sequence uses state changes and ordered events.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.science.describe_phase_change",
+                "competency.language.order_events"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.society.read_resource_record",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Read labeled entries and identify resources or roles.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.read_labeled_table",
+                "competency.society.identify_resource"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.language.compare_text_table",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Read labeled values and compare claim to stated entries.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.read_labeled_table"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.trace_inventory",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Apply named ordered state updates and repeated receipts/removals.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.update_variable",
+                "competency.reasoning.repeat_steps"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.society.compare_exchange",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Identify resource/recipient entries and compare numerical amounts.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.society.read_resource_record"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.society.describe_scarcity",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Identify a resource and aggregate explicit requests.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.society.identify_resource",
+                "competency.math.add_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.variable_expression",
+      "groups": [
+        {
+          "id": "evaluation",
+          "rationale": "Evaluate a simple additive rule in the pilot numeric bounds.",
+          "routes": [
+            {
+              "id": "signed",
+              "all_of": [
+                "competency.math.signed_changes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.trace_program_state",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Track named values, evaluate explicit branch conditions and signed updates.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.update_variable",
+                "competency.reasoning.apply_condition",
+                "competency.math.signed_changes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.science.control_variables",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "The task groups stated conditions into changed and unchanged properties.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.group_properties"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.science.interpret_measurement_data",
+      "groups": [
+        {
+          "id": "extract",
+          "rationale": "Retrieve recorded measurements from the given table.",
+          "routes": [
+            {
+              "id": "read",
+              "all_of": [
+                "competency.language.read_labeled_table",
+                "competency.science.compare_observations"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.compare_ratios",
+      "groups": [
+        {
+          "id": "representation",
+          "rationale": "Interpret numerator/reference relation.",
+          "routes": [
+            {
+              "id": "ratios",
+              "all_of": [
+                "competency.math.ratio_from_quantities"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "comparison",
+          "rationale": "Exact comparison can use fractional ordering or cross-products (valid because terms are positive).",
+          "routes": [
+            {
+              "id": "fractions",
+              "all_of": [
+                "competency.math.compare_fraction_values"
+              ]
+            },
+            {
+              "id": "products",
+              "all_of": [
+                "competency.math.multiply_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.compare_unit_rates",
+      "groups": [
+        {
+          "id": "normalization",
+          "rationale": "Express given positive quantities as an exact per-unit rational value.",
+          "routes": [
+            {
+              "id": "ratio",
+              "all_of": [
+                "competency.math.ratio_from_quantities"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "comparison",
+          "rationale": "Compare the resulting exact rates by any valid ratio-comparison method.",
+          "routes": [
+            {
+              "id": "compare",
+              "all_of": [
+                "competency.math.compare_ratios"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.solve_linear_rule",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Interpret variable expression and exact whole-number division, with signed quantity arithmetic.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.variable_expression",
+                "competency.math.divide_whole",
+                "competency.math.signed_changes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.check_feasibility",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Read stated constraints and aggregate compatible whole quantities.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.identify_statement",
+                "competency.math.add_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.trace_list_loop",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Trace iterations and conditional variable-state updates.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.trace_program_state",
+                "competency.reasoning.repeat_steps"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.society.compare_transport_cost",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Read transport alternatives and calculate comparable per-unit costs.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.society.interpret_route",
+                "competency.math.compare_unit_rates"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.language.compare_sources",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Extract claims and evidence with correct attribution.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.identify_claim_evidence"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.compare_algorithms",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Trace bounded loop procedures, check expected behavior and count operations.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.trace_list_loop",
+                "competency.reasoning.check_test_case"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.compare_options",
+      "groups": [
+        {
+          "id": "feasibility",
+          "rationale": "All acceptable options must satisfy the constraints.",
+          "routes": [
+            {
+              "id": "check",
+              "all_of": [
+                "competency.reasoning.check_feasibility"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "efficiency",
+          "rationale": "Either ratio comparison or per-unit rate comparison is valid in this task contract.",
+          "routes": [
+            {
+              "id": "ratios",
+              "all_of": [
+                "competency.math.compare_ratios"
+              ]
+            },
+            {
+              "id": "rates",
+              "all_of": [
+                "competency.math.compare_unit_rates"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.transfer_network_state",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Trace ordered stock changes at nodes and total capacities across compatible whole quantities.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.trace_inventory",
+                "competency.math.add_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.science.interpret_water_system",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Trace known reservoir movements while interpreting stated quantities.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.science.explain_water_cycle",
+                "competency.math.measure_volume"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.society.interpret_resource_network",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Interpret routes, resource records and numerical constraints.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.society.interpret_route",
+                "competency.society.read_resource_record",
+                "competency.reasoning.check_feasibility"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.language.evaluate_evidence",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Identify claims/evidence and possible confounding from stated comparisons.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.identify_claim_evidence",
+                "competency.science.control_variables"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.stock_balance",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Represent stock equation, measure compatible amounts and apply signed inflows/outflows.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.measure_volume",
+                "competency.math.variable_expression",
+                "competency.math.signed_changes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.trace_modular_procedure",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Trace branch/loop state updates within defined procedure scope.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.trace_list_loop"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.write_bounded_procedure",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Use inventory update and conditional program state semantics.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.trace_inventory",
+                "competency.reasoning.trace_program_state"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.science.compare_model_data",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Read measured values and calculate signed discrepancy.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.science.interpret_measurement_data",
+                "competency.math.signed_changes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.language.qualify_quant_claim",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Compare supplied quantitative claims to data and identify evidence limitations.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.compare_text_table",
+                "competency.language.evaluate_evidence"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.math.interval_balance",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Compute extreme additive stock totals from explicitly supplied bounds.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.math.stock_balance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.design_edge_tests",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Check procedure test outcomes and explicit constraints.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.check_test_case",
+                "competency.reasoning.check_feasibility"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.society.compare_policy_options",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Check all feasibility constraints and explain limiting-resource trade-offs.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.check_feasibility",
+                "competency.society.explain_tradeoff"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.society.explain_tradeoff",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Identify scarcity and distinguish competing stated resource needs.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.society.describe_scarcity",
+                "competency.language.identify_statement"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.language.write_justified_recommendation",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "The target requires distinguishing relevant evidence from confounded or insufficient evidence.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.language.evaluate_evidence"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.optimize_transport_plan",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Trace network transfers, validate constraints and aggregate stated costs.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.transfer_network_state",
+                "competency.reasoning.check_feasibility",
+                "competency.math.add_whole"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.robust_option",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Check constraints across intervals and compare objective values.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.compare_options",
+                "competency.math.interval_balance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.verify_inventory_procedure",
+      "groups": [
+        {
+          "id": "constituents",
+          "rationale": "Trace modular procedure and evaluate edge cases and conserved or nonnegative inventory states.",
+          "routes": [
+            {
+              "id": "combined",
+              "all_of": [
+                "competency.reasoning.trace_modular_procedure",
+                "competency.reasoning.design_edge_tests",
+                "competency.reasoning.transfer_network_state"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.inventory_transport_project",
+      "groups": [
+        {
+          "id": "selection",
+          "rationale": "Choose valid plan under supplies, demands and cost constraints.",
+          "routes": [
+            {
+              "id": "plan",
+              "all_of": [
+                "competency.reasoning.optimize_transport_plan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "implementation_and_tests",
+          "rationale": "Specify and check a bounded procedure over network states.",
+          "routes": [
+            {
+              "id": "build_test",
+              "all_of": [
+                "competency.reasoning.write_bounded_procedure",
+                "competency.reasoning.verify_inventory_procedure"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "communication",
+          "rationale": "Justify opportunity costs and the recommendation with supplied evidence.",
+          "routes": [
+            {
+              "id": "explain",
+              "all_of": [
+                "competency.society.compare_policy_options",
+                "competency.language.write_justified_recommendation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "competency.reasoning.water_allocation_project",
+      "groups": [
+        {
+          "id": "water_system",
+          "rationale": "Account for linked reservoirs and specified flows.",
+          "routes": [
+            {
+              "id": "model",
+              "all_of": [
+                "competency.science.interpret_water_system"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "robust_choice",
+          "rationale": "Calculate bounded stock and justify feasibility by selecting an option.",
+          "routes": [
+            {
+              "id": "robust",
+              "all_of": [
+                "competency.reasoning.robust_option"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "human_and_expression",
+          "rationale": "Communicate the competing benefits and support the recommendation.",
+          "routes": [
+            {
+              "id": "justify",
+              "all_of": [
+                "competency.society.explain_tradeoff",
+                "competency.language.write_justified_recommendation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "supports": [
+    {
+      "source_id": "competency.language.compare_text_table",
+      "target_id": "competency.language.identify_claim_evidence",
+      "rationale": "Experience matching statements to data may aid evidence identification."
+    },
+    {
+      "source_id": "competency.language.identify_actor_action",
+      "target_id": "competency.language.order_events",
+      "rationale": "Actor/action extraction can aid event ordering; the temporal relation is distinct."
+    },
+    {
+      "source_id": "competency.language.identify_statement",
+      "target_id": "competency.language.order_events",
+      "rationale": "Reading a stated property may help comprehension of short sentences, but ordering events is a distinct task."
+    },
+    {
+      "source_id": "competency.science.compare_model_data",
+      "target_id": "competency.language.qualify_quant_claim",
+      "rationale": "Comparing predictions and observations may aid qualified quantitative conclusions."
+    },
+    {
+      "source_id": "competency.language.write_description",
+      "target_id": "competency.language.summarize_passage",
+      "rationale": "Writing accurate descriptions may support summary production; condensation is a distinct task."
+    },
+    {
+      "source_id": "competency.language.compare_sources",
+      "target_id": "competency.language.write_justified_recommendation",
+      "rationale": "Comparing source claims may support evidence synthesis."
+    },
+    {
+      "source_id": "competency.language.explain_sequence",
+      "target_id": "competency.language.write_justified_recommendation",
+      "rationale": "Process organization may aid coherent writing; an argument need not be sequential process explanation."
+    },
+    {
+      "source_id": "competency.math.add_counts",
+      "target_id": "competency.math.add_whole",
+      "rationale": "Earlier small-count operations may scaffold larger quantities; the large-number task does not require a distinct small-count exercise."
+    },
+    {
+      "source_id": "competency.math.place_value",
+      "target_id": "competency.math.add_whole",
+      "rationale": "Base-ten place-value understanding can facilitate multi-digit computation, without imposing a specific algorithm."
+    },
+    {
+      "source_id": "competency.math.fraction_equivalence",
+      "target_id": "competency.math.compare_ratios",
+      "rationale": "Equivalent fractional representations may support valid ratio comparison; comparison can also use scaling or other methods."
+    },
+    {
+      "source_id": "competency.math.decimal_add_sub",
+      "target_id": "competency.math.compare_unit_rates",
+      "rationale": "Decimal place-value familiarity supports terminating decimal displays; an exact rational rate is also valid."
+    },
+    {
+      "source_id": "competency.math.divide_whole",
+      "target_id": "competency.math.compare_unit_rates",
+      "rationale": "Exact division is useful when unit rates are whole numbers, not a complete prerequisite for arbitrary rational unit rates."
+    },
+    {
+      "source_id": "competency.math.measure_volume",
+      "target_id": "competency.math.compare_unit_rates",
+      "rationale": "Familiarity with volume units may support water-rate contexts; rate comparison need not add volumes."
+    },
+    {
+      "source_id": "competency.math.add_whole",
+      "target_id": "competency.math.decimal_add_sub",
+      "rationale": "Earlier whole-number place-value operations may facilitate decimal arithmetic."
+    },
+    {
+      "source_id": "competency.math.place_value",
+      "target_id": "competency.math.decimal_add_sub",
+      "rationale": "Earlier whole-number place-value operations may facilitate decimal arithmetic."
+    },
+    {
+      "source_id": "competency.math.subtract_whole",
+      "target_id": "competency.math.decimal_add_sub",
+      "rationale": "Earlier whole-number place-value operations may facilitate decimal arithmetic."
+    },
+    {
+      "source_id": "competency.math.multiply_whole",
+      "target_id": "competency.math.fraction_equivalence",
+      "rationale": "Product or scaling practice facilitates many equivalence strategies without excluding partition reasoning."
+    },
+    {
+      "source_id": "competency.science.control_variables",
+      "target_id": "competency.math.interval_balance",
+      "rationale": "Experience identifying assumptions may help distinguish mathematical bounds from unexplained changes."
+    },
+    {
+      "source_id": "competency.math.fraction_part_whole",
+      "target_id": "competency.math.ratio_from_quantities",
+      "rationale": "Part-whole fraction instruction may support multiplicative comparison; a ratio between two quantities need not refer to a whole."
+    },
+    {
+      "source_id": "competency.math.add_whole",
+      "target_id": "competency.math.signed_changes",
+      "rationale": "Earlier nonnegative operations may facilitate signed changes, which have an expanded numerical domain."
+    },
+    {
+      "source_id": "competency.math.subtract_whole",
+      "target_id": "competency.math.signed_changes",
+      "rationale": "Earlier nonnegative operations may facilitate signed changes, which have an expanded numerical domain."
+    },
+    {
+      "source_id": "competency.math.solve_linear_rule",
+      "target_id": "competency.math.stock_balance",
+      "rationale": "Symbolic equation work may facilitate stock-balance reasoning, which can also be computed directly."
+    },
+    {
+      "source_id": "competency.math.place_value",
+      "target_id": "competency.math.subtract_whole",
+      "rationale": "Base-ten place-value understanding can facilitate multi-digit computation, without imposing a specific algorithm."
+    },
+    {
+      "source_id": "competency.math.subtract_counts",
+      "target_id": "competency.math.subtract_whole",
+      "rationale": "Earlier small-count operations may scaffold larger quantities; the large-number task does not require a distinct small-count exercise."
+    },
+    {
+      "source_id": "competency.reasoning.trace_program_state",
+      "target_id": "competency.reasoning.check_test_case",
+      "rationale": "State tracing may support checks; a test result may be evaluated from supplied observed behavior or via different implementations."
+    },
+    {
+      "source_id": "competency.society.compare_transport_cost",
+      "target_id": "competency.reasoning.optimize_transport_plan",
+      "rationale": "Experience comparing per-unit transport cost may support plan comparisons; target cost is explicitly additive."
+    },
+    {
+      "source_id": "competency.reasoning.apply_condition",
+      "target_id": "competency.reasoning.trace_steps",
+      "rationale": "Simple rule following may facilitate tracing; no branch is structurally required by straight-line symbolic steps."
+    },
+    {
+      "source_id": "competency.reasoning.compare_algorithms",
+      "target_id": "competency.reasoning.verify_inventory_procedure",
+      "rationale": "Comparative tracing and correctness checks may support bounded verification."
+    },
+    {
+      "source_id": "competency.reasoning.group_properties",
+      "target_id": "competency.science.classify_states",
+      "rationale": "Earlier grouping practice may facilitate distinguishing physical-state categories, without making isolated grouping instruction logically necessary."
+    },
+    {
+      "source_id": "competency.math.convert_units",
+      "target_id": "competency.science.interpret_measurement_data",
+      "rationale": "Unit conversion is useful when units differ; the base comparison can use compatible supplied units."
+    },
+    {
+      "source_id": "competency.language.identify_statement",
+      "target_id": "competency.society.identify_resource",
+      "rationale": "Extracting stated properties may aid reading resource descriptions, without being a distinct necessary procedure within the resource task."
+    },
+    {
+      "source_id": "competency.society.recognize_roles",
+      "target_id": "competency.society.identify_resource",
+      "rationale": "Familiar community roles may give resource-use narratives meaningful context."
+    }
+  ],
+  "co_introduction_groups": [
+    {
+      "id": "water_process_unit",
+      "competency_ids": [
+        "competency.language.explain_sequence",
+        "competency.science.explain_water_cycle"
+      ],
+      "rationale": "A water-cycle lesson may coordinate process writing and scientific explanation; neither is stipulated to require prior mastery of the other."
+    }
+  ],
+  "registry_status": "proposed_bounded_pilot"
+}

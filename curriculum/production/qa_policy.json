@@ -1,0 +1,36 @@
+{
+  "version": "0.6.0-draft",
+  "status": "proposed",
+  "hard_gates": [
+    "Q0",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5"
+  ],
+  "assembly_gate": "Q6",
+  "rubric": {
+    "minimum_total": 10,
+    "full_score_dimensions": [
+      "outcome_alignment",
+      "role_evidence",
+      "prerequisite_stage",
+      "correctness_completeness"
+    ],
+    "minimum_other_score": 1
+  },
+  "review_every_selected_document": true,
+  "second_review_fraction_proposed": 0.1,
+  "double_review_controlled_and_capstones": true,
+  "calibration_sample_target": 24,
+  "calibration_grade_band_exact_agreement_target": 0.8,
+  "calibration_hard_decision_agreement_target": 0.9,
+  "max_semantic_attempts_per_pathway": 3,
+  "production_authorized_cost_usd": 0,
+  "contextual_generated_fallback": false,
+  "complete_pilot_all_slots_required": true,
+  "fixture_excluded_from_training": true,
+  "near_dup_word_shingle_size": 5,
+  "near_dup_review_jaccard_threshold": 0.8
+}
