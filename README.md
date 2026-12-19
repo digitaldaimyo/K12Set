@@ -1,0 +1,62 @@
+# K12Set — K–12 Curriculum Learning Research
+
+**Specification revision:** 0.6.0 (planning draft)  
+**Status:** Design in progress; corpus production and model training are not authorized by this revision.  
+**Project repository:** [digitaldaimyo/K12Set](https://github.com/digitaldaimyo/K12Set). Working project name: K12Set.
+
+## Purpose
+
+Design a reproducible K–12-inspired educational environment for training language models from scratch and investigating whether prerequisite-aware, cumulative knowledge construction changes learning efficiency, retention, transfer, compositional reasoning, and internal representations.
+
+This is not a replacement for human education, a claim that model learning mirrors human development, or a quest to maximize performance by curriculum manipulation alone.
+
+## Read in order
+
+1. [Research charter](docs/00_research_charter.md): objectives, hypotheses, scope, success and failure.
+2. [Curriculum architecture](docs/01_curriculum_architecture.md): competencies, prerequisite graph, grades, spiral reinforcement, cross-subject integration.
+3. [Corpus architecture](docs/02_corpus_architecture.md): acquisition, provenance, document model, validation, assessment separation.
+4. [Experimental design](docs/03_experimental_design.md): controls, exposures, metrics, causal interpretation.
+5. [Roadmap and planning gates](docs/04_roadmap.md): staged work packages, deliverables, acceptance criteria.
+6. [Decision register](docs/05_decision_register.md): design commitments, provisional choices, unresolved decisions.
+7. [Competency ontology](docs/06_competency_ontology.md): measurable competency contracts, classification, concept registry, grade, identity and granularity.
+8. [Dependency semantics](docs/07_dependency_semantics.md): structural requirements, alternative routes, support, co-introduction, exposure and experimental interpretation.
+9. [Representative graph](docs/08_pilot_graph_walkthrough.md): walkthrough of a K–12 water/resource thread involving all five domains.
+10. [Educational scope](docs/09_educational_scope.md): five domains, common core, extensions, stages and educational breadth.
+11. [Grade-by-grade sequence](docs/10_grade_by_grade_sequence.md): all 13 grades and 65 scope cells, with representative outcomes and integration scenarios.
+12. [Longitudinal threads](docs/11_longitudinal_threads.md): 13 threads, recurrence, cross-strand convergence and capstone families.
+13. [Pilot and unit planning](docs/12_vertical_slice_and_unit_planning.md): bounded pilot, reconciliation of the P1 graph, candidate unit ledgers and acceptance criteria.
+14. [Bounded pilot registry](docs/13_pilot_competency_registry.md): 78 competency contracts, revised graph, traceability and grade overview.
+15. [Unit architecture](docs/14_instructional_unit_architecture.md): 50 introduction units, roles, slot requirements, alternative routes and assessment plans.
+16. [Material budget and validation](docs/15_pilot_material_budget_and_validation.md): computed estimates and structural validation.
+17. [Source registry and eligibility](docs/16_source_registry_and_eligibility.md): per-item rights and action decisions, provenance and pools.
+18. [Candidate catalog and acquisition](docs/17_source_catalog_and_acquisition.md): 15 candidate collection records, discovery and extraction procedures.
+19. [Source matching and decision policy](docs/18_source_matching_and_decision_policy.md): role-sensitive acquisition and generation rules, scoring and gap handling.
+20. [Source feasibility and handoff](docs/19_acquisition_feasibility_and_agent_handoff.md): stratified preflight, provisional targets and offline validation.
+21. [Production architecture](docs/20_material_production_architecture.md): stable document slots, candidate records, exposure spans and immutable pipeline.
+22. [Extraction and generation contracts](docs/21_generation_and_extraction_contracts.md): pathway/role-specific producer interfaces, verifiable rendering and cost gates.
+23. [Controlled worlds and reveal](docs/22_controlled_worlds_and_reveal_protocol.md): private truths, authorized projections and channel isolation.
+24. [QA and calibration](docs/23_quality_assurance_and_calibration.md): mandatory gates, independent verification, rubric, difficulty and family grouping.
+25. [Production acceptance and handoff](docs/24_production_acceptance_and_handoff.md): coverage, freeze criteria, fixture and implementation milestones.
+26. [Agent instructions](AGENTS.md): workflow, constraints, and implementation handoff.
+
+P1 design assets: [draft JSON Schema](schemas/competency_graph.schema.json) and [illustrative graph fixture](curriculum/fixtures/water_resource_thread.graph.json). They are examples for design review, not production registries.
+
+P2 design assets: [machine-readable K–12 blueprint](curriculum/blueprint/k12_scope_sequence.json), [blueprint schema](schemas/scope_sequence.schema.json), and [candidate seed mapping](curriculum/blueprint/pilot_seed_mapping.json). The scope and sequence is a proposed authoring map, not a complete atomic registry or proof of mastery.
+
+The current concrete P2 pilot assets are the [competency registry](curriculum/pilot/competency_registry.json), [instructional unit plan](curriculum/pilot/instructional_unit_plan.json), [traceability](curriculum/pilot/competency_traceability.json), [scope selection](curriculum/pilot/scope_coverage.json), and [material budget](curriculum/pilot/material_budget_summary.json), with schemas and a [planning linter](scripts/validate_pilot_plan.py). These supersede the illustrative P1 graph and tentative P2 unit examples for pilot planning. They do not authorize data acquisition or training.
+
+P3 design assets: [candidate source catalog](curriculum/acquisition/source_catalog.json), [proposed policy](curriculum/acquisition/eligibility_policy.json), [empty exact-item registry](curriculum/acquisition/source_item_registry.json) and [item registry schema](schemas/source_item_registry.schema.json), [411-row source matching plan](curriculum/acquisition/source_to_requirement_plan.json), [deterministic plan builder](scripts/build_acquisition_match_plan.py) and [planning validator](scripts/validate_acquisition_plan.py). Collection candidates are unapproved and no material has been acquired.
+
+P4 design assets: [production slot plan](curriculum/production/production_slot_plan.json), [QA policy](curriculum/production/qa_policy.json), schemas for [documents](schemas/production_document.schema.json), [generation contracts](schemas/generation_contract.schema.json), [world instances](schemas/controlled_world.schema.json), [reveal projections](schemas/world_projection.schema.json), [quality reviews](schemas/quality_review.schema.json), [slot selection](schemas/slot_selection.schema.json), and [generation events](schemas/generation_event.schema.json). The [isolated fixture](curriculum/fixtures/production/fixture.json) tests plumbing only; it must NEVER be included in a training/evaluation dataset. [Slot builder](scripts/build_production_plan.py), [fixture builder](scripts/build_production_fixture.py), [production linter](scripts/validate_production_plan.py). 
+
+## Specification maturity
+
+Normative language is used intentionally: **MUST** indicates a project requirement in the current draft, **SHOULD** indicates a preferred approach, and **MAY** indicates an option. The project owner can revise any choice before it is frozen. Numeric targets marked provisional are not acceptance thresholds for scientific conclusions.
+
+P1 contains the ontology and dependency semantics. P2 includes broad scope, longitudinal threads, and now a concrete bounded pilot registry, 50 units, grade/scope/thread traceability, material requirement ledger, and separate assessment-family plans. The pilot planning artifacts pass the schema and consistency linter but still require owner and educational semantic review, including source feasibility and realistic coverage. P3 now defines the candidate portfolio, rights/eligibility policy, all requirement-level acquisition preferences and preflight procedure; actual source feasibility and per-item permissions remain open. P4 now specifies production contracts, 1,243 empty slots, isolated controlled-world plumbing fixture, semantic QA and acceptance protocol. P3 feasibility, real item rights, generation/provider/cost review, real multi-world and independent human checks remain open. Next design round is P5 assessment and split isolation, followed by experimental protocol and consolidated handoff.
+
+## Reproducibility target
+
+A future agent should be able to regenerate a versioned corpus, reproduce its curriculum schedules, audit provenance and prerequisite coverage, execute matched training experiments, and interpret results without relying on undocumented decisions or this chat.
+
+No training corpus, production implementation, actual assessment items or empirical result is included; isolated fixture is not material for learning or evaluation. The small planning linter checks existing design records only.
