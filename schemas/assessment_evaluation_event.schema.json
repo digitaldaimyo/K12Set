@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Assessment Evaluation Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "event_id",
+    "run_id",
+    "schedule_id",
+    "checkpoint_sha256",
+    "effective_tokens",
+    "optimizer_updates",
+    "partition",
+    "manifest_sha256",
+    "item_id",
+    "item_revision",
+    "answer_id",
+    "answer_revision",
+    "prompt_sha256",
+    "response_sha256",
+    "decoder_config_sha256",
+    "scorer_config_sha256",
+    "full_credit",
+    "component_scores",
+    "status",
+    "elapsed_seconds"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.7.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "protected_assessment"
+      ]
+    },
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schedule_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checkpoint_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "effective_tokens": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "optimizer_updates": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "partition": {
+      "enum": [
+        "development",
+        "final",
+        "fixture"
+      ]
+    },
+    "manifest_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "item_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "item_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "answer_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "answer_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "prompt_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "response_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "decoder_config_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "scorer_config_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "full_credit": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "enum": [
+            0,
+            1
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "component_scores": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "status": {
+      "enum": [
+        "correct",
+        "incorrect",
+        "invalid_output",
+        "unscorable",
+        "infrastructure_error"
+      ]
+    },
+    "elapsed_seconds": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "planning_fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "partition": {
+            "const": "fixture"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "partition": {
+            "enum": [
+              "development",
+              "final"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

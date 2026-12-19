@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Assessment Partition Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "manifest_id",
+    "artifact_scope",
+    "status",
+    "records",
+    "edges",
+    "audit_recipe_sha256",
+    "audit_status",
+    "reviewer_id"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.7.0-draft"
+    },
+    "manifest_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "protected_manifest"
+      ]
+    },
+    "status": {
+      "enum": [
+        "simulation_only",
+        "draft",
+        "audited",
+        "frozen"
+      ]
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "record_id",
+          "artifact_scope",
+          "partition",
+          "canonical_digest",
+          "normalized_digest",
+          "family_keys",
+          "actual_family_id"
+        ],
+        "properties": {
+          "record_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "artifact_scope": {
+            "enum": [
+              "planning_fixture",
+              "approved_training",
+              "protected_assessment"
+            ]
+          },
+          "partition": {
+            "enum": [
+              "train",
+              "development",
+              "final",
+              "fixture",
+              "quarantine"
+            ]
+          },
+          "canonical_digest": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "normalized_digest": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "family_keys": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "original_work_ids",
+              "template_family_ids",
+              "semantic_family_ids",
+              "world_instance_ids",
+              "private_parameter_family_ids",
+              "calibration_pair_ids"
+            ],
+            "properties": {
+              "original_work_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "template_family_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "semantic_family_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "world_instance_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "private_parameter_family_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "calibration_pair_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "actual_family_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "left",
+          "right",
+          "relationship",
+          "kind",
+          "resolution",
+          "evidence_ref"
+        ],
+        "properties": {
+          "left": {
+            "type": "string",
+            "minLength": 1
+          },
+          "right": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relationship": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "hard",
+              "soft"
+            ]
+          },
+          "resolution": {
+            "enum": [
+              "hard_confirmed",
+              "reviewed_distinct",
+              "unresolved"
+            ]
+          },
+          "evidence_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "audit_recipe_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "audit_status": {
+      "enum": [
+        "fixture_only",
+        "pending",
+        "passed",
+        "failed"
+      ]
+    },
+    "reviewer_id": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

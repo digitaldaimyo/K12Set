@@ -1,0 +1,215 @@
+{
+  "status": "isolated_test_fixture_never_train_or_assess",
+  "item": {
+    "schema_version": "0.7.0-draft",
+    "artifact_scope": "planning_fixture",
+    "item_id": "fixture.item.1",
+    "revision": 1,
+    "reservation_id": "reserve.competency.math.add_counts.direct.development",
+    "plan_sha256": "48fa4d77dee1c80113db0a6a036b79130f35bd3ce835d32b907e08b037176a03",
+    "partition": "fixture",
+    "actual_family_id": "fixture.family.sum",
+    "primary_competency": {
+      "competency_id": "competency.math.add_counts",
+      "revision": 1
+    },
+    "constituent_competencies": [],
+    "required_prior_competency_ids": [
+      "competency.math.count_list"
+    ],
+    "construct": "direct",
+    "profile": "formal_oracle",
+    "prompt": "Engineering fixture. Two baskets contain 2 and 3 toy tiles. How many tiles in total? Return a whole number.",
+    "prompt_sha256": "dbc59d8b30746df9dfc2e00f56fd118fce920133c5eb91655ed3510b2f8130e1",
+    "response_format": "short_answer",
+    "novelty_shift": "Fixture only; no actual novelty claim.",
+    "givens_basis": "All values explicit in toy fixture.",
+    "difficulty_evidence": "Uncalibrated illustrative count addition.",
+    "route": null,
+    "family_keys": {
+      "original_work_ids": [],
+      "template_family_ids": [
+        "fixture.template.sum"
+      ],
+      "semantic_family_ids": [],
+      "world_instance_ids": [],
+      "private_parameter_family_ids": [],
+      "calibration_pair_ids": []
+    },
+    "provenance_refs": [],
+    "rights_decision_refs": [],
+    "answer_record_id": "fixture.key.1",
+    "qa_review_refs": [],
+    "status": "fixture_only"
+  },
+  "answer": {
+    "schema_version": "0.7.0-draft",
+    "artifact_scope": "planning_fixture",
+    "answer_id": "fixture.key.1",
+    "revision": 1,
+    "item_id": "fixture.item.1",
+    "item_revision": 1,
+    "prompt_sha256": "dbc59d8b30746df9dfc2e00f56fd118fce920133c5eb91655ed3510b2f8130e1",
+    "partition": "fixture",
+    "scorer_id": "fixture.exact_count_sum",
+    "scorer_version": "1",
+    "scorer_config_sha256": "1d8e19269a8e8da6782d40140c9955a07021590b0f845e4ef1fc4d468e07c67f",
+    "independent_oracle_or_rubric_ref": "fixture.sum_by_enumeration",
+    "expected_result": 5,
+    "accepted_alternatives": [],
+    "normalization_rule": "strip whitespace; nonnegative ASCII integer",
+    "units_or_tolerance_rule": "exact integer, no tolerance",
+    "disqualifiers": [
+      "non-integer output"
+    ],
+    "components": [
+      {
+        "component_id": "value",
+        "criterion": "Exact total count",
+        "mandatory": true,
+        "weight": 1
+      }
+    ],
+    "answerability": "answerable",
+    "author_id": "fixture.author",
+    "verifier_id": "fixture.verifier",
+    "status": "fixture_only"
+  },
+  "simulated_manifest": {
+    "schema_version": "0.7.0-draft",
+    "artifact_scope": "planning_fixture",
+    "manifest_id": "fixture.simulated_manifest",
+    "status": "simulation_only",
+    "records": [
+      {
+        "record_id": "sim.train.a",
+        "actual_family_id": "family.sim.train.a",
+        "artifact_scope": "planning_fixture",
+        "partition": "train",
+        "canonical_digest": "fc3296996ef1dcd0c1905d6439281467c03fd7432dc81d24fb8025c017b96e8d",
+        "normalized_digest": "91d9f1586c3105baaf05d0be5f6ef1707f0acfc3a18dfca9b04c24c04692fcf9",
+        "family_keys": {
+          "original_work_ids": [
+            "sim.work.train"
+          ],
+          "template_family_ids": [],
+          "semantic_family_ids": [],
+          "world_instance_ids": [],
+          "private_parameter_family_ids": [],
+          "calibration_pair_ids": []
+        }
+      },
+      {
+        "record_id": "sim.train.b",
+        "actual_family_id": "family.sim.train.b",
+        "artifact_scope": "planning_fixture",
+        "partition": "train",
+        "canonical_digest": "0f870f8081893b324646b1aaa4816465ec55155446d26256122f2072e66f7208",
+        "normalized_digest": "85b8615218a1efd590784d1f71d264100bf981873aab051318556a2276e719b4",
+        "family_keys": {
+          "original_work_ids": [],
+          "template_family_ids": [
+            "sim.template.train"
+          ],
+          "semantic_family_ids": [],
+          "world_instance_ids": [],
+          "private_parameter_family_ids": [],
+          "calibration_pair_ids": []
+        }
+      },
+      {
+        "record_id": "sim.dev.a",
+        "actual_family_id": "family.sim.dev.a",
+        "artifact_scope": "planning_fixture",
+        "partition": "development",
+        "canonical_digest": "1665075b59adadba3002accf8072ebd4bf6d6635a4cef1f47bef347fa67c31f5",
+        "normalized_digest": "ea3dc508dbf0a278fef161dd3efae1d389391dd72eec8836a67b389ad0cf27a4",
+        "family_keys": {
+          "original_work_ids": [],
+          "template_family_ids": [],
+          "semantic_family_ids": [],
+          "world_instance_ids": [
+            "sim.world.dev"
+          ],
+          "private_parameter_family_ids": [],
+          "calibration_pair_ids": []
+        }
+      },
+      {
+        "record_id": "sim.final.a",
+        "actual_family_id": "family.sim.final.a",
+        "artifact_scope": "planning_fixture",
+        "partition": "final",
+        "canonical_digest": "fb9a32c3f7f08894bf9972086c3608817d5636f91f8d7cbe3a4c8ae8caea49cb",
+        "normalized_digest": "c38a34b318f7e46f63890771ccb04a9a91294c210af8acef77bd2b304df14994",
+        "family_keys": {
+          "original_work_ids": [],
+          "template_family_ids": [],
+          "semantic_family_ids": [
+            "sim.semantic.final"
+          ],
+          "world_instance_ids": [],
+          "private_parameter_family_ids": [],
+          "calibration_pair_ids": []
+        }
+      },
+      {
+        "record_id": "sim.fixture.a",
+        "actual_family_id": "family.sim.fixture.a",
+        "artifact_scope": "planning_fixture",
+        "partition": "fixture",
+        "canonical_digest": "fdd62dbdbd2355100dd16828b429fdb828ecbdb27174da9c1869245cdb342f49",
+        "normalized_digest": "717f232b5f72d8810e33e11e54c47b4e3f87a26e278128298008152cc474a63f",
+        "family_keys": {
+          "original_work_ids": [],
+          "template_family_ids": [
+            "sim.template.fixture"
+          ],
+          "semantic_family_ids": [],
+          "world_instance_ids": [],
+          "private_parameter_family_ids": [],
+          "calibration_pair_ids": []
+        }
+      }
+    ],
+    "edges": [
+      {
+        "left": "sim.train.a",
+        "right": "sim.train.b",
+        "relationship": "same source-derived task family",
+        "kind": "hard",
+        "resolution": "hard_confirmed",
+        "evidence_ref": "fixture.edge"
+      }
+    ],
+    "audit_recipe_sha256": "e040eb0823d52acc8a8c2cad7e5b24401d78e4f1021679fa0ce356cf48f5cbf0",
+    "audit_status": "fixture_only",
+    "reviewer_id": "fixture.auditor"
+  },
+  "simulated_train_allowlist": [
+    "sim.train.a",
+    "sim.train.b"
+  ],
+  "scorer_cases": [
+    {
+      "response": "5",
+      "expected": 1
+    },
+    {
+      "response": " 05 ",
+      "expected": 1
+    },
+    {
+      "response": "4",
+      "expected": 0
+    },
+    {
+      "response": "5 tiles",
+      "expected": 0
+    },
+    {
+      "response": "",
+      "expected": 0
+    }
+  ]
+}

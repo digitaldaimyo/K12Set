@@ -1,6 +1,6 @@
 # 03 — Experimental design
 
-**Status:** Draft 0.2.0. Detailed preregistration, model sizes, budgets, power analyses and metrics remain open.
+**Status:** Draft 0.7.0. P5 design in docs/25–29 supersedes initial assessment sketches; actual held-out material and scores remain pending. Detailed preregistration, model sizes, budgets, power analyses and metrics remain open.
 
 ## 1. Distinguish data, exposure and scheduling
 
@@ -44,6 +44,8 @@ Do not use pretrained weights for the main knowledge-acquisition experiment. A p
 Learning-rate decay, recency, and schedule endpoint matter in nonstationary training. Pre-register both the primary matched learning-rate schedule and any follow-up controls (e.g., identical terminal review on the same inventory or a constant-rate stress test). Do not interpret an apparent advantage as prerequisite effects if it can plausibly be explained by recency or optimization schedule without further controls.
 
 ## 4. Assessment architecture
+
+P5 specifies a complete reservation plan (2,328 proposed probes; 776 dev and 1,552 sealed final), families, split/contamination audit, scoring and exposure-aligned measurement, with a 128-item dense sentinel design. See docs/25–29. The primary final endpoint is equal-family then equal-competency macro full-credit on direct unseen instances; transfer/composition separately. No dev influence on fixed schedules; actual items and scorer calibration not complete.
 
 Every measured competency should have one or more evaluation families with clear observable tasks, answer/rubric definition, difficulty, assessment mode, and intended generalization split. Assessments must be separated by family and should include objective scoring where feasible. For longer open-ended outputs, use a frozen rubric, human audit or independent evaluator, and report evaluator uncertainty. Perplexity is a useful aggregate language modeling metric but not a sufficient competency indicator.
 

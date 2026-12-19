@@ -1,0 +1,325 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Assessment Item",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "item_id",
+    "revision",
+    "reservation_id",
+    "plan_sha256",
+    "partition",
+    "actual_family_id",
+    "primary_competency",
+    "constituent_competencies",
+    "required_prior_competency_ids",
+    "construct",
+    "profile",
+    "prompt",
+    "prompt_sha256",
+    "response_format",
+    "novelty_shift",
+    "givens_basis",
+    "difficulty_evidence",
+    "route",
+    "family_keys",
+    "provenance_refs",
+    "rights_decision_refs",
+    "answer_record_id",
+    "qa_review_refs",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.7.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "protected_assessment"
+      ]
+    },
+    "item_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "reservation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "plan_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "partition": {
+      "enum": [
+        "development",
+        "final",
+        "fixture"
+      ]
+    },
+    "actual_family_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "primary_competency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "competency_id",
+        "revision"
+      ],
+      "properties": {
+        "competency_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "constituent_competencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "competency_id",
+          "revision"
+        ],
+        "properties": {
+          "competency_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "required_prior_competency_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "construct": {
+      "enum": [
+        "direct",
+        "near_transfer",
+        "far_transfer",
+        "composition",
+        "route_diagnostic",
+        "calibration",
+        "disclosed_fact_recall"
+      ]
+    },
+    "profile": {
+      "enum": [
+        "formal_oracle",
+        "reference_check",
+        "bounded_rubric",
+        "hybrid_composition"
+      ]
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prompt_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "response_format": {
+      "enum": [
+        "short_answer",
+        "structured_result",
+        "bounded_explanation",
+        "bounded_procedure"
+      ]
+    },
+    "novelty_shift": {
+      "type": "string",
+      "minLength": 1
+    },
+    "givens_basis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "difficulty_evidence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "route": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "group_id",
+            "route_id"
+          ],
+          "properties": {
+            "group_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "route_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "family_keys": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "original_work_ids",
+        "template_family_ids",
+        "semantic_family_ids",
+        "world_instance_ids",
+        "private_parameter_family_ids",
+        "calibration_pair_ids"
+      ],
+      "properties": {
+        "original_work_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "template_family_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "semantic_family_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "world_instance_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "private_parameter_family_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "calibration_pair_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "rights_decision_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "answer_record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "qa_review_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "status": {
+      "enum": [
+        "fixture_only",
+        "candidate",
+        "validated",
+        "quarantined"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "planning_fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "partition": {
+            "const": "fixture"
+          },
+          "status": {
+            "const": "fixture_only"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "partition": {
+            "enum": [
+              "development",
+              "final"
+            ]
+          },
+          "status": {
+            "not": {
+              "const": "fixture_only"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

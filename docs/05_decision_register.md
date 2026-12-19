@@ -60,6 +60,12 @@ Statuses:
 | D47 | PROPOSED | Mandatory quality gates, separate author/reviewer, anchored multi-axis rubric and difficulty, calibration and risk-based audits | Distinguish deterministic validation from semantic evidence |
 | D48 | PROPOSED | Exact slot/route/family coverage, no unresolved hard gaps, immutable manifest after P3–P7 checks | No premature training-ready claims or silent substitutions |
 | D49 | PROPOSED | K12Set repository holds cumulative design draft; raw/assessment/truth stores and unapproved content excluded | Explicit project destination; no implied data or model release |
+| D50 | PROPOSED | 78 competency direct/near strata, supplemental composition, far, calibration and route diagnostics; 2,328 planned items / 788 family reservations | Bounded explicit coverage, no actual benchmarks or scientific adequacy claim |
+| D51 | PROPOSED | Train/dev/final/fixture/quarantine separation; hard-family connected components split atomically, soft edges adjudicated | Prevent source/template/world lineage leakage without banning shared abstract skills |
+| D52 | PROPOSED | Separate protected author/evaluator/auditor roles, no public real prompts/keys/fingerprints; sealed final, dev read-only for fixed schedules | Prevent direct and feedback leakage |
+| D53 | PROPOSED | Full-credit all mandatory criteria, equal family then competency macro direct endpoint, other constructs separate | Account for competence without hiding disqualifiers or task-family imbalance |
+| D54 | PROPOSED | Dense fixed 16-competency/128-item dev sentinel, broader dev milestones, matched token and exposure-aligned trajectories | Track progress, retention and anticipation without evaluation burden or adaptive feedback |
+| D55 | PROPOSED | Blinded independent scoring, dev-only calibration and shortcuts, final freeze before confirmation | Avoid grader and selection confounds |
 
 ## Open questions by gate
 
@@ -86,8 +92,8 @@ Statuses:
 - World/projection contract and isolated fixture defined; actual water/inventory rule generators, full independent oracles, partition assignments and protected split audits pending.
 
 ### P5: Assessment
-- Direct mastery/transfer/retention benchmarks, scoring/rubrics, item-family definitions, test isolation and frozen dev sets.
-- Which competencies require free-response vs objective scoring? How to balance chance levels and prevent shortcut strategies?
+- P5 design in docs/25–29; actual private item/family allocation, authorization, scorer development and calibration, real split audits, holdout freeze and review remain pending.
+- Final response formats, rubric anchors, actual far/near shift validation, budget and feasibility, shortcut audit sensitivity remain to be tested. Recall diagnostics and held-out language-model NLL corpus unresolved.
 
 ### P6: Experiments
 - Exact tokenizer, model sizes, context lengths, budgets, schedule algorithms, seed counts, checkpoint cadence and training hardware.
@@ -107,5 +113,6 @@ Statuses:
 | 0.4.0 | Added concrete 78-competency pilot registry, 50 units, traceability, material slot ledger, assessment-family descriptions, schemas, budget estimates and runnable planning linter. All checks and seven negative fixtures pass. Owner/semantic review and P3–P6 production/assessment plans remain pending. |
 | 0.5.0 | Added candidate catalog, per-item source registry schema, eligibility/action policy, all-row acquisition matching and authenticity decisions, feasibility/sample protocol, and offline linter with seven negative fixtures. No source items approved or acquired. |
 | 0.6.0 | Added production architecture, deterministic 1,243-slot plan, generation/world/document/QA contracts, quality gates and difficulty calibration, isolated formal fixture, linter and 14 negative tests. No production material or human review completed. |
+| 0.7.0 | Added assessment design, all-competency public reservations, private item/key/manifest/event schemas, split and protected contamination protocol, scoring and measurement plan, isolated fixture and 21 negative tests. No actual assessment data or model results. |
 
 Future revisions should record resolved issues, alternatives considered, evidence, modified requirements, migration implications, and status. Do not silently convert PROPOSED into ALIGNED or approved.

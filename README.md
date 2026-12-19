@@ -1,6 +1,6 @@
 # K12Set — K–12 Curriculum Learning Research
 
-**Specification revision:** 0.6.0 (planning draft)  
+**Specification revision:** 0.7.0 (planning draft)  
 **Status:** Design in progress; corpus production and model training are not authorized by this revision.  
 **Project repository:** [digitaldaimyo/K12Set](https://github.com/digitaldaimyo/K12Set). Working project name: K12Set.
 
@@ -37,7 +37,12 @@ This is not a replacement for human education, a claim that model learning mirro
 23. [Controlled worlds and reveal](docs/22_controlled_worlds_and_reveal_protocol.md): private truths, authorized projections and channel isolation.
 24. [QA and calibration](docs/23_quality_assurance_and_calibration.md): mandatory gates, independent verification, rubric, difficulty and family grouping.
 25. [Production acceptance and handoff](docs/24_production_acceptance_and_handoff.md): coverage, freeze criteria, fixture and implementation milestones.
-26. [Agent instructions](AGENTS.md): workflow, constraints, and implementation handoff.
+26. [Assessment architecture](docs/25_assessment_architecture.md): competency reservations, direct/transfer/composition/calibration and route diagnostics.
+27. [Family splits and contamination](docs/26_family_split_and_contamination_protocol.md): transitive lineage isolation, protected audit, access controls and incident handling.
+28. [Scoring and validation](docs/27_scoring_and_assessment_validation.md): exact and rubric-based scoring, failure policies, shortcut controls and calibration.
+29. [Measurement timeline](docs/28_measurement_schedule_and_interpretation.md): dev/final isolation, 16-competency sentinel, exposure joins, anticipation and retention.
+30. [Assessment acceptance and handoff](docs/29_assessment_acceptance_and_handoff.md): operational gates and isolated fixture checks.
+31. [Agent instructions](AGENTS.md): workflow, constraints, and implementation handoff.
 
 P1 design assets: [draft JSON Schema](schemas/competency_graph.schema.json) and [illustrative graph fixture](curriculum/fixtures/water_resource_thread.graph.json). They are examples for design review, not production registries.
 
@@ -49,14 +54,16 @@ P3 design assets: [candidate source catalog](curriculum/acquisition/source_catal
 
 P4 design assets: [production slot plan](curriculum/production/production_slot_plan.json), [QA policy](curriculum/production/qa_policy.json), schemas for [documents](schemas/production_document.schema.json), [generation contracts](schemas/generation_contract.schema.json), [world instances](schemas/controlled_world.schema.json), [reveal projections](schemas/world_projection.schema.json), [quality reviews](schemas/quality_review.schema.json), [slot selection](schemas/slot_selection.schema.json), and [generation events](schemas/generation_event.schema.json). The [isolated fixture](curriculum/fixtures/production/fixture.json) tests plumbing only; it must NEVER be included in a training/evaluation dataset. [Slot builder](scripts/build_production_plan.py), [fixture builder](scripts/build_production_fixture.py), [production linter](scripts/validate_production_plan.py). 
 
+P5 design assets: [assessment reservation plan](curriculum/assessment/assessment_reservation_plan.json), [assessment policy](curriculum/assessment/assessment_policy.json), private schemas for [items](schemas/assessment_item.schema.json), [answers](schemas/assessment_answer.schema.json), [partition manifest](schemas/assessment_partition_manifest.schema.json), [evaluation events](schemas/assessment_evaluation_event.schema.json); [plan builder](scripts/build_assessment_plan.py), [isolated fixture builder](scripts/build_assessment_fixture.py), [planning linter](scripts/validate_assessment_plan.py). The [public engineering fixture](curriculum/fixtures/assessment/fixture.json) is forbidden in training, development and final sets. 2,328 proposed items across 788 family reservations; no actual benchmarks or keys.
+
 ## Specification maturity
 
 Normative language is used intentionally: **MUST** indicates a project requirement in the current draft, **SHOULD** indicates a preferred approach, and **MAY** indicates an option. The project owner can revise any choice before it is frozen. Numeric targets marked provisional are not acceptance thresholds for scientific conclusions.
 
-P1 contains the ontology and dependency semantics. P2 includes broad scope, longitudinal threads, and now a concrete bounded pilot registry, 50 units, grade/scope/thread traceability, material requirement ledger, and separate assessment-family plans. The pilot planning artifacts pass the schema and consistency linter but still require owner and educational semantic review, including source feasibility and realistic coverage. P3 now defines the candidate portfolio, rights/eligibility policy, all requirement-level acquisition preferences and preflight procedure; actual source feasibility and per-item permissions remain open. P4 now specifies production contracts, 1,243 empty slots, isolated controlled-world plumbing fixture, semantic QA and acceptance protocol. P3 feasibility, real item rights, generation/provider/cost review, real multi-world and independent human checks remain open. Next design round is P5 assessment and split isolation, followed by experimental protocol and consolidated handoff.
+P1 contains the ontology and dependency semantics. P2 includes broad scope, longitudinal threads, and now a concrete bounded pilot registry, 50 units, grade/scope/thread traceability, material requirement ledger, and separate assessment-family plans. The pilot planning artifacts pass the schema and consistency linter but still require owner and educational semantic review, including source feasibility and realistic coverage. P3 now defines the candidate portfolio, rights/eligibility policy, all requirement-level acquisition preferences and preflight procedure; actual source feasibility and per-item permissions remain open. P4 now specifies production contracts, 1,243 empty slots, isolated controlled-world plumbing fixture, semantic QA and acceptance protocol. P3 feasibility, real item rights, generation/provider/cost review, real multi-world and independent human checks remain open. P5 now defines protected assessment contracts, coverage reservations, split/isolation and private audit, independent scoring and checkpoint measurement. Actual item creation, scorer calibration, private family allocation and real contamination audits remain open. Next is P6 experimental protocol and P7 consolidated handoff.
 
 ## Reproducibility target
 
 A future agent should be able to regenerate a versioned corpus, reproduce its curriculum schedules, audit provenance and prerequisite coverage, execute matched training experiments, and interpret results without relying on undocumented decisions or this chat.
 
-No training corpus, production implementation, actual assessment items or empirical result is included; isolated fixture is not material for learning or evaluation. The small planning linter checks existing design records only.
+No training corpus, production implementation, actual assessment items or empirical result is included; isolated fixtures are not material for learning or evaluation. The small planning linter checks existing design records only.

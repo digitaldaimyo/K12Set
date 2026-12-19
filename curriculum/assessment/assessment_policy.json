@@ -1,0 +1,92 @@
+{
+  "version": "0.7.0-draft",
+  "status": "proposed_no_private_items",
+  "partitions": [
+    "train",
+    "development",
+    "final",
+    "fixture",
+    "quarantine"
+  ],
+  "live_partitions": [
+    "train",
+    "development",
+    "final"
+  ],
+  "family_reservations_per_stratum_partition": 2,
+  "far_transfer_anchors": {
+    "competency.reasoning.group_properties": "Transfer grouping from pictured-in-text classroom objects to a new explicitly described community inventory; same properties/scope.",
+    "competency.society.identify_shared_rule": "Community role/rule context substantially changed to a fictional shared facility; stated rule only.",
+    "competency.language.order_events": "Order events within an unfamiliar narrated process and changed temporal cue placement, no advanced domain knowledge.",
+    "competency.math.measure_volume": "Use same-unit explicitly supplied volumes in an unfamiliar facility context; no conversion, unstated physics or new operation.",
+    "competency.science.explain_water_cycle": "Apply the water-cycle process to a novel explicitly described environment, not an unseen scientific mechanism.",
+    "competency.math.decimal_add_sub": "Use permitted decimals in novel nonmonetary measured stock records rather than shopping.",
+    "competency.science.control_variables": "Compare a new fictional controlled observation setup with all factors explicit; same fair-comparison conditions.",
+    "competency.society.compare_transport_cost": "Apply stated total/quantity cost factors to an unfamiliar fictional logistics setting with same valid calculation.",
+    "competency.reasoning.transfer_network_state": "New explicitly described topology and representation, same stated transfer/conservation rules and size scope.",
+    "competency.language.evaluate_evidence": "Evaluate evidence in a novel report genre with matched support/contradiction/insufficiency; no specialist facts.",
+    "competency.math.interval_balance": "Apply same bounded interval stock rules in newly represented setting with all bounds supplied.",
+    "competency.reasoning.inventory_transport_project": "Novel fictional subsystem and allowed topology; same bounded joint criteria and all inputs supplied, no new required skill."
+  },
+  "calibration_anchors": {
+    "competency.language.identify_statement": "Balanced explicitly stated property vs property genuinely not supplied; companion abstention scored separately.",
+    "competency.language.read_labeled_table": "Balanced available vs explicitly missing/unavailable entries, no inference beyond table.",
+    "competency.language.identify_claim_evidence": "Balanced sufficient vs missing relevant evidence; state insufficiency rather than invent supporting claim.",
+    "competency.language.compare_sources": "Balanced determinate agreement/conflict vs underdetermination given excerpts.",
+    "competency.language.evaluate_evidence": "Balanced decidable support/contradiction vs insufficient evidence, no world facts assumed.",
+    "competency.reasoning.check_feasibility": "Complete constraint cases vs missing essential capacity/constraint data; underdetermined not infeasible.",
+    "competency.science.compare_model_data": "Complete model/data pairs vs insufficient paired measurements, without inventing data.",
+    "competency.reasoning.robust_option": "Robust ranking determinate vs missing essential uncertainty bound; same permitted analysis."
+  },
+  "sentinel_competency_ids": [
+    "competency.language.identify_statement",
+    "competency.math.compare_counts",
+    "competency.reasoning.apply_condition",
+    "competency.science.classify_states",
+    "competency.society.interpret_route",
+    "competency.math.divide_whole",
+    "competency.science.explain_water_cycle",
+    "competency.language.compare_text_table",
+    "competency.reasoning.trace_program_state",
+    "competency.science.control_variables",
+    "competency.math.compare_unit_rates",
+    "competency.reasoning.compare_options",
+    "competency.language.evaluate_evidence",
+    "competency.math.interval_balance",
+    "competency.society.compare_policy_options",
+    "competency.reasoning.water_allocation_project"
+  ],
+  "primary_construct": "direct",
+  "primary_final_competencies": 78,
+  "primary_full_credit_all_mandatory": true,
+  "aggregate": "equal_family_within_competency_equal_competency_within_construct",
+  "final_peeking": false,
+  "training_reads_eval": false,
+  "tokenizer_reads_eval": false,
+  "fixture_excluded_all_live_partitions": true,
+  "private_artifact_roots_not_git": true,
+  "public_item_hashes_prohibited": true,
+  "shortcut_tests_required": true,
+  "dev_calibration_item_target": 24,
+  "dev_hard_agreement_target": 0.9,
+  "zero_unresolved_hard_leaks": true,
+  "word_shingle_size": 5,
+  "near_similarity_review_threshold": 0.8,
+  "containment_review_threshold": 0.8,
+  "disclosed_fact_recall_budget": "deferred_pending_real_world_truth_and_exposure",
+  "decoder_primary": "greedy_pending_P6_freeze",
+  "cadence_proposal": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "broad_milestone_proposal": [
+    0,
+    0.5,
+    1
+  ],
+  "actual_generation_authorized": false
+}

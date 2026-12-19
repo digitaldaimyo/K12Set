@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Assessment Answer",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "answer_id",
+    "revision",
+    "item_id",
+    "item_revision",
+    "prompt_sha256",
+    "partition",
+    "scorer_id",
+    "scorer_version",
+    "scorer_config_sha256",
+    "independent_oracle_or_rubric_ref",
+    "expected_result",
+    "accepted_alternatives",
+    "normalization_rule",
+    "units_or_tolerance_rule",
+    "disqualifiers",
+    "components",
+    "answerability",
+    "author_id",
+    "verifier_id",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.7.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "protected_assessment"
+      ]
+    },
+    "answer_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "item_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "item_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "prompt_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "partition": {
+      "enum": [
+        "development",
+        "final",
+        "fixture"
+      ]
+    },
+    "scorer_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scorer_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scorer_config_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "independent_oracle_or_rubric_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_result": {
+      "type": [
+        "string",
+        "number",
+        "integer",
+        "array",
+        "object",
+        "boolean",
+        "null"
+      ]
+    },
+    "accepted_alternatives": {
+      "type": "array"
+    },
+    "normalization_rule": {
+      "type": "string",
+      "minLength": 1
+    },
+    "units_or_tolerance_rule": {
+      "type": "string",
+      "minLength": 1
+    },
+    "disqualifiers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "component_id",
+          "criterion",
+          "mandatory",
+          "weight"
+        ],
+        "properties": {
+          "component_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "criterion": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mandatory": {
+            "type": "boolean"
+          },
+          "weight": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "answerability": {
+      "enum": [
+        "answerable",
+        "underdetermined",
+        "not_applicable"
+      ]
+    },
+    "author_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verifier_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "fixture_only",
+        "candidate",
+        "verified",
+        "quarantined"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "planning_fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "partition": {
+            "const": "fixture"
+          },
+          "status": {
+            "const": "fixture_only"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "partition": {
+            "enum": [
+              "development",
+              "final"
+            ]
+          },
+          "status": {
+            "not": {
+              "const": "fixture_only"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

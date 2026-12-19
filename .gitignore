@@ -10,3 +10,9 @@ truth/
 assessments/private/
 artifacts/
 *.zip
+
+# Real benchmark and audit artifacts must be outside Git.
+protected/
+private_assessment/
+assessment_vault/
+assessment_outputs/
