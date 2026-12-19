@@ -140,6 +140,8 @@ Schema validation alone cannot certify a pedagogical relationship. The fixture d
 
 ## 9. Open decisions before freeze
 
+P6 proposes a resolved scheduling policy in docs/31: one verified full owner-direct occurrence in a strictly earlier completed optimizer update, deterministic OR route selection or actual designated route, all group and actual prior demands satisfied; no same-update or within-document credit and no support-edge preference in primary F. Feasibility and owner freeze remain pending. Earlier open questions below are design history and follow-up considerations.
+
 - Whether a single route must be selected for the entire experiment or a deterministic rule can permit multiple routes per target/lesson.
 - Exact exposure threshold and treatment of within-document chronology for F.
 - Whether and how strongly to prioritize support edges; whether a pure structural or combined schedule is the primary graph intervention.

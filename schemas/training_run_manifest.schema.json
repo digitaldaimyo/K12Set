@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Training Run Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "run_id",
+    "pair_id",
+    "stage",
+    "condition",
+    "init_seed",
+    "init_sha256",
+    "schedule_sha256",
+    "config_sha256",
+    "inventory_sha256",
+    "corpus_sha256",
+    "tokenizer_sha256",
+    "environment_sha256",
+    "code_sha256",
+    "private_split_attestation_ref",
+    "evaluation_policy_sha256",
+    "budget_approval_ref",
+    "checkpoint_refs",
+    "status",
+    "protocol_version"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.8.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "approved_training"
+      ]
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pair_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stage": {
+      "enum": [
+        "engineering",
+        "capacity",
+        "pilot",
+        "confirmation"
+      ]
+    },
+    "condition": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "init_seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "init_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "schedule_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "config_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "inventory_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "corpus_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "tokenizer_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "environment_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "code_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "private_split_attestation_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluation_policy_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "budget_approval_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checkpoint_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "running",
+        "failed",
+        "complete",
+        "quarantined"
+      ]
+    },
+    "protocol_version": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

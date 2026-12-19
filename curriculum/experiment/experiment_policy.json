@@ -1,0 +1,258 @@
+{
+  "version": "0.8.0-draft",
+  "status": "proposed_not_authorized",
+  "model": {
+    "architecture": "decoder_only_pre_layernorm",
+    "objective": "causal_next_token",
+    "activation": "gelu",
+    "positional_encoding": "learned_absolute",
+    "tied_embeddings": true,
+    "linear_bias": false,
+    "layernorm_affine": true,
+    "dropout": 0,
+    "init_std": 0.02,
+    "models": [
+      {
+        "id": "XS",
+        "layers": 4,
+        "width": 128,
+        "heads": 4,
+        "ffn_width": 512,
+        "vocab_size": 2048,
+        "context_length": 768,
+        "parameters": 1149184
+      },
+      {
+        "id": "S",
+        "layers": 6,
+        "width": 192,
+        "heads": 6,
+        "ffn_width": 768,
+        "vocab_size": 2048,
+        "context_length": 768,
+        "parameters": 3199872
+      },
+      {
+        "id": "M",
+        "layers": 8,
+        "width": 256,
+        "heads": 8,
+        "ffn_width": 1024,
+        "vocab_size": 2048,
+        "context_length": 768,
+        "parameters": 7021056
+      }
+    ],
+    "initial_primary_candidate": "S",
+    "capacity_select": "smallest_passing_dev_gate"
+  },
+  "tokenizer": {
+    "algorithm": "deterministic_byte_bpe",
+    "vocab_size": 2048,
+    "pad_id": 0,
+    "bos_id": 1,
+    "eos_id": 2,
+    "train_only": true,
+    "fit_once": true,
+    "overlength_policy": "fail_preflight_no_truncation"
+  },
+  "training": {
+    "repeat_count": 16,
+    "context_length": 768,
+    "global_batch_occurrences": 16,
+    "microbatch_occurrences": 4,
+    "gradient_accumulation": 4,
+    "optimizer": "AdamW",
+    "max_lr": 0.0006,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.1,
+    "gradient_clip_norm": 1.0,
+    "warmup_updates": 50,
+    "post_warmup": "constant",
+    "loss_reduction": "sum_active_labels_divide_by_global_mean_labels_per_update",
+    "padding": "one_doc_per_fixed_right_padded_sequence",
+    "precision": "bf16_fp32_optimizer_or_common_preflight_revision",
+    "no_early_stopping": true
+  },
+  "schedule": {
+    "conditions": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "adaptive_later": "G",
+    "sham_later": "H",
+    "prior_direct_occurrences_min": 1,
+    "credit_boundary": "prior_completed_optimizer_update",
+    "hard_requirements": "and_groups_or_routes_and_sources",
+    "strict_f_no_fallback": true,
+    "spiral_copy_fractions": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "difficulty_axes": [
+      "linguistic",
+      "conceptual",
+      "reasoning_depth",
+      "context_dependency",
+      "independence"
+    ],
+    "support_edges_enforced": false,
+    "schedule_metadata_model_visible": false,
+    "tie_hash": "sha256_canonical_json",
+    "shared_b_d_tie_namespace": "grade_order"
+  },
+  "evaluation": {
+    "checkpoint_fractions": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "broad_dev_fractions": [
+      0,
+      0.5,
+      1
+    ],
+    "dense_sentinel_items": 128,
+    "broad_dev_items": 776,
+    "final_items": 1552,
+    "primary_decoder": "greedy",
+    "max_new_tokens": {
+      "short_answer": 32,
+      "structured_result": 96,
+      "bounded_explanation": 192,
+      "bounded_procedure": 256
+    },
+    "final_only_at_completed_training": true,
+    "fixed_schedule_reads_scores": false,
+    "checkpoint_primary_axis": "matched_successful_updates_and_padded_positions",
+    "real_label_checkpoints": "actual_prefix_counts_and_optional_nearest_update"
+  },
+  "statistics": {
+    "primary_construct": "direct",
+    "primary_contrasts": [
+      [
+        "F",
+        "A"
+      ],
+      [
+        "F",
+        "E"
+      ]
+    ],
+    "familywise_alpha": 0.05,
+    "primary_adjustment": "holm",
+    "paired_unit": "init_seed_block",
+    "practical_effect": 0.05,
+    "approx_power_target": 0.8,
+    "pilot_sd_inflation": 1.5,
+    "sd_floor": 0.025,
+    "confirmation_min_pairs": 8,
+    "confirmation_cap_pairs": 16,
+    "bootstrap_draws": 10000,
+    "efficiency_threshold": 0.75,
+    "consecutive_checkpoints": 2
+  },
+  "stages": {
+    "capacity": {
+      "models": [
+        "XS",
+        "S"
+      ],
+      "conditions": [
+        "A",
+        "F"
+      ],
+      "seeds": [
+        1101,
+        1102
+      ],
+      "runs": 8
+    },
+    "pilot": {
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "seeds": [
+        2101,
+        2102,
+        2103
+      ],
+      "runs": 18
+    },
+    "confirmation": {
+      "conditions": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "seed_reservoir": [
+        3101,
+        3102,
+        3103,
+        3104,
+        3105,
+        3106,
+        3107,
+        3108,
+        3109,
+        3110,
+        3111,
+        3112,
+        3113,
+        3114,
+        3115,
+        3116
+      ],
+      "min_runs": 48,
+      "max_runs": 96
+    },
+    "max_infrastructure_retries": 2
+  },
+  "capacity_gate": {
+    "direct_mean_min": 0.2,
+    "direct_mean_max": 0.9,
+    "competency_improvement_fraction_min": 0.25,
+    "final_access": false
+  },
+  "estimated_budget": {
+    "status": "planning_estimates_not_real_tokens",
+    "documents": 1243,
+    "unique_text_token_estimate": 233305,
+    "occurrences": 19888,
+    "optimizer_updates": 1243,
+    "predicted_labels_including_eos": 3752768,
+    "padded_positions": 15273984,
+    "checkpoint_updates": [
+      0,
+      124,
+      311,
+      622,
+      932,
+      1243
+    ],
+    "dev_responses_per_run": 2712,
+    "final_responses_per_confirmation_run": 1552,
+    "gpu_hours_approved": 0,
+    "spend_usd_approved": 0
+  }
+}

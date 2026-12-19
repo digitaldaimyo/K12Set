@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Training Schedule Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "condition",
+    "algorithm_version",
+    "inventory_sha256",
+    "policy_sha256",
+    "graph_sha256",
+    "schedule_seed",
+    "batch_size",
+    "updates",
+    "audit_ref",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.8.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "approved_training"
+      ]
+    },
+    "condition": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "algorithm_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "inventory_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "policy_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "graph_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "schedule_seed": {
+      "type": "string",
+      "minLength": 1
+    },
+    "batch_size": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "updates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "index",
+          "occurrence_ids",
+          "pre_exposure_sha256",
+          "route_witness_refs",
+          "active_label_count",
+          "cumulative_label_count",
+          "padded_positions"
+        ],
+        "properties": {
+          "index": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "occurrence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "pre_exposure_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "route_witness_refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "active_label_count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "cumulative_label_count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "padded_positions": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "audit_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "fixture_only",
+        "audited_frozen"
+      ]
+    }
+  }
+}

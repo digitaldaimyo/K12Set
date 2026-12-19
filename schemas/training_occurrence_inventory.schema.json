@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Training Occurrence Inventory",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "inventory_id",
+    "corpus_sha256",
+    "tokenizer_sha256",
+    "serialization_sha256",
+    "repeat_count",
+    "context_length",
+    "occurrences",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.8.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "approved_training"
+      ]
+    },
+    "inventory_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "corpus_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "tokenizer_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "serialization_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "repeat_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "context_length": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "occurrences": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "occurrence_id",
+          "doc_id",
+          "revision",
+          "copy_index",
+          "record_sha256",
+          "tensor_sha256",
+          "active_labels",
+          "metadata_sha256"
+        ],
+        "properties": {
+          "occurrence_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "doc_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "copy_index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "record_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "tensor_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "active_labels": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "metadata_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "fixture_only",
+        "approved_frozen"
+      ]
+    }
+  }
+}

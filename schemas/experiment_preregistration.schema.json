@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Experiment Preregistration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "status",
+    "protocol_version",
+    "owner_approval_ref",
+    "corpus_sha256",
+    "private_partition_attestation_ref",
+    "tokenizer_sha256",
+    "policy_sha256",
+    "code_sha256",
+    "inventory_sha256",
+    "schedule_sha256s",
+    "model_id",
+    "condition_ids",
+    "paired_init_seeds",
+    "endpoint_definition",
+    "statistical_plan_ref",
+    "evaluation_and_checkpoint_ref",
+    "failure_policy_ref",
+    "budget_approval_ref",
+    "frozen_at"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.8.0-draft"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "owner_approved_frozen"
+      ]
+    },
+    "protocol_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner_approval_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "corpus_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "private_partition_attestation_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tokenizer_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "policy_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "code_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "inventory_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "schedule_sha256s": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      },
+      "minItems": 6
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "condition_ids": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 6,
+      "maxItems": 6
+    },
+    "paired_init_seeds": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "uniqueItems": true,
+      "minItems": 8
+    },
+    "endpoint_definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "statistical_plan_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluation_and_checkpoint_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "failure_policy_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "budget_approval_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "frozen_at": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

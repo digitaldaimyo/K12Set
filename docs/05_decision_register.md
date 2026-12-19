@@ -66,6 +66,14 @@ Statuses:
 | D53 | PROPOSED | Full-credit all mandatory criteria, equal family then competency macro direct endpoint, other constructs separate | Account for competence without hiding disqualifiers or task-family imbalance |
 | D54 | PROPOSED | Dense fixed 16-competency/128-item dev sentinel, broader dev milestones, matched token and exposure-aligned trajectories | Track progress, retention and anticipation without evaluation burden or adaptive feedback |
 | D55 | PROPOSED | Blinded independent scoring, dev-only calibration and shortcuts, final freeze before confirmation | Avoid grader and selection confounds |
+| D56 | PROPOSED | From-scratch 1.15M/3.20M/7.02M decoder candidates; deterministic train-only byte BPE shared across arms | Capacity fit to small corpus; vocabulary prepass shared and disclosed |
+| D57 | PROPOSED | R16 equal copy inventory, one right-padded 768-position document sequence, 16 docs/update, constant global label-loss denominator | Exact final content/compute-shape parity and document context; intermediate real-label counts vary |
+| D58 | PROPOSED | A–F concrete deterministic algorithms, F credit only after successful earlier update with verified owner-direct occurrence; no support preference or adaptive feedback | Isolate order and avoid same-update fake precedence |
+| D59 | PROPOSED | Fixed update checkpoints, report actual label prefixes; optional precomputed label-aligned updates | No false claim of exact intermediate token/update parity |
+| D60 | PROPOSED | Paired fresh initial states and independent RNG namespaces, full delivery/tensor and resume audits | Reproducibility and exact actual treatment fidelity |
+| D61 | PROPOSED | Capacity dev, six-arm 3-pair pilot, 8–16 new confirmation pairs subject to prospective variability and budget | No final-peek tuning, no power guarantee |
+| D62 | PROPOSED | F–A and F–E primary direct macro contrasts, paired seed inference Holm .05, δ=5 percentage points proposed | Explicit estimand and multiplicity, no item pseudoreplication |
+| D63 | PROPOSED | B–C, recency/length/sham/local edge control follow-ups, adaptive G separate; report incomplete blocks/failed runs | Distinguish broad order from mechanism and avoid selective outcomes |
 
 ## Open questions by gate
 
@@ -96,9 +104,9 @@ Statuses:
 - Final response formats, rubric anchors, actual far/near shift validation, budget and feasibility, shortcut audit sensitivity remain to be tested. Recall diagnostics and held-out language-model NLL corpus unresolved.
 
 ### P6: Experiments
-- Exact tokenizer, model sizes, context lengths, budgets, schedule algorithms, seed counts, checkpoint cadence and training hardware.
-- Practical schedule effects from token packing and length distributions; metrics, effect-size targets, statistical plan and compute.
-- How to disentangle difficulty, graph structure, spacing, terminal recency, grade and domain distribution?
+- P6 candidate defaults and schedule simulator in docs/30–34; actual approved corpus/tokenizer, model capacity, GPU profiling, costs, seed count and final owner authorization pending.
+- Document-isolated fixed right padding and mean-label normalization proposed; actual label prefix/length effects, model and grader feasibility, endpoint precision and cost need empirical preflight.
+- Run matched A–F, diagnose realized order differences and preregister later recency/length/sham/local edge controls; causal mechanisms not inferred from F superiority alone.
 
 ### P7: Handoff
 - Permanent project name, repo destination, license/release choices, final documentation review and authorization.
@@ -114,5 +122,6 @@ Statuses:
 | 0.5.0 | Added candidate catalog, per-item source registry schema, eligibility/action policy, all-row acquisition matching and authenticity decisions, feasibility/sample protocol, and offline linter with seven negative fixtures. No source items approved or acquired. |
 | 0.6.0 | Added production architecture, deterministic 1,243-slot plan, generation/world/document/QA contracts, quality gates and difficulty calibration, isolated formal fixture, linter and 14 negative tests. No production material or human review completed. |
 | 0.7.0 | Added assessment design, all-competency public reservations, private item/key/manifest/event schemas, split and protected contamination protocol, scoring and measurement plan, isolated fixture and 21 negative tests. No actual assessment data or model results. |
+| 0.8.0 | Added candidate training config, six exact fixed schedules, earlier-update readiness, run/inventory/prereg schemas, paired analysis and resource gates, synthetic scheduling simulator and 19 negative tests. No real corpus, model training, actual benchmark, or measured throughput. |
 
 Future revisions should record resolved issues, alternatives considered, evidence, modified requirements, migration implications, and status. Do not silently convert PROPOSED into ALIGNED or approved.

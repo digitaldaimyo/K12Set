@@ -1,6 +1,6 @@
 # 03 — Experimental design
 
-**Status:** Draft 0.7.0. P5 design in docs/25–29 supersedes initial assessment sketches; actual held-out material and scores remain pending. Detailed preregistration, model sizes, budgets, power analyses and metrics remain open.
+**Status:** Draft 0.8.0. P6 docs/30–34 supersede unspecified training/schedule/stats sketches; all choices provisional. P5 design in docs/25–29 supersedes initial assessment sketches; actual held-out material and scores remain pending. Detailed preregistration, model sizes, budgets, power analyses and metrics remain open.
 
 ## 1. Distinguish data, exposure and scheduling
 
@@ -24,7 +24,7 @@ Comparisons at intermediate checkpoints necessarily have different content histo
 | F | Prerequisite-aware topology | Tests explicit curriculum structure |
 | G | Adaptive progression/review | Later work; separate adaptive data-selection analysis |
 
-Precise algorithms are deferred. Important constraints:
+Precise proposed algorithms and controls are defined in docs/31–34. Important constraints:
 - Schedule B may place planned repeat occurrences in the original document's grade block; C redistributes some of these to later times rather than adding content.
 - Schedule E must not read explicit prerequisite edges; estimate difficulty on frozen features or independent rubric.
 - Schedule F uses the structural requirement group/alternative route semantics defined in docs/07_dependency_semantics.md. Define its tie-breaking, selected routes, frozen prior-exposure criterion (not measured mastery), partial satisfaction, optional supporting-edge preferences, co-introduction and cross-strand sequencing. Match difficulty and grade distribution where feasible.
@@ -98,4 +98,4 @@ Internal representation work is secondary until task validity is established. Us
 
 Pilot checks should first demonstrate meaningful curriculum content, correct graph, document production, split integrity, schedule equality and measurement capability. A miniature CPU test verifies plumbing; a small development run calibrates loss/competency ranges and model capacity. Then run balanced pilot conditions, estimate variability and resource needs, and design a confirmation phase with new seeds and final withheld assessments.
 
-No scientific significance threshold, specific model size, training-step count, seed count, or compute budget is fixed in this draft. These must be technically feasible for the planned hardware (e.g., Colab) and justified by the corpus and pilot variability.
+P6 specifies candidate 1.15M/3.20M/7.02M from-scratch decoders, 16 occurrences/doc, 16 docs/update, constant LR after warmup, 3-pair dev pilot and proposed 8–16 fresh confirmation pairs subject to feasibility and owner-approved budget. Final equal scored tokens and padded positions, intermediate equated updates and reported actual label prefixes. Two primary contrasts, paired inference and prospective size rules in docs/33–34. No costs, actual data, power or results measured.

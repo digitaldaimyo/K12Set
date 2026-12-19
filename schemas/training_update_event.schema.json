@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Training Update Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "run_id",
+    "condition",
+    "update",
+    "occurrence_ids",
+    "realized_tensor_sha256s",
+    "active_labels",
+    "padded_positions",
+    "microbatches",
+    "optimizer_success",
+    "learning_rate",
+    "summed_nll",
+    "grad_norm",
+    "cumulative_active_labels",
+    "elapsed_seconds"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.8.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "approved_training"
+      ]
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "condition": {
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "update": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "occurrence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "realized_tensor_sha256s": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "active_labels": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "padded_positions": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "microbatches": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "optimizer_success": {
+      "type": "boolean"
+    },
+    "learning_rate": {
+      "type": "number",
+      "minimum": 0
+    },
+    "summed_nll": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "grad_norm": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "cumulative_active_labels": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "elapsed_seconds": {
+      "type": "number",
+      "minimum": 0
+    }
+  }
+}
