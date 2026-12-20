@@ -100,7 +100,7 @@ class Ledger:
             self.db.commit()
         except BaseException as exc:
             self.db.rollback()
-            if isinstance(exc, ValueError) and now is not None:
+            if isinstance(exc, ValueError):
                 # Record denial without copying caller data or committing partial state.
                 self.event("", "refused")
             raise

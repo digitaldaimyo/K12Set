@@ -32,7 +32,7 @@ class Slice(unittest.TestCase):
             self.assertRaises(ValueError, self.store.put, channel, "toy.x", 1, {})
         self.assertRaises(ValueError, self.store.put, "truth", "../x", 1, {})
 
-    def test_oracle(self):
+    def test_arithmetic_check(self):
         self.assertRaises(ValueError, self.store.review, self.candidate("2+1=4"), self.view)
         self.assertTrue(score_integer("003", 3))
         for bad in ("", "3?", "4", "3.0", "3\n", "3 or 4"):

@@ -69,7 +69,7 @@ class Store:
         operand = self.read("author", projection)["n"]
         obj = self.read("reviewer", candidate)
         require(obj == {"text": f"{operand}+1={len([*range(operand), operand])}", "source": asdict(projection)},
-                "oracle rejected")
+                "arithmetic check rejected")
         return self._write("accepted", candidate.name, candidate.revision,
                         {"text": obj["text"], "reviewed": asdict(candidate)})
 

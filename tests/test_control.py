@@ -159,3 +159,12 @@ class Control(unittest.TestCase):
         self.l.claim(self.a, 0)
         self.l.control("cancelled")
         self.assertEqual(self.l.report()["states"], {"cancelled":4})
+
+    def test_denials_without_clock(self):
+        self.l.control("cancelled")
+        self.assertRaises(ValueError, self.l.control, "active")
+        self.assertRaises(ValueError, self.l.reconcile, "CANARY")
+        self.assertRaises(ValueError, self.l.claim, self.a, 1)
+        rows = self.l.db.execute("SELECT job, event FROM events WHERE event='refused'")
+        self.assertEqual([tuple(row) for row in rows], [("", "refused")]*3)
+        self.assertEqual(self.l.campaign()["mode"], "cancelled")
