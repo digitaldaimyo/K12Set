@@ -69,3 +69,22 @@ class Approval(unittest.TestCase):
         for change in (dict(artifact_scope="live_operation"), dict(job_id="0"*64),
                        dict(input_manifest_sha256="0"*64)):
             self.assertFalse(trust.permits(ledger.grant, dict(job, **change), 0))
+
+
+class Checkout(unittest.TestCase):
+    def test_other_directory(self):
+        import os
+        import subprocess
+        import sys
+        import tempfile
+        from k12set.contracts import repo
+
+        with tempfile.TemporaryDirectory() as tmp:
+            env = dict(os.environ, PYTHONPATH=str(repo() / "src"))
+            command = [sys.executable, "-m", "k12set", "validate"]
+            result = subprocess.run(command, cwd=tmp, env=env, capture_output=True, check=True)
+            self.assertEqual(json.loads(result.stdout)["intents"], 4)
+            env["K12SET_ROOT"] = tmp
+            result = subprocess.run(command, cwd=tmp, env=env, capture_output=True)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn(b"K12SET_ROOT", result.stderr)

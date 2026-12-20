@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from .contracts import file_hash, digest, reference, require, tensor_hash
+from .contracts import repo, file_hash, digest, reference, require, tensor_hash
 from .fixture import Store, partition
 
 ARM_IDS = "ABCDEF"
@@ -15,7 +15,7 @@ RATE = 0.01
 
 
 def build(store: Store) -> dict:
-    source = json.loads(Path("curriculum/fixtures/experiment/fixture.json").read_bytes())
+    source = json.loads((repo() / "curriculum/fixtures/experiment/fixture.json").read_bytes())
     f = {k: source[k] for k in ("context_length", "batch_size", "repeat_count",
                                 "schedule_seed", "requirements")}
     approved = []

@@ -1,9 +1,9 @@
 """G0 checkout-relative, immutable P7 references."""
 import json
+import os
 import unicodedata
 from dataclasses import dataclass
 from hashlib import sha256
-from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
 from types import ModuleType
 
@@ -53,22 +53,42 @@ SLOTS = "curriculum/production/production_slot_plan.json"
 VECTOR = "curriculum/fixtures/operations/fixture.json"
 
 
+def repo() -> Path:
+    """An explicit root wins. Never silently fall back from an invalid override."""
+    override = os.environ.get("K12SET_ROOT")
+    if override is not None:
+        roots = [Path(override).resolve()]
+    else:
+        roots = [*Path(__file__).resolve().parents, Path.cwd(), *Path.cwd().parents]
+    for root in roots:
+        if (root / "g0.sha256").is_file():
+            return root
+    raise ValueError("set K12SET_ROOT to the checkout containing g0.sha256")
+
+
 def verify() -> None:
-    lock = Path("g0.sha256")
+    root = repo()
+    lock = root / "g0.sha256"
     require(file_hash(lock) == PINS, "unknown manifest version")
     for line in lock.read_text().splitlines():
         expected, name = line.split("  ")
-        require(file_hash(Path(name)) == expected, "stale baseline: " + name)
+        require(file_hash(root / name) == expected, "stale baseline: " + name)
 
 
 def reference(name: str) -> ModuleType:
     verify()
     require(name in {"validate_operations_spec", "experiment_reference"}, "unknown reference")
-    spec = spec_from_file_location(name, Path("scripts", name + ".py"))
-    if not spec or not spec.loader:
-        raise ValueError("missing reference")
-    module = module_from_spec(spec)
-    spec.loader.exec_module(module)
+    root = repo()
+    filename = f"scripts/{name}.py"
+    path = root / filename
+    source = path.read_bytes()
+    pins = (root / "g0.sha256").read_bytes()
+    require(sha256(pins).hexdigest() == PINS and
+            f"{sha256(source).hexdigest()}  {filename}" in pins.decode().splitlines(),
+            "unverified reference")
+    module = ModuleType(name)
+    module.__file__ = str(path)
+    exec(compile(source, str(path), "exec"), module.__dict__)
     return module
 
 
@@ -90,7 +110,7 @@ def check_role(row: dict, pathway: str, evidence: frozenset[str]) -> None:
 def plan(selected: tuple[tuple[str, str], ...] = ()) -> list[Node]:
     """Planning keys only. A simulated selection must reference the exact terminal node."""
     verify()
-    source = json.loads(Path(SLOTS).read_bytes())
+    source = json.loads((repo() / SLOTS).read_bytes())
     root = digest([PINS, digest(source)])
     remaining = dict(selected)
     require(len(remaining) == len(selected), "duplicate selection")

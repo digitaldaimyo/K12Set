@@ -5,13 +5,12 @@ import sqlite3
 from contextlib import contextmanager
 from dataclasses import dataclass
 from datetime import datetime
-from pathlib import Path
 from typing import Iterator, Protocol
 
 from .compiler import COMPILED, unpack
-from .contracts import PINS, VECTOR, canonical, digest, reference, require, verify
+from .contracts import repo, PINS, VECTOR, canonical, digest, reference, require, verify
 
-POLICY = Path("curriculum/operations/operations_policy.json")
+POLICY = "curriculum/operations/operations_policy.json"
 
 
 class Verifier(Protocol):
@@ -25,7 +24,7 @@ class FixtureTrust:
 
     def __init__(self, manifest: bytes | None = None) -> None:
         verify()
-        vector = unpack(manifest) if manifest is not None else json.loads(Path(VECTOR).read_bytes())
+        vector = unpack(manifest) if manifest is not None else json.loads((repo() / VECTOR).read_bytes())
         self.receipt = digest(vector["approval"])
         batch = vector["proposal"].get("batch")
         self.scope = frozenset(digest(job) for job in vector["jobs"]
@@ -52,8 +51,8 @@ class Ledger:
     def __init__(self, path: str, trust: Verifier | None = None, cap: int = 10,
                  *, manifest: bytes | None = None):
         validator = reference("validate_operations_spec")
-        vector = unpack(manifest) if manifest is not None else json.loads(Path(VECTOR).read_bytes())
-        policy = json.loads(POLICY.read_bytes())
+        vector = unpack(manifest) if manifest is not None else json.loads((repo() / VECTOR).read_bytes())
+        policy = json.loads((repo() / POLICY).read_bytes())
         if manifest is None:
             validator.validate_fixture(vector, policy)
         self.pin = PINS if manifest is None else COMPILED

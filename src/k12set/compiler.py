@@ -2,9 +2,8 @@
 import json
 from dataclasses import asdict
 from hashlib import sha256
-from pathlib import Path
 
-from .contracts import PINS, VECTOR, canonical, digest, plan, reference, require
+from .contracts import repo, PINS, VECTOR, canonical, digest, plan, reference, require
 
 COMPILED = "5bbcadef847be54190c61ce144ce6baa692a1b3a6ac340828cb5d5a12050dac1"
 OPERATIONS = {"check_requirement": "compile_plan", "check_role": "prepare_review",
@@ -14,7 +13,7 @@ OPERATIONS = {"check_requirement": "compile_plan", "check_role": "prepare_review
 def compile_manifest() -> bytes:
     """Return canonical bytes binding all jobs, blockers and the bounded simulation."""
     validator = reference("validate_operations_spec")
-    vector = json.loads(Path(VECTOR).read_bytes())
+    vector = json.loads((repo() / VECTOR).read_bytes())
     nodes = plan()
     graph = digest([asdict(node) for node in nodes])
     inputs = dict(artifact_scope="planning_fixture", graph=graph, pins=PINS)

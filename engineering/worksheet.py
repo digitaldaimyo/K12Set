@@ -2,12 +2,11 @@
 import csv
 import json
 import sys
-from pathlib import Path
 
-from k12set.contracts import digest, verify
+from k12set.contracts import repo, digest, verify
 
 verify()
-registry = json.loads(Path("curriculum/pilot/competency_registry.json").read_bytes())
+registry = json.loads((repo() / "curriculum/pilot/competency_registry.json").read_bytes())
 out = csv.writer(sys.stdout)
 out.writerow(["target", "revision", "group", "route", "constituents", "object_sha256",
               "reviewer", "boundary_case", "counterexample", "disposition", "rationale",

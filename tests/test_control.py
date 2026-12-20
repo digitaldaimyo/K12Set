@@ -3,10 +3,9 @@ import tempfile
 import unittest
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
-from pathlib import Path
 
 from k12set.__main__ import run
-from k12set.contracts import VECTOR, SLOTS, check_role, digest, plan, tensor_hash
+from k12set.contracts import repo, VECTOR, SLOTS, check_role, digest, plan, tensor_hash
 from k12set.ledger import FixtureTrust, Ledger
 
 
@@ -30,7 +29,7 @@ class Control(unittest.TestCase):
         return token
 
     def test_vectors(self):
-        v = json.loads(Path(VECTOR).read_bytes())
+        v = json.loads((repo() / VECTOR).read_bytes())
         self.assertEqual(digest(v["scope_manifest"]), v["approval"]["scope_manifest_sha256"])
         for x in (float("nan"), "e\u0301", {1: 2}):
             self.assertRaises(ValueError, digest, x)
@@ -41,7 +40,7 @@ class Control(unittest.TestCase):
             self.assertEqual(key, digest(job))
 
     def test_role_shortage(self):
-        slots = json.loads(Path(SLOTS).read_bytes())["slots"]
+        slots = json.loads((repo() / SLOTS).read_bytes())["slots"]
         reading = next(s for s in slots if s["role"] == "contextual_reading")
         self.assertRaises(ValueError, check_role, reading, "original_authored", frozenset())
         blocked = next(s for s in slots if s["blocking_dependency"])
