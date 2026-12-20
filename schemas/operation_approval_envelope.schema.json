@@ -1,0 +1,439 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "Scoped grant envelope \u2014 external authenticated owner/gate evidence mandatory",
+  "properties": {
+    "schema_version": {
+      "const": "0.10.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "live_grant"
+      ]
+    },
+    "grant_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision": {
+      "enum": [
+        "simulation_only",
+        "proposed",
+        "approved",
+        "denied",
+        "revoked"
+      ]
+    },
+    "gate": {
+      "enum": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6"
+      ]
+    },
+    "proposal_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "policy_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "scope_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "gate_attestation_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "owner_receipt_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "allowed_operations": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "compile_plan",
+          "prepare_review",
+          "discover_metadata",
+          "review_rights",
+          "extract_eligible",
+          "author_document",
+          "construct_train_world",
+          "project_train_world",
+          "validate_document",
+          "select_candidate",
+          "author_assessment",
+          "verify_assessment",
+          "audit_partitions",
+          "assemble_freeze",
+          "plan_real_inventory",
+          "audit_real_schedule",
+          "run_development",
+          "evaluate_development",
+          "preregister",
+          "run_confirmation",
+          "evaluate_final",
+          "review_release",
+          "publish_artifact",
+          "report_status"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "allowed_actions": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "approved_provider_call",
+          "authorized_source_retrieval",
+          "fake_provider",
+          "gpu_training",
+          "local_inference",
+          "local_training",
+          "offline_compute",
+          "original_authoring",
+          "publish_exact_artifact",
+          "source_metadata_query"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "allowed_output_namespaces": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "approved_release",
+          "assessment_protected",
+          "candidate_train_private",
+          "control_private",
+          "dev_eval_private",
+          "final_eval_private",
+          "fixture_only",
+          "frozen_manifest_private",
+          "public_redacted",
+          "release_private",
+          "review_private",
+          "rights_private",
+          "run_private",
+          "selection_private",
+          "source_metadata_private",
+          "split_private",
+          "train_inventory_private",
+          "truth_train_private"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "provider_terms_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "not_before": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "caps": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "usd_micros": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "external_requests": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "input_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "output_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "worker_seconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reviewer_minutes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "selected_documents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "assessment_items": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "gpu_seconds": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "usd_micros",
+        "external_requests",
+        "input_tokens",
+        "output_tokens",
+        "source_bytes",
+        "worker_seconds",
+        "reviewer_minutes",
+        "selected_documents",
+        "assessment_items",
+        "gpu_seconds"
+      ]
+    },
+    "campaign_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "max_in_flight": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "max_attempts_per_job": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "allowed_channels": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "fixture",
+          "control",
+          "train",
+          "development",
+          "final",
+          "release"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "grant_id",
+    "decision",
+    "gate",
+    "proposal_sha256",
+    "policy_sha256",
+    "scope_manifest_sha256",
+    "gate_attestation_ref",
+    "owner_receipt_ref",
+    "allowed_operations",
+    "allowed_actions",
+    "allowed_output_namespaces",
+    "provider_terms_refs",
+    "not_before",
+    "expires_at",
+    "caps",
+    "campaign_id",
+    "max_in_flight",
+    "max_attempts_per_job",
+    "allowed_channels"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "planning_fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "decision": {
+            "const": "simulation_only"
+          },
+          "gate": {
+            "const": "G0"
+          },
+          "allowed_actions": {
+            "items": {
+              "enum": [
+                "offline_compute",
+                "fake_provider"
+              ]
+            }
+          },
+          "allowed_output_namespaces": {
+            "items": {
+              "const": "fixture_only"
+            }
+          },
+          "caps": {
+            "properties": {
+              "usd_micros": {
+                "const": 0
+              },
+              "external_requests": {
+                "const": 0
+              },
+              "input_tokens": {
+                "const": 0
+              },
+              "output_tokens": {
+                "const": 0
+              },
+              "source_bytes": {
+                "const": 0
+              },
+              "reviewer_minutes": {
+                "const": 0
+              },
+              "selected_documents": {
+                "const": 0
+              },
+              "assessment_items": {
+                "const": 0
+              },
+              "gpu_seconds": {
+                "const": 0
+              }
+            }
+          },
+          "provider_terms_refs": {
+            "maxItems": 0
+          },
+          "allowed_channels": {
+            "items": {
+              "const": "fixture"
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "decision": {
+            "enum": [
+              "proposed",
+              "approved",
+              "denied",
+              "revoked"
+            ]
+          },
+          "allowed_actions": {
+            "items": {
+              "enum": [
+                "approved_provider_call",
+                "authorized_source_retrieval",
+                "gpu_training",
+                "local_inference",
+                "local_training",
+                "offline_compute",
+                "original_authoring",
+                "publish_exact_artifact",
+                "source_metadata_query"
+              ]
+            }
+          },
+          "allowed_output_namespaces": {
+            "items": {
+              "enum": [
+                "approved_release",
+                "assessment_protected",
+                "candidate_train_private",
+                "control_private",
+                "dev_eval_private",
+                "final_eval_private",
+                "frozen_manifest_private",
+                "public_redacted",
+                "release_private",
+                "review_private",
+                "rights_private",
+                "run_private",
+                "selection_private",
+                "source_metadata_private",
+                "split_private",
+                "train_inventory_private",
+                "truth_train_private"
+              ]
+            }
+          },
+          "allowed_channels": {
+            "items": {
+              "enum": [
+                "control",
+                "train",
+                "development",
+                "final",
+                "release"
+              ]
+            }
+          },
+          "gate": {
+            "enum": [
+              "G1",
+              "G2",
+              "G3",
+              "G4",
+              "G5",
+              "G6"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "decision": {
+            "const": "approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate_attestation_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner_receipt_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "max_in_flight": {
+            "minimum": 1
+          }
+        }
+      }
+    }
+  ]
+}

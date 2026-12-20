@@ -2,7 +2,7 @@
 
 ## Read before acting
 
-Read README.md, docs/35–38 and curriculum/handoff/ first, then the detailed documents in docs/, the proposed schemas, scope blueprint, concrete pilot registry and instructional unit plan (retain the earlier illustrative fixture for provenance). Treat the decision register as the authority for unresolved planning choices. This repository currently contains a draft specification, not an instruction to launch dataset generation or training.
+Read README.md, docs/35–42, curriculum/handoff/ and curriculum/operations/ first, then the detailed documents in docs/, the proposed schemas, scope blueprint, concrete pilot registry and instructional unit plan (retain the earlier illustrative fixture for provenance). Treat the decision register as the authority for unresolved planning choices. This repository currently contains a draft specification, not an instruction to launch dataset generation or training.
 
 ## Engineering and research principles
 
@@ -16,14 +16,14 @@ Read README.md, docs/35–38 and curriculum/handoff/ first, then the detailed do
 - Do not assume an unspecified numeric target is a scientific acceptance threshold. Propose thresholds, justify them, and seek review before freezing.
 - Surface negative results, limitations, failed validation, rejected documents, and deviations. Preserve failed experiments and logs.
 - Treat candidate collections and matching rows as discovery plans, not authorized material. Review exact edition, item/part, intended actions and rights evidence before acquisition; use only allowed role pathways. No synthetic replacement for authentic-only contextual rows. Preserve gap and rejection records. Run applicable planning validators after applicable changes.
-- Preserve slot IDs and exact revision/hash references; a candidate or fixture is not a training document. Only owner-approved frozen manifest text may enter training. Never load planning fixtures, truth store, raw objects, generator prompts or assessment keys. Run the aggregate planning validator after changes: python scripts/validate_consolidated_spec.py --self-test --rebuild.
+- Preserve slot IDs and exact revision/hash references; a candidate or fixture is not a training document. Only owner-approved frozen manifest text may enter training. Never load planning fixtures, truth store, raw objects, generator prompts or assessment keys. Run the aggregate planning validator after changes: python scripts/validate_consolidated_spec.py --self-test --rebuild and python scripts/validate_operations_spec.py --self-test.
 - P5: public assessment reservations are not actual families or items. Keep all real dev/final prompts, keys, private family fingerprints, audit logs and world/parameter identities in protected storage outside Git. Preserve family-connected component disjointness, evaluator-only access and train-only tokenizer/loader allowlist. Never use dev outputs to alter fixed schedules; final outcomes remain sealed until confirmatory evaluation.
 - P6: train from scratch and fit tokenizer on approved train data only. Fixed A–F schedules permute identical frozen occurrence inventory; no grade/competency tags or eval feedback in training input. Graph credit requires full owner direct text processed by a prior completed optimizer update; same batch is not prior instruction. Audit actual input/label/mask tensors, step counts and token totals, not just intended ordering; no silent skip, truncate, resume reset or partial paired result. Public scheduling fixture is test-only.
 - No mass sourcing, production generation, external publication, or paid training/query expenditure until the relevant planning gate has passed and the owner has authorized it.
 
 ## Authorization boundary
 
-P7 is review-ready, not approved. Follow docs/38 and the machine-readable task/gate registry. I00 requires explicit owner approval; no later operational gate is implied. Preserve fixture namespaces, assert authenticated approval and manifest provenance independently of schema status, and never put private family identities or answers in Git.
+P7/P8 are review-ready, not approved. Follow docs/38–42 and the machine-readable task/gate and operation registries. CODEX_KICKOFF.md is a prompt for the owner to submit, not itself authorization; only a verified owner-submitted instruction grants its bounded G0 offline engineering scope (I00 and eligible isolated I03/I04, review prep). No later operational gate is implied. No worker/agent may self-issue grants. Guard live job dispatch with authenticated gate/owner evidence, least-privilege exact version/scope, atomic resource reservations, lease/fence, and protected channel checks. Unknown external outcomes hold reserved quotas pending reconciliation; do not blindly retry. Operation schema validity does not certify a grant. Preserve fixture namespaces, assert authenticated approval and manifest provenance independently of schema status, and never put private family identities or answers in Git.
 
 ## How to work
 

@@ -113,6 +113,11 @@ Statuses:
 - Proposed governance: separate design and operational gates; require specific approval/evidence, independent review and protected access, not status labels alone. Fixture/status schema guards are implemented mechanical checks; actual provenance and authorization remain pending.
 - Outstanding owner decisions: intended uses/release rights, reviewers and protected stores, sample/production/compute budgets, final experiment preregistration. No automatic authorization.
 
+### P8: Autonomous operations
+- Proposed local-first, replaceable, capability-limited workers behind a transactional coordinator; append-only evidence, fenced leases, deterministic idempotent intent, effect reconciliation, fail-closed quota and scope gates.
+- Owner submits narrow G0 kickoff separately; live grants require trusted owner and verified gate attestations, bounded scopes, expiry/revocation and atomic reservations. All real resource limits remain zero; proposed fixture caps are test-only.
+- Routine decisions operate under a verified grant; batch exceptions and strategic gates for owner. No QA, rights, holdout or scientific-control relaxation. Scaling bands illustrative, not committed. Actual orchestration, independent reviewer capacity, providers, budgets and private stores unresolved. See 39–42.
+
 ## Revision history
 
 | Revision | Changes |
@@ -127,5 +132,7 @@ Statuses:
 | 0.8.0 | Added candidate training config, six exact fixed schedules, earlier-update readiness, run/inventory/prereg schemas, paired analysis and resource gates, synthetic scheduling simulator and 19 negative tests. No real corpus, model training, actual benchmark, or measured throughput. |
 
 | 0.9.0 | Consolidated authority map, critical audit, 16-issue registry, 14 work packages, operational gate/decision register and scope/status schema hardening. Added aggregate offline audit. No production approval. |
+
+| 0.10.0 | P8 operational architecture, approval/quota/quality scaling design, 24-operation catalog, two schemas, invented fixture and adversarial contract tests, owner-submitted Codex kickoff. No actual dispatcher, authenticated live grant or production authorized. |
 
 Future revisions should record resolved issues, alternatives considered, evidence, modified requirements, migration implications, and status. Do not silently convert PROPOSED into ALIGNED or approved.

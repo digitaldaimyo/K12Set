@@ -1,0 +1,224 @@
+{
+  "status": "isolated_contract_fixture_not_executed",
+  "scope_manifest": {
+    "artifact_scope": "planning_fixture",
+    "targets": [
+      {
+        "target_id": "fixture.slot.001",
+        "target_revision": 1,
+        "channel": "fixture"
+      }
+    ]
+  },
+  "input_manifest": {
+    "artifact_scope": "planning_fixture",
+    "refs": [
+      "fixture.invented_input"
+    ]
+  },
+  "proposal": {
+    "artifact_scope": "planning_fixture",
+    "description": "Invented bounded fixture; no live work",
+    "scope_manifest_sha256": "03d84685b9e2ad621c2323649b221c7e035eab277024531bfe1a29b0fc3aeae8"
+  },
+  "approval": {
+    "schema_version": "0.10.0-draft",
+    "artifact_scope": "planning_fixture",
+    "grant_id": "fixture.grant.never_live",
+    "decision": "simulation_only",
+    "gate": "G0",
+    "proposal_sha256": "4e760f0ba730160f9b775d322c312549a2c805915f7b156afa6236da3834ee2a",
+    "policy_sha256": "f92285adb7a092ff92b0997ce93503da074867e63643bda14a88a47c2ecb07c8",
+    "scope_manifest_sha256": "03d84685b9e2ad621c2323649b221c7e035eab277024531bfe1a29b0fc3aeae8",
+    "gate_attestation_ref": null,
+    "owner_receipt_ref": null,
+    "allowed_operations": [
+      "author_document",
+      "compile_plan",
+      "report_status",
+      "validate_document"
+    ],
+    "allowed_actions": [
+      "fake_provider",
+      "offline_compute"
+    ],
+    "allowed_output_namespaces": [
+      "fixture_only"
+    ],
+    "provider_terms_refs": [],
+    "not_before": "2026-01-01T00:00:00Z",
+    "expires_at": "2026-01-02T00:00:00Z",
+    "caps": {
+      "usd_micros": 0,
+      "external_requests": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "source_bytes": 0,
+      "worker_seconds": 10,
+      "reviewer_minutes": 0,
+      "selected_documents": 0,
+      "assessment_items": 0,
+      "gpu_seconds": 0
+    },
+    "campaign_id": "fixture.campaign",
+    "max_in_flight": 1,
+    "max_attempts_per_job": 3,
+    "allowed_channels": [
+      "fixture"
+    ]
+  },
+  "jobs": [
+    {
+      "schema_version": "0.10.0-draft",
+      "artifact_scope": "planning_fixture",
+      "gate": "G0",
+      "policy_sha256": "f92285adb7a092ff92b0997ce93503da074867e63643bda14a88a47c2ecb07c8",
+      "input_manifest_sha256": "f4bbf3fe428b190dfeef23d276de8eeaa94793f39da47587f026781849a4ca8a",
+      "target_scope_sha256": "03d84685b9e2ad621c2323649b221c7e035eab277024531bfe1a29b0fc3aeae8",
+      "target_id": "fixture.slot.001",
+      "target_revision": 1,
+      "worker_role": "fixture_worker",
+      "requested_actions": [
+        "fake_provider",
+        "offline_compute"
+      ],
+      "output_namespace": "fixture_only",
+      "requested_resources": {
+        "usd_micros": 0,
+        "external_requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "source_bytes": 0,
+        "worker_seconds": 2,
+        "reviewer_minutes": 0,
+        "selected_documents": 0,
+        "assessment_items": 0,
+        "gpu_seconds": 0
+      },
+      "max_attempts": 3,
+      "operation": "compile_plan",
+      "dependency_job_ids": [],
+      "channel": "fixture",
+      "job_id": "307afde9d712490e2a96c9ef1500764895a739b23328c10bde416820dafbc917"
+    },
+    {
+      "schema_version": "0.10.0-draft",
+      "artifact_scope": "planning_fixture",
+      "gate": "G0",
+      "policy_sha256": "f92285adb7a092ff92b0997ce93503da074867e63643bda14a88a47c2ecb07c8",
+      "input_manifest_sha256": "f4bbf3fe428b190dfeef23d276de8eeaa94793f39da47587f026781849a4ca8a",
+      "target_scope_sha256": "03d84685b9e2ad621c2323649b221c7e035eab277024531bfe1a29b0fc3aeae8",
+      "target_id": "fixture.slot.001",
+      "target_revision": 1,
+      "worker_role": "fixture_worker",
+      "requested_actions": [
+        "fake_provider",
+        "offline_compute"
+      ],
+      "output_namespace": "fixture_only",
+      "requested_resources": {
+        "usd_micros": 0,
+        "external_requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "source_bytes": 0,
+        "worker_seconds": 2,
+        "reviewer_minutes": 0,
+        "selected_documents": 0,
+        "assessment_items": 0,
+        "gpu_seconds": 0
+      },
+      "max_attempts": 3,
+      "operation": "author_document",
+      "dependency_job_ids": [
+        "307afde9d712490e2a96c9ef1500764895a739b23328c10bde416820dafbc917"
+      ],
+      "channel": "fixture",
+      "job_id": "6ae2b19734fbf7ec21b46c3a5d3da393a071870deb6e7694d0f317b70f5e24e0"
+    },
+    {
+      "schema_version": "0.10.0-draft",
+      "artifact_scope": "planning_fixture",
+      "gate": "G0",
+      "policy_sha256": "f92285adb7a092ff92b0997ce93503da074867e63643bda14a88a47c2ecb07c8",
+      "input_manifest_sha256": "f4bbf3fe428b190dfeef23d276de8eeaa94793f39da47587f026781849a4ca8a",
+      "target_scope_sha256": "03d84685b9e2ad621c2323649b221c7e035eab277024531bfe1a29b0fc3aeae8",
+      "target_id": "fixture.slot.001",
+      "target_revision": 1,
+      "worker_role": "fixture_worker",
+      "requested_actions": [
+        "fake_provider",
+        "offline_compute"
+      ],
+      "output_namespace": "fixture_only",
+      "requested_resources": {
+        "usd_micros": 0,
+        "external_requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "source_bytes": 0,
+        "worker_seconds": 2,
+        "reviewer_minutes": 0,
+        "selected_documents": 0,
+        "assessment_items": 0,
+        "gpu_seconds": 0
+      },
+      "max_attempts": 3,
+      "operation": "validate_document",
+      "dependency_job_ids": [
+        "6ae2b19734fbf7ec21b46c3a5d3da393a071870deb6e7694d0f317b70f5e24e0"
+      ],
+      "channel": "fixture",
+      "job_id": "1363ca620d7c0351d43cd7c948c9d0bfcf30657b91e3e2d342c9695c59c887a6"
+    },
+    {
+      "schema_version": "0.10.0-draft",
+      "artifact_scope": "planning_fixture",
+      "gate": "G0",
+      "policy_sha256": "f92285adb7a092ff92b0997ce93503da074867e63643bda14a88a47c2ecb07c8",
+      "input_manifest_sha256": "f4bbf3fe428b190dfeef23d276de8eeaa94793f39da47587f026781849a4ca8a",
+      "target_scope_sha256": "03d84685b9e2ad621c2323649b221c7e035eab277024531bfe1a29b0fc3aeae8",
+      "target_id": "fixture.slot.001",
+      "target_revision": 1,
+      "worker_role": "fixture_worker",
+      "requested_actions": [
+        "fake_provider",
+        "offline_compute"
+      ],
+      "output_namespace": "fixture_only",
+      "requested_resources": {
+        "usd_micros": 0,
+        "external_requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "source_bytes": 0,
+        "worker_seconds": 2,
+        "reviewer_minutes": 0,
+        "selected_documents": 0,
+        "assessment_items": 0,
+        "gpu_seconds": 0
+      },
+      "max_attempts": 3,
+      "operation": "report_status",
+      "dependency_job_ids": [
+        "1363ca620d7c0351d43cd7c948c9d0bfcf30657b91e3e2d342c9695c59c887a6"
+      ],
+      "channel": "fixture",
+      "job_id": "a341b1ddeaf2c5b86744ba42e64666306bef64f12b7e2446c74f6df2c02235f5"
+    }
+  ],
+  "packet_example": {
+    "status": "illustrative_not_actual_report_or_approval",
+    "scope": "fixture only",
+    "real_selected_documents": 0,
+    "real_assessment_items": 0,
+    "real_spend_usd_micros": 0,
+    "real_external_requests": 0,
+    "real_gpu_seconds": 0,
+    "proposed_next_decision": "G1 metadata-only preflight, contingent on completed engineering/review evidence; no grant issued.",
+    "blockers": [
+      "Missing independent curriculum review",
+      "Missing approved source/action terms and exact budget"
+    ]
+  }
+}

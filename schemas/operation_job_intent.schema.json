@@ -1,0 +1,1447 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "title": "Immutable operation intent \u2014 no execution or approval certified",
+  "properties": {
+    "schema_version": {
+      "const": "0.10.0-draft"
+    },
+    "artifact_scope": {
+      "enum": [
+        "planning_fixture",
+        "live_operation"
+      ]
+    },
+    "job_id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "operation": {
+      "enum": [
+        "compile_plan",
+        "prepare_review",
+        "discover_metadata",
+        "review_rights",
+        "extract_eligible",
+        "author_document",
+        "construct_train_world",
+        "project_train_world",
+        "validate_document",
+        "select_candidate",
+        "author_assessment",
+        "verify_assessment",
+        "audit_partitions",
+        "assemble_freeze",
+        "plan_real_inventory",
+        "audit_real_schedule",
+        "run_development",
+        "evaluate_development",
+        "preregister",
+        "run_confirmation",
+        "evaluate_final",
+        "review_release",
+        "publish_artifact",
+        "report_status"
+      ]
+    },
+    "gate": {
+      "enum": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6"
+      ]
+    },
+    "policy_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "input_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "target_scope_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "target_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "dependency_job_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "worker_role": {
+      "enum": [
+        "assessment_author",
+        "assessment_verifier",
+        "coordinator",
+        "dev_evaluator",
+        "discovery",
+        "execution_auditor",
+        "extractor",
+        "final_evaluator",
+        "fixture_worker",
+        "freeze_assembler",
+        "qa_reviewer",
+        "release_operator",
+        "release_reviewer",
+        "reporter",
+        "research_reviewer",
+        "rights_reviewer",
+        "scheduler",
+        "selector",
+        "split_auditor",
+        "train_author",
+        "trainer",
+        "world_author",
+        "world_projector"
+      ]
+    },
+    "requested_actions": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "approved_provider_call",
+          "authorized_source_retrieval",
+          "fake_provider",
+          "gpu_training",
+          "local_inference",
+          "local_training",
+          "offline_compute",
+          "original_authoring",
+          "publish_exact_artifact",
+          "source_metadata_query"
+        ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "output_namespace": {
+      "enum": [
+        "approved_release",
+        "assessment_protected",
+        "candidate_train_private",
+        "control_private",
+        "dev_eval_private",
+        "final_eval_private",
+        "fixture_only",
+        "frozen_manifest_private",
+        "public_redacted",
+        "release_private",
+        "review_private",
+        "rights_private",
+        "run_private",
+        "selection_private",
+        "source_metadata_private",
+        "split_private",
+        "train_inventory_private",
+        "truth_train_private"
+      ]
+    },
+    "requested_resources": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "usd_micros": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "external_requests": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "input_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "output_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "worker_seconds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reviewer_minutes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "selected_documents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "assessment_items": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "gpu_seconds": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "usd_micros",
+        "external_requests",
+        "input_tokens",
+        "output_tokens",
+        "source_bytes",
+        "worker_seconds",
+        "reviewer_minutes",
+        "selected_documents",
+        "assessment_items",
+        "gpu_seconds"
+      ]
+    },
+    "max_attempts": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "channel": {
+      "enum": [
+        "fixture",
+        "control",
+        "train",
+        "development",
+        "final",
+        "release"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifact_scope",
+    "job_id",
+    "operation",
+    "gate",
+    "policy_sha256",
+    "input_manifest_sha256",
+    "target_scope_sha256",
+    "target_id",
+    "target_revision",
+    "dependency_job_ids",
+    "worker_role",
+    "requested_actions",
+    "output_namespace",
+    "requested_resources",
+    "max_attempts",
+    "channel"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "planning_fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "const": "G0"
+          },
+          "worker_role": {
+            "const": "fixture_worker"
+          },
+          "output_namespace": {
+            "const": "fixture_only"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute",
+                "fake_provider"
+              ]
+            }
+          },
+          "requested_resources": {
+            "properties": {
+              "usd_micros": {
+                "const": 0
+              },
+              "external_requests": {
+                "const": 0
+              },
+              "input_tokens": {
+                "const": 0
+              },
+              "output_tokens": {
+                "const": 0
+              },
+              "source_bytes": {
+                "const": 0
+              },
+              "reviewer_minutes": {
+                "const": 0
+              },
+              "selected_documents": {
+                "const": 0
+              },
+              "assessment_items": {
+                "const": 0
+              },
+              "gpu_seconds": {
+                "const": 0
+              }
+            }
+          },
+          "channel": {
+            "const": "fixture"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G1",
+              "G2",
+              "G3",
+              "G4",
+              "G5",
+              "G6"
+            ]
+          },
+          "worker_role": {
+            "enum": [
+              "assessment_author",
+              "assessment_verifier",
+              "coordinator",
+              "dev_evaluator",
+              "discovery",
+              "execution_auditor",
+              "extractor",
+              "final_evaluator",
+              "freeze_assembler",
+              "qa_reviewer",
+              "release_operator",
+              "release_reviewer",
+              "reporter",
+              "research_reviewer",
+              "rights_reviewer",
+              "scheduler",
+              "selector",
+              "split_auditor",
+              "train_author",
+              "trainer",
+              "world_author",
+              "world_projector"
+            ]
+          },
+          "output_namespace": {
+            "enum": [
+              "approved_release",
+              "assessment_protected",
+              "candidate_train_private",
+              "control_private",
+              "dev_eval_private",
+              "final_eval_private",
+              "frozen_manifest_private",
+              "public_redacted",
+              "release_private",
+              "review_private",
+              "rights_private",
+              "run_private",
+              "selection_private",
+              "source_metadata_private",
+              "split_private",
+              "train_inventory_private",
+              "truth_train_private"
+            ]
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "approved_provider_call",
+                "authorized_source_retrieval",
+                "gpu_training",
+                "local_inference",
+                "local_training",
+                "offline_compute",
+                "original_authoring",
+                "publish_exact_artifact",
+                "source_metadata_query"
+              ]
+            }
+          },
+          "channel": {
+            "enum": [
+              "control",
+              "train",
+              "development",
+              "final",
+              "release"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "compile_plan"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G1",
+              "G2",
+              "G3",
+              "G4",
+              "G5",
+              "G6"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "control"
+            ]
+          },
+          "worker_role": {
+            "const": "coordinator"
+          },
+          "output_namespace": {
+            "const": "control_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "prepare_review"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G1",
+              "G2",
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "control"
+            ]
+          },
+          "worker_role": {
+            "const": "coordinator"
+          },
+          "output_namespace": {
+            "const": "control_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "discover_metadata"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G1",
+              "G2",
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "control"
+            ]
+          },
+          "worker_role": {
+            "const": "discovery"
+          },
+          "output_namespace": {
+            "const": "source_metadata_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "source_metadata_query"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "review_rights"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G1",
+              "G2",
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "control"
+            ]
+          },
+          "worker_role": {
+            "const": "rights_reviewer"
+          },
+          "output_namespace": {
+            "const": "rights_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "extract_eligible"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G2",
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "train"
+            ]
+          },
+          "worker_role": {
+            "const": "extractor"
+          },
+          "output_namespace": {
+            "const": "candidate_train_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "authorized_source_retrieval"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "author_document"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G2",
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "train"
+            ]
+          },
+          "worker_role": {
+            "const": "train_author"
+          },
+          "output_namespace": {
+            "const": "candidate_train_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "original_authoring",
+                "approved_provider_call"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "construct_train_world"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G2",
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "train"
+            ]
+          },
+          "worker_role": {
+            "const": "world_author"
+          },
+          "output_namespace": {
+            "const": "truth_train_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute",
+                "approved_provider_call"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "project_train_world"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G2",
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "train"
+            ]
+          },
+          "worker_role": {
+            "const": "world_projector"
+          },
+          "output_namespace": {
+            "const": "candidate_train_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "validate_document"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G2",
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "train"
+            ]
+          },
+          "worker_role": {
+            "const": "qa_reviewer"
+          },
+          "output_namespace": {
+            "const": "review_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute",
+                "approved_provider_call"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "select_candidate"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "train"
+            ]
+          },
+          "worker_role": {
+            "const": "selector"
+          },
+          "output_namespace": {
+            "const": "selection_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "author_assessment"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G2",
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "development",
+              "final"
+            ]
+          },
+          "worker_role": {
+            "const": "assessment_author"
+          },
+          "output_namespace": {
+            "const": "assessment_protected"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "original_authoring",
+                "approved_provider_call"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "verify_assessment"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G2",
+              "G3"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "development",
+              "final"
+            ]
+          },
+          "worker_role": {
+            "const": "assessment_verifier"
+          },
+          "output_namespace": {
+            "const": "assessment_protected"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute",
+                "approved_provider_call"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "audit_partitions"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G2",
+              "G3",
+              "G4"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "control"
+            ]
+          },
+          "worker_role": {
+            "const": "split_auditor"
+          },
+          "output_namespace": {
+            "const": "split_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "assemble_freeze"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G4"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "control"
+            ]
+          },
+          "worker_role": {
+            "const": "freeze_assembler"
+          },
+          "output_namespace": {
+            "const": "frozen_manifest_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "plan_real_inventory"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G4"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "train"
+            ]
+          },
+          "worker_role": {
+            "const": "scheduler"
+          },
+          "output_namespace": {
+            "const": "train_inventory_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "audit_real_schedule"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G4"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "train"
+            ]
+          },
+          "worker_role": {
+            "const": "execution_auditor"
+          },
+          "output_namespace": {
+            "const": "run_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "run_development"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G4"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "train"
+            ]
+          },
+          "worker_role": {
+            "const": "trainer"
+          },
+          "output_namespace": {
+            "const": "run_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "local_training",
+                "gpu_training"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "evaluate_development"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G4"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "development"
+            ]
+          },
+          "worker_role": {
+            "const": "dev_evaluator"
+          },
+          "output_namespace": {
+            "const": "dev_eval_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "local_inference",
+                "approved_provider_call"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "preregister"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G4"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "control"
+            ]
+          },
+          "worker_role": {
+            "const": "research_reviewer"
+          },
+          "output_namespace": {
+            "const": "control_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "run_confirmation"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G5"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "train"
+            ]
+          },
+          "worker_role": {
+            "const": "trainer"
+          },
+          "output_namespace": {
+            "const": "run_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "local_training",
+                "gpu_training"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "evaluate_final"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G5"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "final"
+            ]
+          },
+          "worker_role": {
+            "const": "final_evaluator"
+          },
+          "output_namespace": {
+            "const": "final_eval_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "local_inference",
+                "approved_provider_call"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "review_release"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G5",
+              "G6"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "control"
+            ]
+          },
+          "worker_role": {
+            "const": "release_reviewer"
+          },
+          "output_namespace": {
+            "const": "release_private"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "publish_artifact"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G6"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "release"
+            ]
+          },
+          "worker_role": {
+            "const": "release_operator"
+          },
+          "output_namespace": {
+            "const": "approved_release"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "publish_exact_artifact"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "live_operation"
+          },
+          "operation": {
+            "const": "report_status"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "gate": {
+            "enum": [
+              "G1",
+              "G2",
+              "G3",
+              "G4",
+              "G5",
+              "G6"
+            ]
+          },
+          "channel": {
+            "enum": [
+              "control"
+            ]
+          },
+          "worker_role": {
+            "const": "reporter"
+          },
+          "output_namespace": {
+            "const": "public_redacted"
+          },
+          "requested_actions": {
+            "items": {
+              "enum": [
+                "offline_compute"
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "requested_actions": {
+            "contains": {
+              "enum": [
+                "source_metadata_query",
+                "authorized_source_retrieval",
+                "approved_provider_call",
+                "publish_exact_artifact"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "requested_resources": {
+            "properties": {
+              "external_requests": {
+                "minimum": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "requested_actions": {
+            "contains": {
+              "enum": [
+                "gpu_training"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "requested_resources": {
+            "properties": {
+              "gpu_seconds": {
+                "minimum": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "requested_actions": {
+            "contains": {
+              "enum": [
+                "authorized_source_retrieval"
+              ]
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "requested_resources": {
+            "properties": {
+              "source_bytes": {
+                "minimum": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "version": "0.10.0-draft",
+  "status": "proposed_no_live_authorization",
+  "approval_scope": "specification_only",
+  "real_limits": {
+    "usd_micros": 0,
+    "external_requests": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "source_bytes": 0,
+    "worker_seconds": 0,
+    "reviewer_minutes": 0,
+    "selected_documents": 0,
+    "assessment_items": 0,
+    "gpu_seconds": 0
+  },
+  "budget_dimensions": [
+    "usd_micros",
+    "external_requests",
+    "input_tokens",
+    "output_tokens",
+    "source_bytes",
+    "worker_seconds",
+    "reviewer_minutes",
+    "selected_documents",
+    "assessment_items",
+    "gpu_seconds"
+  ],
+  "monetary_unit": "usd_microdollars_integer",
+  "quota_policy": {
+    "atomic_grant_and_campaign_reservations": true,
+    "reserve_worst_case": true,
+    "unknown_effect_retains_reservation": true,
+    "settle_actual_usage": true,
+    "pause_on_overrun": true,
+    "default_deny": true
+  },
+  "fixture_policy": {
+    "scope": "planning_fixture",
+    "gate": "G0",
+    "namespace": "fixture_only",
+    "external_actions_allowed": [
+      "offline_compute",
+      "fake_provider"
+    ],
+    "real_usage_must_be_zero": true,
+    "max_worker_seconds_proposed_per_fixture_campaign": 1800,
+    "max_in_flight_jobs_proposed": 2,
+    "max_attempts_proposed": 3,
+    "note": "Settings for isolated test planning, not owner authority or live limits.",
+    "channel": "fixture"
+  },
+  "state_transitions": {
+    "pending": [
+      "ready",
+      "blocked",
+      "cancelled"
+    ],
+    "ready": [
+      "leased",
+      "blocked",
+      "cancelled"
+    ],
+    "leased": [
+      "running",
+      "retry_wait",
+      "unknown_effect",
+      "blocked",
+      "cancelled"
+    ],
+    "running": [
+      "succeeded",
+      "retry_wait",
+      "unknown_effect",
+      "blocked",
+      "failed",
+      "quarantined",
+      "cancelled"
+    ],
+    "retry_wait": [
+      "ready",
+      "blocked",
+      "failed",
+      "cancelled"
+    ],
+    "unknown_effect": [
+      "succeeded",
+      "retry_wait",
+      "failed",
+      "quarantined",
+      "cancelled"
+    ],
+    "blocked": [
+      "ready",
+      "cancelled",
+      "quarantined"
+    ],
+    "succeeded": [],
+    "failed": [],
+    "quarantined": [],
+    "cancelled": []
+  },
+  "notes": {
+    "unknown_effect": "Any exit requires reconciliation and usage settlement or conservative full charge; succeeded also requires validated output, current authority and fence.",
+    "ready": "Accepted exact dependencies and active scope required; blocked->ready needs resolved blocker, never grant expansion by coordinator.",
+    "cancelled": "No unresolved external effects; preserve charge/evidence even if cancelled.",
+    "attempts": "Retries bounded by grant, operation and P3/P4; no semantic retry count reset via new job hash.",
+    "fixture": "Fake operation may exercise all catalog ports with explicit fixture_only output; never run actual effect."
+  },
+  "operations": [
+    {
+      "kind": "compile_plan",
+      "live_gates": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6"
+      ],
+      "worker_role": "coordinator",
+      "live_output_namespace": "control_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "control"
+      ]
+    },
+    {
+      "kind": "prepare_review",
+      "live_gates": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "worker_role": "coordinator",
+      "live_output_namespace": "control_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "control"
+      ]
+    },
+    {
+      "kind": "discover_metadata",
+      "live_gates": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "worker_role": "discovery",
+      "live_output_namespace": "source_metadata_private",
+      "allowed_live_actions": [
+        "source_metadata_query"
+      ],
+      "required_additional_prerequisites": [
+        "source_policy"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "control"
+      ]
+    },
+    {
+      "kind": "review_rights",
+      "live_gates": [
+        "G1",
+        "G2",
+        "G3"
+      ],
+      "worker_role": "rights_reviewer",
+      "live_output_namespace": "rights_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [
+        "exact_item_action_evidence",
+        "independent_reviewer"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "control"
+      ]
+    },
+    {
+      "kind": "extract_eligible",
+      "live_gates": [
+        "G2",
+        "G3"
+      ],
+      "worker_role": "extractor",
+      "live_output_namespace": "candidate_train_private",
+      "allowed_live_actions": [
+        "authorized_source_retrieval"
+      ],
+      "required_additional_prerequisites": [
+        "exact_item_action_permission",
+        "approved_slot_pathway"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "train"
+      ]
+    },
+    {
+      "kind": "author_document",
+      "live_gates": [
+        "G2",
+        "G3"
+      ],
+      "worker_role": "train_author",
+      "live_output_namespace": "candidate_train_private",
+      "allowed_live_actions": [
+        "original_authoring",
+        "approved_provider_call"
+      ],
+      "required_additional_prerequisites": [
+        "approved_slot_pathway",
+        "eligible_factual_reference",
+        "provider_terms_if_external"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "train"
+      ]
+    },
+    {
+      "kind": "construct_train_world",
+      "live_gates": [
+        "G2",
+        "G3"
+      ],
+      "worker_role": "world_author",
+      "live_output_namespace": "truth_train_private",
+      "allowed_live_actions": [
+        "offline_compute",
+        "approved_provider_call"
+      ],
+      "required_additional_prerequisites": [
+        "independent_oracle",
+        "approved_projection_contract",
+        "provider_terms_if_external"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "train"
+      ]
+    },
+    {
+      "kind": "project_train_world",
+      "live_gates": [
+        "G2",
+        "G3"
+      ],
+      "worker_role": "world_projector",
+      "live_output_namespace": "candidate_train_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [
+        "approved_projection_contract"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "train"
+      ]
+    },
+    {
+      "kind": "validate_document",
+      "live_gates": [
+        "G2",
+        "G3"
+      ],
+      "worker_role": "qa_reviewer",
+      "live_output_namespace": "review_private",
+      "allowed_live_actions": [
+        "offline_compute",
+        "approved_provider_call"
+      ],
+      "required_additional_prerequisites": [
+        "independent_review",
+        "oracle_or_reference",
+        "provider_terms_if_external"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "train"
+      ]
+    },
+    {
+      "kind": "select_candidate",
+      "live_gates": [
+        "G3"
+      ],
+      "worker_role": "selector",
+      "live_output_namespace": "selection_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [
+        "all_p4_gates_pass",
+        "exact_revision",
+        "no_fixture"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "train"
+      ]
+    },
+    {
+      "kind": "author_assessment",
+      "live_gates": [
+        "G2",
+        "G3"
+      ],
+      "worker_role": "assessment_author",
+      "live_output_namespace": "assessment_protected",
+      "allowed_live_actions": [
+        "original_authoring",
+        "approved_provider_call"
+      ],
+      "required_additional_prerequisites": [
+        "protected_channel",
+        "independent_world_family",
+        "provider_terms_if_external"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "development",
+        "final"
+      ]
+    },
+    {
+      "kind": "verify_assessment",
+      "live_gates": [
+        "G2",
+        "G3"
+      ],
+      "worker_role": "assessment_verifier",
+      "live_output_namespace": "assessment_protected",
+      "allowed_live_actions": [
+        "offline_compute",
+        "approved_provider_call"
+      ],
+      "required_additional_prerequisites": [
+        "independent_answer_validation",
+        "protected_channel",
+        "provider_terms_if_external"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "development",
+        "final"
+      ]
+    },
+    {
+      "kind": "audit_partitions",
+      "live_gates": [
+        "G2",
+        "G3",
+        "G4"
+      ],
+      "worker_role": "split_auditor",
+      "live_output_namespace": "split_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [
+        "protected_joint_family_graph",
+        "redacted_output"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "control"
+      ]
+    },
+    {
+      "kind": "assemble_freeze",
+      "live_gates": [
+        "G4"
+      ],
+      "worker_role": "freeze_assembler",
+      "live_output_namespace": "frozen_manifest_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [
+        "all_slot_selection",
+        "split_attestation",
+        "owner_exact_manifest_authorization"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "control"
+      ]
+    },
+    {
+      "kind": "plan_real_inventory",
+      "live_gates": [
+        "G4"
+      ],
+      "worker_role": "scheduler",
+      "live_output_namespace": "train_inventory_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [
+        "approved_train_only",
+        "actual_tokenizer",
+        "frozen_split"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "train"
+      ]
+    },
+    {
+      "kind": "audit_real_schedule",
+      "live_gates": [
+        "G4"
+      ],
+      "worker_role": "execution_auditor",
+      "live_output_namespace": "run_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [
+        "exact_inventory",
+        "all_conditions",
+        "independent_audit"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "train"
+      ]
+    },
+    {
+      "kind": "run_development",
+      "live_gates": [
+        "G4"
+      ],
+      "worker_role": "trainer",
+      "live_output_namespace": "run_private",
+      "allowed_live_actions": [
+        "local_training",
+        "gpu_training"
+      ],
+      "required_additional_prerequisites": [
+        "frozen_train_only",
+        "approved_config",
+        "i09_pass",
+        "dev_only"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "train"
+      ]
+    },
+    {
+      "kind": "evaluate_development",
+      "live_gates": [
+        "G4"
+      ],
+      "worker_role": "dev_evaluator",
+      "live_output_namespace": "dev_eval_private",
+      "allowed_live_actions": [
+        "local_inference",
+        "approved_provider_call"
+      ],
+      "required_additional_prerequisites": [
+        "development_only",
+        "provider_terms_if_external"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "development"
+      ]
+    },
+    {
+      "kind": "preregister",
+      "live_gates": [
+        "G4"
+      ],
+      "worker_role": "research_reviewer",
+      "live_output_namespace": "control_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [
+        "dev_evidence",
+        "sealed_final",
+        "fresh_seeds"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "control"
+      ]
+    },
+    {
+      "kind": "run_confirmation",
+      "live_gates": [
+        "G5"
+      ],
+      "worker_role": "trainer",
+      "live_output_namespace": "run_private",
+      "allowed_live_actions": [
+        "local_training",
+        "gpu_training"
+      ],
+      "required_additional_prerequisites": [
+        "frozen_train_only",
+        "preregistered",
+        "confirmation_authorization"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "train"
+      ]
+    },
+    {
+      "kind": "evaluate_final",
+      "live_gates": [
+        "G5"
+      ],
+      "worker_role": "final_evaluator",
+      "live_output_namespace": "final_eval_private",
+      "allowed_live_actions": [
+        "local_inference",
+        "approved_provider_call"
+      ],
+      "required_additional_prerequisites": [
+        "preregistered",
+        "owner_final_authorization",
+        "provider_terms_if_external"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "final"
+      ]
+    },
+    {
+      "kind": "review_release",
+      "live_gates": [
+        "G5",
+        "G6"
+      ],
+      "worker_role": "release_reviewer",
+      "live_output_namespace": "release_private",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [
+        "rights_security_review",
+        "redacted_evidence"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "control"
+      ]
+    },
+    {
+      "kind": "publish_artifact",
+      "live_gates": [
+        "G6"
+      ],
+      "worker_role": "release_operator",
+      "live_output_namespace": "approved_release",
+      "allowed_live_actions": [
+        "publish_exact_artifact"
+      ],
+      "required_additional_prerequisites": [
+        "owner_release_authorization",
+        "rights_security_review"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "release"
+      ]
+    },
+    {
+      "kind": "report_status",
+      "live_gates": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "G6"
+      ],
+      "worker_role": "reporter",
+      "live_output_namespace": "public_redacted",
+      "allowed_live_actions": [
+        "offline_compute"
+      ],
+      "required_additional_prerequisites": [
+        "redaction_attestation"
+      ],
+      "fixture_adapter_allowed": true,
+      "allowed_live_channels": [
+        "control"
+      ]
+    }
+  ],
+  "required_gate_attestation": true,
+  "authenticated_owner_authority_required": true,
+  "public_ledger_prohibited": true,
+  "max_semantic_attempts": 3,
+  "approved_live_concurrency": 0
+}

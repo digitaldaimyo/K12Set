@@ -1,6 +1,6 @@
 # P7 — Consolidated specification and authority map
 
-**Revision 0.9.0 — design review candidate, not owner-approved implementation or production.**
+**P7 baseline 0.9.0; P8 supplement 0.10.0 — design review candidate, not owner-approved implementation or production.**
 
 ## 1. Research contract
 
@@ -10,7 +10,7 @@ A K–12 scope blueprint is the long-term authoring atlas; the bounded pilot is 
 
 ## 2. Authority and versioning
 
-Read this document and [gates](38_owner_decisions_and_release_gates.md) first. These define the P7 authority boundary; earlier docs retain design history. Within the current revision, the most specific applicable contract below governs; machine-readable records are the normative instance of a design, not certification of validity. Any conflict that changes scientific meaning, permissions or acceptance requires a logged decision and migration; do not silently choose one. Draft schema version strings remain the phase-specific versions that bind existing records; this revision strengthens their scope/status constraints, so pin the **schema bytes** as well as the version string.
+Read this document and [gates](38_owner_decisions_and_release_gates.md) first. These define the P7 authority boundary; P8 docs/39–42 add operational governance and automation within those gates, without overriding scientific, rights or QA requirements. Earlier docs retain design history. Within the current revision, the most specific applicable contract below governs; machine-readable records are the normative instance of a design, not certification of validity. Any conflict that changes scientific meaning, permissions or acceptance requires a logged decision and migration; do not silently choose one. Draft schema version strings remain the phase-specific versions that bind existing records; this revision strengthens their scope/status constraints, so pin the **schema bytes** as well as the version string.
 
 | Contract | Design reference | Machine-readable authority |
 |---|---|---|
@@ -22,6 +22,7 @@ Read this document and [gates](38_owner_decisions_and_release_gates.md) first. T
 | Holdouts, contamination and scoring | 25–29; cadence superseded by P6 | assessment policy and reservation plan; protected item, answer, split and evaluation schemas |
 | Training and experiments | 30–34 | experiment policy; schedule reference, inventory, schedule, run, update and preregistration schemas |
 | Handoff, release and evidence | 35–38 | handoff audit_registry.json, implementation_plan.json; aggregate linter |
+| Autonomous operation and bounded authority | 39–42, CODEX_KICKOFF.md | operations/operations_policy.json; operation job and grant schemas; isolated fixture and P8 linter |
 
 All machine-readable paths above are relative to curriculum/ except schemas and scripts. Public policy values are proposed until their specific approval gate. A fixture never becomes a live record by editing a classification string. A schema-valid record is not provenance, independent review, or authorization.
 

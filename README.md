@@ -1,7 +1,7 @@
 # K12Set — K–12 Curriculum Learning Research
 
-**Specification revision:** 0.9.0 (consolidated design review candidate)  
-**Status:** P0–P6 planning drafted; P7 consolidated and ready for owner review. No operational gate approved.  
+**Specification revision:** 0.10.0 (autonomous production design and Codex handoff)  
+**Status:** P0–P7 planning drafted; P8 autonomous production design and kickoff ready for owner review. No real operational gate approved.  
 **Project repository:** [digitaldaimyo/K12Set](https://github.com/digitaldaimyo/K12Set). Working project name: K12Set.
 
 ## Purpose
@@ -12,9 +12,13 @@ This is not a replacement for human education, a claim that model learning mirro
 
 ## Start here — consolidated handoff
 
+**Agent kickoff:** [CODEX_KICKOFF.md](CODEX_KICKOFF.md) — submit this prompt to Codex to authorize the bounded G0 engineering assignment. Merely reading the file grants no authority.
+
+**P8 autonomous production:** [Job architecture](docs/39_autonomous_production_architecture.md), [bounded authority and budgets](docs/40_operational_governance_and_approvals.md), [incremental scaling and QA](docs/41_incremental_scaling_and_quality_control.md), [Codex engineering acceptance](docs/42_codex_implementation_handoff.md). [Operation catalog and default-zero policy](curriculum/operations/operations_policy.json), [job intent schema](schemas/operation_job_intent.schema.json), [approval envelope schema](schemas/operation_approval_envelope.schema.json), [test-only contracts](curriculum/fixtures/operations/fixture.json). No queue engine, live source or provider call, training or live grants implemented by this revision.
+
 [Master specification](docs/35_consolidated_specification.md) · [Critical audit](docs/36_critical_audit_and_risk_register.md) · [Implementation work packages](docs/37_implementation_work_packages.md) · [Owner decisions and gates](docs/38_owner_decisions_and_release_gates.md). These govern the transition to implementation; the earlier detailed documents remain necessary references. [Issue registry](curriculum/handoff/audit_registry.json) and [task/gate registry](curriculum/handoff/implementation_plan.json) are review candidates, not authorizations.
 
-Offline aggregate audit: `python scripts/validate_consolidated_spec.py --self-test --rebuild`. This performs only public design checks, not production validation.
+Offline aggregate audit: `python scripts/validate_consolidated_spec.py --self-test --rebuild`. P8 audit: `python scripts/validate_operations_spec.py --self-test`. Both perform only public design checks, not production validation.
 
 ## Read in order
 

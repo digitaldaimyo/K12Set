@@ -1,6 +1,6 @@
 # P7 — Owner decisions and release gates
 
-**Current state: review-ready design candidate.** P0–P6 planning deliverables exist; P7 consolidation is available for owner review. No operational gate is passed. Publishing this draft to the project repository is the only external publication within the current scope.
+**Current state: review-ready design candidate.** P0–P6 planning deliverables exist; P7 consolidation is available for owner review. P8 specifies bounded operational approvals and a kickoff prompt (docs/39–42); neither fixture envelopes nor the prompt file authorize work. Only verified owner submission authorizes the described G0 offline engineering scope; actual G0 work evidence still required. No live operational gate is passed. Publishing this draft to the project repository is the only external publication within the current scope.
 
 Every operational gate requires a versioned evidence bundle and explicit owner authorization recording scope, responsible reviewer, approved cost ceiling, allowed external actions, artifact versions/digests, date and expiration or revocation. No fixture, schema status string, test pass, earlier approval or agent claim substitutes for that record. No credentials or private evidence in public Git.
 
