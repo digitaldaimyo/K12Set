@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101c29">
+<title>K12Set · Research desk</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="brand"><span class="brandmark">K<span>12</span></span><div><strong>K12Set</strong><small>Research desk</small></div></div>
+  <div class="mast-actions"><span id="connection" class="status soft" role="status">Loading</span><button id="refresh" class="icon-button" title="Refresh public GitHub status" aria-label="Refresh public GitHub status">↻</button><a class="repo-link" href="https://github.com/digitaldaimyo/K12Set" target="_blank" rel="noopener">GitHub ↗</a></div>
+</header>
+<main>
+  <div id="load-error" class="panel hidden" role="alert">Unable to load the public dashboard data. Refresh the page or visit the repository.</div>
+  <div id="workspace" class="hidden">
+    <div class="topline"><div><p class="eyebrow" id="spec">SPECIFICATION</p><h1>Research overview</h1><p class="subtle" id="checkpoint-date"></p></div><span class="status amber">Offline engineering</span></div>
+    <nav class="nav" aria-label="Portal sections">
+      <button class="tab active" data-view="overview" aria-current="page">Overview</button>
+      <button class="tab" data-view="reviews">Review desk <span id="review-nav-count"></span></button>
+      <button class="tab" data-view="roadmap">Roadmap</button>
+    </nav>
+    <section id="overview" class="view">
+      <div class="section-head"><h2>Needs your attention</h2><span class="mini" id="inbox-count">3 items</span></div>
+      <div class="inbox" id="inbox"></div>
+      <section class="panel owner-issues"><div class="panel-head"><div><h3>Owner-assigned GitHub issues</h3><p class="subtle">Agents can assign exceptional decisions here without changing portal code.</p></div><a href="https://github.com/digitaldaimyo/K12Set/issues?q=is%3Aissue+is%3Aopen+assignee%3Adigitaldaimyo" target="_blank" rel="noopener">View queue ↗</a></div><div id="owner-issues"><p class="subtle">Checking GitHub…</p></div></section>
+      <div class="section-head"><h2>Project status</h2><span class="mini">Reported, not a gate approval</span></div>
+      <div class="metrics" id="metrics"></div>
+      <div class="two-col">
+        <section class="panel"><div class="panel-head"><div><h3>Engineering throughput</h3><p class="subtle">Fixture job ledger · latest reported checkpoint</p></div><span class="status soft">Fixture only</span></div><div id="jobs-chart"></div><div id="smoke-summary" class="stat-note"></div></section>
+        <section class="panel"><div class="panel-head"><div><h3>Curriculum coverage</h3><p class="subtle">Planned material requirements, not produced data</p></div></div><div id="roles-chart"></div></section>
+      </div>
+      <div class="two-col">
+        <section class="panel"><h3>Earlier-update violations</h3><p class="subtle">Observed fixture smoke · A–F ordering policies</p><div id="violation-chart"></div><p class="stat-note">F enforces readiness on this toy inventory. This is not evidence of superior learning or generalization.</p></section>
+        <section class="panel"><h3>Assessment &amp; resources</h3><div id="resources"></div><p class="stat-note">No live source acquisition, real benchmark construction, GPU training, or publication grant.</p></section>
+      </div>
+      <div class="section-head"><h2>Evidence</h2></div>
+      <div id="evidence" class="panel links"></div>
+    </section>
+    <section id="reviews" class="view hidden">
+      <div class="section-head"><div><h2>I01 curriculum review</h2><p class="subtle">Work through public planning contracts and route requirements at your own pace.</p></div></div>
+      <div class="panel review-progress"><div><strong id="review-progress-text">0 of 146 drafted</strong><div class="progress-track"><div id="review-progress-bar"></div></div><p class="subtle">Saved on this device only. Drafts are not independent review signoff or gate approval.</p></div><button id="next-review" class="primary">Next unreviewed</button></div>
+      <div class="review-layout">
+        <aside class="panel review-list">
+          <label for="search">Find a review</label><input type="search" id="search" placeholder="Search competency or domain">
+          <div class="filters"><label>Type<select id="kind-filter"><option value="all">All types</option><option value="competency">Competencies</option><option value="route">Dependency routes</option></select></label><label>Grade<select id="grade-filter"><option value="all">All grades</option></select></label><label>Status<select id="status-filter"><option value="all">All</option><option value="todo">Unreviewed</option><option value="draft">Draft saved</option></select></label></div>
+          <p class="subtle" id="list-count"></p><div id="review-items" class="review-items" aria-label="Review items"></div>
+        </aside>
+        <section class="panel detail">
+          <div id="review-detail"></div>
+          <form id="review-form" class="hidden">
+            <fieldset><legend>Draft your review</legend>
+              <p class="subtle">Use public curriculum information only. If outside your expertise, select “needs expert.” Do not paste private material or assessment answers.</p>
+              <label for="reviewer">Reviewer identity or handle</label><input id="reviewer" maxlength="100" autocomplete="off" placeholder="e.g. digitaldaimyo">
+              <div class="form-grid"><label>Review capacity<select id="review-capacity"><option value="owner">Owner / research director</option><option value="subject_reviewer">Subject reviewer</option><option value="other">Other reviewer</option></select></label><label>Disposition<select id="disposition" required><option value="">Choose an outcome</option><option value="accept">Accept as drafted</option><option value="revise">Needs revision</option><option value="needs_expert">Needs expert review</option><option value="defer">Defer / insufficient evidence</option></select></label></div>
+              <label for="boundary">Boundary case</label><textarea id="boundary" rows="2" maxlength="2000" placeholder="What should count, and what should not?"></textarea>
+              <label for="counterexample">Counterexample / alternative route</label><textarea id="counterexample" rows="2" maxlength="2000" placeholder="Can the target be met without this prerequisite?"></textarea>
+              <label for="rationale">Rationale (required)</label><textarea id="rationale" rows="4" maxlength="4000" required placeholder="Explain the disposition, uncertainty, and any evidence."></textarea>
+              <label for="revision">Proposed revision (optional)</label><textarea id="revision" rows="3" maxlength="2000" placeholder="Describe a precise change rather than editing the registry."></textarea>
+              <div class="form-actions"><button type="submit" class="primary">Save local draft</button><button type="button" id="clear-review" class="secondary">Clear draft</button><span id="save-message" role="status" class="subtle"></span></div>
+            </fieldset>
+          </form>
+        </section>
+      </div>
+      <section class="panel export"><div><h3>Hand work back to the agent</h3><p class="subtle">Export version-bound drafts. Attach only public review material to a GitHub issue; private evidence must use a separately authorized protected channel.</p></div><div class="action-row"><button id="export-json" class="primary">Export JSON drafts</button><button id="export-csv" class="secondary">Export worksheet CSV</button><button id="prepare-issue" class="secondary">Prepare GitHub issue ↗</button><label class="import-button secondary">Import drafts<input id="import-file" type="file" accept=".json,application/json" hidden></label></div><p class="subtle" id="export-status" role="status"></p></section>
+    </section>
+    <section id="roadmap" class="view hidden">
+      <div class="section-head"><div><h2>Approval gates</h2><p class="subtle">Official planning state remains unchanged until verified owner authority and evidence are recorded.</p></div></div>
+      <div class="gate-grid" id="gates"></div>
+      <div class="section-head"><h2>Implementation work packages</h2></div><div id="tasks" class="panel task-list"></div>
+      <div class="section-head"><h2>Critical issues</h2><span class="mini">Open operational closure</span></div><div id="risks" class="panel task-list"></div>
+    </section>
+    <footer><p>Public-safe planning and checkpoint data only. Local review drafts never submit or authorize work automatically.</p><a href="https://github.com/digitaldaimyo/K12Set/tree/main/portal" target="_blank" rel="noopener">Portal operating notes ↗</a></footer>
+  </div>
+</main>
+</body>
+</html>
