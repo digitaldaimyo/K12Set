@@ -153,5 +153,34 @@
     "allowed_rule_ids",
     "facts",
     "rules"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "planning_fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "channel": {
+            "const": "fixture"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "channel": {
+            "enum": [
+              "train",
+              "development",
+              "test"
+            ]
+          }
+        }
+      }
+    }
   ]
 }

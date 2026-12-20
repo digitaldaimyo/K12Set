@@ -1,0 +1,171 @@
+{
+  "version": "0.9.0-draft",
+  "status": "design_review_candidate",
+  "severity": {
+    "B": "blocks indicated real phase",
+    "H": "high interpretation or feasibility risk",
+    "M": "maintenance or expansion"
+  },
+  "issues": [
+    {
+      "id": "A01",
+      "severity": "B",
+      "area": "design_governance",
+      "status": "design_corrected",
+      "gate": "G0",
+      "responsible": "owner",
+      "closure_evidence": "Separate design signoff from implementation and production; owner decision recorded.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A02",
+      "severity": "B",
+      "area": "semantic_pedagogy",
+      "status": "open",
+      "gate": "G2",
+      "responsible": "education_reviewers",
+      "closure_evidence": "All 78 contracts and edges reviewed, disputed alternatives resolved or versioned.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A03",
+      "severity": "B",
+      "area": "source_feasibility",
+      "status": "open",
+      "gate": "G2",
+      "responsible": "rights_and_source_reviewers",
+      "closure_evidence": "12-unit preflight yield and item-specific family and permissions evidence; unresolved gaps explicitly blocked.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A04",
+      "severity": "B",
+      "area": "rights_release",
+      "status": "open",
+      "gate": "G1",
+      "responsible": "owner_and_rights_reviewer",
+      "closure_evidence": "Explicit allowed uses, jurisdiction, intended release and per-item eligibility procedure.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A05",
+      "severity": "B",
+      "area": "fixture_promotion",
+      "status": "design_corrected",
+      "gate": "G4",
+      "responsible": "security_reviewer",
+      "closure_evidence": "Schema mutation tests pass; independently verify production provenance, signatures or authenticated gate attestations and protected loader denial.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A06",
+      "severity": "B",
+      "area": "execution_adapter",
+      "status": "open",
+      "gate": "G4",
+      "responsible": "engineering",
+      "closure_evidence": "Actual independently observed tensor and optimizer events reconcile exact frozen inventory, including resume/failure.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A07",
+      "severity": "B",
+      "area": "graph_schedule_feasibility",
+      "status": "open",
+      "gate": "G4",
+      "responsible": "engineering_and_education_reviewers",
+      "closure_evidence": "Every real F schedule completes without same-update credit, unmet demands or bypass; reject shortages.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A08",
+      "severity": "B",
+      "area": "contamination",
+      "status": "open",
+      "gate": "G4",
+      "responsible": "independent_assessment_reviewer",
+      "closure_evidence": "Protected real family graph and adjudicated hard/semantic split audit, sealed final.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A09",
+      "severity": "B",
+      "area": "quality_and_scoring",
+      "status": "open",
+      "gate": "G3",
+      "responsible": "independent_reviewers",
+      "closure_evidence": "Independent calibration by construct, agreement uncertainty, known-answer cases and adjudication.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A10",
+      "severity": "H",
+      "area": "causal_interpretation",
+      "status": "open",
+      "gate": "G5",
+      "responsible": "research_lead",
+      "closure_evidence": "Preregister policy estimand and diagnostics; later sham/role/spacing controls for mechanisms.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A11",
+      "severity": "H",
+      "area": "capacity_and_memorization",
+      "status": "open",
+      "gate": "G5",
+      "responsible": "research_lead",
+      "closure_evidence": "Actual capacity/dev and family-shift study, token occupancy and throughput; common config.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A12",
+      "severity": "H",
+      "area": "cost_and_scale",
+      "status": "open",
+      "gate": "G3",
+      "responsible": "owner",
+      "closure_evidence": "Measured preflight workload, reviewer staffing and authorized production budget; separate G4/G5 run budgets.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A13",
+      "severity": "H",
+      "area": "statistical_precision",
+      "status": "open",
+      "gate": "G5",
+      "responsible": "research_lead",
+      "closure_evidence": "Frozen paired endpoint, corrected tests, fresh seeds, precision and attrition plan; exploratory if insufficient.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A14",
+      "severity": "H",
+      "area": "schema_and_manifest_adapters",
+      "status": "open",
+      "gate": "G4",
+      "responsible": "engineering",
+      "closure_evidence": "Typed adapters, schema-byte pins, provenance, digest fixtures and migration/CLI tests.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A15",
+      "severity": "B",
+      "area": "protected_storage",
+      "status": "open",
+      "gate": "G2",
+      "responsible": "security_reviewer",
+      "closure_evidence": "Role-authorized store and deny-by-default actual loader, canary and safe export tests.",
+      "operationally_closed": false
+    },
+    {
+      "id": "A16",
+      "severity": "M",
+      "area": "coverage_and_style_bias",
+      "status": "open",
+      "gate": "G6",
+      "responsible": "education_reviewers",
+      "closure_evidence": "Measured corpus distribution and expansion policy; do not claim full K\u201312.",
+      "operationally_closed": false
+    }
+  ]
+}

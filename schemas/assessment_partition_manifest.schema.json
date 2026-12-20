@@ -210,5 +210,137 @@
       "type": "string",
       "minLength": 1
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "planning_fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "simulation_only"
+          },
+          "audit_status": {
+            "const": "fixture_only"
+          },
+          "records": {
+            "items": {
+              "properties": {
+                "artifact_scope": {
+                  "const": "planning_fixture"
+                }
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "status": {
+            "enum": [
+              "draft",
+              "audited",
+              "frozen"
+            ]
+          },
+          "audit_status": {
+            "enum": [
+              "pending",
+              "passed",
+              "failed"
+            ]
+          },
+          "records": {
+            "items": {
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "artifact_scope": {
+                        "const": "approved_training"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "partition": {
+                        "enum": [
+                          "train",
+                          "quarantine"
+                        ]
+                      }
+                    }
+                  },
+                  "else": {
+                    "properties": {
+                      "artifact_scope": {
+                        "const": "protected_assessment"
+                      },
+                      "partition": {
+                        "enum": [
+                          "development",
+                          "final",
+                          "quarantine"
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "audited",
+              "frozen"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "audit_status": {
+            "const": "passed"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "frozen"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "records": {
+            "items": {
+              "properties": {
+                "partition": {
+                  "enum": [
+                    "train",
+                    "development",
+                    "final"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
 }

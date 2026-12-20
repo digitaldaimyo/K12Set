@@ -4,7 +4,7 @@ from collections import Counter
 from copy import deepcopy
 import re
 import unicodedata
-from jsonschema import Draft202012Validator
+from jsonschema import Draft202012Validator, ValidationError
 from build_production_plan import ROOT, OUTPUT, read, build, digest, object_digest
 
 FIXTURE = "curriculum/fixtures/production/fixture.json"
@@ -128,7 +128,7 @@ def main():
         for name,mutate in tests:
             copy=deepcopy(f); mutate(copy)
             try:validate_fixture(copy,plan)
-            except (ValueError,KeyError) as exc:print("PASS: rejected",name,"—",exc)
+            except (ValueError,KeyError,ValidationError) as exc:print("PASS: rejected",name,"—",exc)
             else:raise AssertionError("accepted invalid fixture: "+name)
         for name, mutate in [
             ("missing slot",lambda x:x["slots"].pop()),

@@ -124,5 +124,30 @@
         "audited_frozen"
       ]
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "planning_fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "fixture_only"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "status": {
+            "const": "audited_frozen"
+          }
+        }
+      }
+    }
+  ]
 }

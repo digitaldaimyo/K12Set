@@ -130,5 +130,23 @@
       "type": "string",
       "minLength": 1
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "planning_fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "stage": {
+            "const": "engineering"
+          }
+        }
+      }
+    }
+  ]
 }

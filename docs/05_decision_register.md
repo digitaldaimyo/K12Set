@@ -109,7 +109,9 @@ Statuses:
 - Run matched A–F, diagnose realized order differences and preregister later recency/length/sham/local edge controls; causal mechanisms not inferred from F superiority alone.
 
 ### P7: Handoff
-- Permanent project name, repo destination, license/release choices, final documentation review and authorization.
+- K12Set repository selected. 0.9.0 is a consolidated review candidate, not owner-approved implementation. See docs/35–38 and handoff machine registries.
+- Proposed governance: separate design and operational gates; require specific approval/evidence, independent review and protected access, not status labels alone. Fixture/status schema guards are implemented mechanical checks; actual provenance and authorization remain pending.
+- Outstanding owner decisions: intended uses/release rights, reviewers and protected stores, sample/production/compute budgets, final experiment preregistration. No automatic authorization.
 
 ## Revision history
 
@@ -123,5 +125,7 @@ Statuses:
 | 0.6.0 | Added production architecture, deterministic 1,243-slot plan, generation/world/document/QA contracts, quality gates and difficulty calibration, isolated formal fixture, linter and 14 negative tests. No production material or human review completed. |
 | 0.7.0 | Added assessment design, all-competency public reservations, private item/key/manifest/event schemas, split and protected contamination protocol, scoring and measurement plan, isolated fixture and 21 negative tests. No actual assessment data or model results. |
 | 0.8.0 | Added candidate training config, six exact fixed schedules, earlier-update readiness, run/inventory/prereg schemas, paired analysis and resource gates, synthetic scheduling simulator and 19 negative tests. No real corpus, model training, actual benchmark, or measured throughput. |
+
+| 0.9.0 | Consolidated authority map, critical audit, 16-issue registry, 14 work packages, operational gate/decision register and scope/status schema hardening. Added aggregate offline audit. No production approval. |
 
 Future revisions should record resolved issues, alternatives considered, evidence, modified requirements, migration implications, and status. Do not silently convert PROPOSED into ALIGNED or approved.

@@ -170,5 +170,50 @@
     "rubric",
     "decision",
     "reviewed_at"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_scope": {
+            "const": "planning_fixture"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "review_kind": {
+            "const": "fixture_only"
+          },
+          "decision": {
+            "enum": [
+              "fixture_pass",
+              "rejected",
+              "quarantined",
+              "pending"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "review_kind": {
+            "enum": [
+              "automated",
+              "independent_semantic",
+              "adjudication"
+            ]
+          },
+          "decision": {
+            "enum": [
+              "eligible_candidate",
+              "rejected",
+              "quarantined",
+              "pending"
+            ]
+          }
+        }
+      }
+    }
   ]
 }

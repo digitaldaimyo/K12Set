@@ -1,7 +1,7 @@
 # K12Set — K–12 Curriculum Learning Research
 
-**Specification revision:** 0.8.0 (planning draft)  
-**Status:** Design in progress; corpus production and model training are not authorized by this revision.  
+**Specification revision:** 0.9.0 (consolidated design review candidate)  
+**Status:** P0–P6 planning drafted; P7 consolidated and ready for owner review. No operational gate approved.  
 **Project repository:** [digitaldaimyo/K12Set](https://github.com/digitaldaimyo/K12Set). Working project name: K12Set.
 
 ## Purpose
@@ -9,6 +9,12 @@
 Design a reproducible K–12-inspired educational environment for training language models from scratch and investigating whether prerequisite-aware, cumulative knowledge construction changes learning efficiency, retention, transfer, compositional reasoning, and internal representations.
 
 This is not a replacement for human education, a claim that model learning mirrors human development, or a quest to maximize performance by curriculum manipulation alone.
+
+## Start here — consolidated handoff
+
+[Master specification](docs/35_consolidated_specification.md) · [Critical audit](docs/36_critical_audit_and_risk_register.md) · [Implementation work packages](docs/37_implementation_work_packages.md) · [Owner decisions and gates](docs/38_owner_decisions_and_release_gates.md). These govern the transition to implementation; the earlier detailed documents remain necessary references. [Issue registry](curriculum/handoff/audit_registry.json) and [task/gate registry](curriculum/handoff/implementation_plan.json) are review candidates, not authorizations.
+
+Offline aggregate audit: `python scripts/validate_consolidated_spec.py --self-test --rebuild`. This performs only public design checks, not production validation.
 
 ## Read in order
 

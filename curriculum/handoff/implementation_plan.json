@@ -1,0 +1,255 @@
+{
+  "version": "0.9.0-draft",
+  "status": "review_ready_not_approved",
+  "authorization_scope": "specification_only",
+  "approved_spend_usd": 0,
+  "approved_gpu_hours": 0,
+  "gates": [
+    {
+      "id": "G0",
+      "status": "not_approved",
+      "approval_ref": null
+    },
+    {
+      "id": "G1",
+      "status": "not_approved",
+      "approval_ref": null
+    },
+    {
+      "id": "G2",
+      "status": "not_approved",
+      "approval_ref": null
+    },
+    {
+      "id": "G3",
+      "status": "not_approved",
+      "approval_ref": null
+    },
+    {
+      "id": "G4",
+      "status": "not_approved",
+      "approval_ref": null
+    },
+    {
+      "id": "G5",
+      "status": "not_approved",
+      "approval_ref": null
+    },
+    {
+      "id": "G6",
+      "status": "not_approved",
+      "approval_ref": null
+    }
+  ],
+  "tasks": [
+    {
+      "id": "I00",
+      "name": "offline_engineering",
+      "depends_on": [],
+      "authorization_gate": "G0",
+      "issue_ids": [
+        "A14"
+      ],
+      "status": "not_started",
+      "acceptance": "Package/lock/CLI contracts and deterministic plan tests; offline only."
+    },
+    {
+      "id": "I01",
+      "name": "educational_validation",
+      "depends_on": [
+        "I00"
+      ],
+      "authorization_gate": "G0",
+      "issue_ids": [
+        "A02",
+        "A16"
+      ],
+      "status": "not_started",
+      "acceptance": "Independent competency/edge review and versioned dispositions."
+    },
+    {
+      "id": "I02",
+      "name": "rights_feasibility",
+      "depends_on": [
+        "I00"
+      ],
+      "authorization_gate": "G1",
+      "issue_ids": [
+        "A03",
+        "A04"
+      ],
+      "status": "not_started",
+      "acceptance": "Authorized 12-unit metadata preflight, item permissions and gaps."
+    },
+    {
+      "id": "I03",
+      "name": "protected_infrastructure",
+      "depends_on": [
+        "I00"
+      ],
+      "authorization_gate": "G0",
+      "issue_ids": [
+        "A05",
+        "A15"
+      ],
+      "status": "not_started",
+      "acceptance": "Protected store ACL, manifest/deny tests with canaries."
+    },
+    {
+      "id": "I04",
+      "name": "fixture_end_to_end",
+      "depends_on": [
+        "I00",
+        "I03"
+      ],
+      "authorization_gate": "G0",
+      "issue_ids": [
+        "A06",
+        "A07",
+        "A14"
+      ],
+      "status": "not_started",
+      "acceptance": "Isolated CPU fixture through adapters, schedules, optimizer and independent logs."
+    },
+    {
+      "id": "I05",
+      "name": "calibration",
+      "depends_on": [
+        "I01",
+        "I02",
+        "I03",
+        "I04"
+      ],
+      "authorization_gate": "G2",
+      "issue_ids": [
+        "A09"
+      ],
+      "status": "not_started",
+      "acceptance": "Independent author/reviewer/scorer calibration; cost and disagreement."
+    },
+    {
+      "id": "I06",
+      "name": "production_preflight",
+      "depends_on": [
+        "I05"
+      ],
+      "authorization_gate": "G2",
+      "issue_ids": [
+        "A03",
+        "A07",
+        "A12"
+      ],
+      "status": "not_started",
+      "acceptance": "Small approved real slice; measured source yield, quality and cost."
+    },
+    {
+      "id": "I07",
+      "name": "corpus_production",
+      "depends_on": [
+        "I06"
+      ],
+      "authorization_gate": "G3",
+      "issue_ids": [
+        "A02",
+        "A03",
+        "A04",
+        "A09",
+        "A12"
+      ],
+      "status": "not_started",
+      "acceptance": "Complete reviewed corpus and immutable selection, subject to revised approved plan."
+    },
+    {
+      "id": "I08",
+      "name": "protected_assessment",
+      "depends_on": [
+        "I06",
+        "I07"
+      ],
+      "authorization_gate": "G3",
+      "issue_ids": [
+        "A08",
+        "A09",
+        "A15"
+      ],
+      "status": "not_started",
+      "acceptance": "Verified real independent families and frozen protected split, sealed evaluator."
+    },
+    {
+      "id": "I09",
+      "name": "real_inventory_dry_run",
+      "depends_on": [
+        "I07",
+        "I08"
+      ],
+      "authorization_gate": "G4",
+      "issue_ids": [
+        "A05",
+        "A06",
+        "A07",
+        "A14"
+      ],
+      "status": "not_started",
+      "acceptance": "Exact train-only inventory and six schedule audits; real smoke with approval."
+    },
+    {
+      "id": "I10",
+      "name": "capacity_and_development",
+      "depends_on": [
+        "I09"
+      ],
+      "authorization_gate": "G4",
+      "issue_ids": [
+        "A10",
+        "A11",
+        "A12",
+        "A13"
+      ],
+      "status": "not_started",
+      "acceptance": "Measure capacity and dev pilot; no final access."
+    },
+    {
+      "id": "I11",
+      "name": "confirmatory_preregistration",
+      "depends_on": [
+        "I10"
+      ],
+      "authorization_gate": "G4",
+      "issue_ids": [
+        "A10",
+        "A13"
+      ],
+      "status": "not_started",
+      "acceptance": "Freeze endpoint/config/seed list/analysis and cost; seek G5."
+    },
+    {
+      "id": "I12",
+      "name": "confirmation",
+      "depends_on": [
+        "I11"
+      ],
+      "authorization_gate": "G5",
+      "issue_ids": [
+        "A10",
+        "A13"
+      ],
+      "status": "not_started",
+      "acceptance": "Fresh paired runs and sealed final analysis; disclose failures."
+    },
+    {
+      "id": "I13",
+      "name": "mechanistic_and_release_review",
+      "depends_on": [
+        "I12"
+      ],
+      "authorization_gate": "G5",
+      "issue_ids": [
+        "A04",
+        "A10",
+        "A16"
+      ],
+      "status": "not_started",
+      "acceptance": "Prepare rights/security and mechanistic follow-up review; G6 explicit approval before release or any extra runs."
+    }
+  ]
+}
