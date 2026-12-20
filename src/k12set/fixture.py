@@ -27,6 +27,7 @@ class Store:
             (self.root / channel).mkdir(mode=0o700)
 
     def put(self, channel: str, name: str, revision: int, value: dict) -> Ref:
+        """Only inputs can be inserted directly."""
         require(channel in ("truth", "candidate", "withheld"), "reserved channel")
         return self._write(channel, name, revision, value)
 
@@ -45,6 +46,7 @@ class Store:
         return ref
 
     def read(self, role: str, ref: Ref) -> dict:
+        """Check the role, latest reference and object digest."""
         require(READ.get(role) == ref.channel and self.index.get((ref.channel, ref.name)) == ref,
                 "denied fixture reference")
         path = self.root / ref.channel / ref.sha
@@ -55,28 +57,31 @@ class Store:
         return obj[-1]
 
     def project(self, truth: Ref) -> Ref:
-        n = self.read("projector", truth)["n"]
-        require(type(n) is int and 0 <= n < 8, "invalid operand")
-        return self._write("projection", truth.name, truth.revision, {"n": n})
+        """Reveal only the bounded operand."""
+        operand = self.read("projector", truth)["n"]
+        require(type(operand) is int and 0 <= operand < 8, "invalid operand")
+        return self._write("projection", truth.name, truth.revision, {"n": operand})
 
     def review(self, candidate: Ref, projection: Ref) -> Ref:
+        """Bind the arithmetic check to the candidate and projection."""
         require((candidate.name, candidate.revision) == (projection.name, projection.revision),
                 "review lineage")
-        n = self.read("author", projection)["n"]
+        operand = self.read("author", projection)["n"]
         obj = self.read("reviewer", candidate)
-        require(obj == {"text": f"{n}+1={len([*range(n), n])}", "source": asdict(projection)},
+        require(obj == {"text": f"{operand}+1={len([*range(operand), operand])}", "source": asdict(projection)},
                 "oracle rejected")
         return self._write("accepted", candidate.name, candidate.revision,
                         {"text": obj["text"], "reviewed": asdict(candidate)})
 
     def tokens(self, ref: Ref, manifest: frozenset[Ref]) -> list[int]:
+        """Encode only manifest members with current review lineage."""
         require(ref in manifest, "outside manifest")
         obj = self.read("loader", ref)
         reviewed = Ref(**obj["reviewed"])
         require(reviewed == self.index.get(("candidate", ref.name))
                 and self.index["projection", ref.name].revision == ref.revision
                 and self.index["truth", ref.name].revision == ref.revision, "stale QA")
-        return [3 + b for b in obj["text"].encode("utf8")]
+        return [3 + byte for byte in obj["text"].encode("utf8")]
 
 
 def partition(rows: list[tuple[str, str, set[str]]]) -> None:
@@ -92,4 +97,5 @@ def partition(rows: list[tuple[str, str, set[str]]]) -> None:
 
 
 def score_integer(response: str, expected: int) -> bool:
+    """Accept at most three ASCII digits."""
     return bool(re.fullmatch(r"[0-9]{1,3}", response)) and int(response) == expected

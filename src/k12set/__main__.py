@@ -10,13 +10,14 @@ from .ledger import FixtureTrust, Ledger
 
 
 def run(command: str, path: str | None = None) -> dict:
+    """Keep execution in memory and inspect saved ledgers read-only."""
     if path and command != "status":
         raise ValueError("only status accepts a fixture database")
     if command == "plan":
         nodes = plan()
         return dict(scope="planning_only", slots=len(nodes)//3, nodes=len(nodes),
-                    blocked_slots=sum(bool(n.blocker) for n in nodes[2::3]),
-                    graph=digest([asdict(n) for n in nodes]))
+                    blocked_slots=sum(bool(node.blocker) for node in nodes[2::3]),
+                    graph=digest([asdict(node) for node in nodes]))
     if command == "smoke":
         from .smoke import smoke
         return smoke()
@@ -56,6 +57,7 @@ def run(command: str, path: str | None = None) -> dict:
 
 
 def main() -> None:
+    """Dispatch one offline command and print aggregate JSON."""
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["validate", "plan", "status", "dry-run", "smoke"])
     parser.add_argument("--db")

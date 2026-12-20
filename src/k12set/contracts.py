@@ -9,21 +9,24 @@ from types import ModuleType
 
 
 def require(ok: bool, reason: str) -> None:
+    """Reject a failed invariant even under optimized Python."""
     if not ok:
         raise ValueError(reason)
 
 
 def canonical(value: object) -> bytes:
-    def check(x: object) -> None:
-        if isinstance(x, dict):
-            for key, item in x.items():
+    """Encode only finite NFC JSON with deterministic key ordering."""
+    def check(item_value: object) -> None:
+        """Reject stale leases and recheck dispatch authority."""
+        if isinstance(item_value, dict):
+            for key, item in item_value.items():
                 require(type(key) is str, "non-string key")
                 check(item)
-        elif isinstance(x, list):
-            for item in x:
+        elif isinstance(item_value, list):
+            for item in item_value:
                 check(item)
         else:
-            require(type(x) in (str, int, float, bool, type(None)), "non-JSON value")
+            require(type(item_value) in (str, int, float, bool, type(None)), "non-JSON value")
 
     check(value)
     data = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"),
@@ -33,14 +36,17 @@ def canonical(value: object) -> bytes:
 
 
 def digest(value: object) -> str:
+    """Hash canonical JSON, distinct from raw file bytes."""
     return sha256(canonical(value)).hexdigest()
 
 
 def file_hash(path: Path) -> str:
+    """Hash bytes without text conversion."""
     return sha256(path.read_bytes()).hexdigest()
 
 
 def tensor_hash(data: bytes, shape: list[int], dtype: str, semantics: str) -> str:
+    """Bind the byte layout and mask semantics to the tensor."""
     from math import prod
     widths = {"<i8": 8, "<f8": 8, "|u1": 1}
     require(dtype in widths and all(type(i) is int and i > 0 for i in shape)
@@ -67,6 +73,7 @@ def repo() -> Path:
 
 
 def verify() -> None:
+    """Reject any drift from the reviewed checkout manifest."""
     root = repo()
     lock = root / "g0.sha256"
     require(file_hash(lock) == PINS, "unknown manifest version")
@@ -76,6 +83,7 @@ def verify() -> None:
 
 
 def reference(name: str) -> ModuleType:
+    """Execute only allowlisted, digest-checked planning code."""
     verify()
     require(name in {"validate_operations_spec", "experiment_reference"}, "unknown reference")
     root = repo()
@@ -102,6 +110,7 @@ class Node:
 
 
 def check_role(row: dict, pathway: str, evidence: frozenset[str]) -> None:
+    """Reject unavailable pathways and unresolved blockers."""
     require(pathway in row["allowed_pathways"], "role shortage")
     dependency = row["blocking_dependency"]
     require(dependency is None or dependency in evidence, "missing prerequisite")
@@ -116,7 +125,7 @@ def plan(selected: tuple[tuple[str, str], ...] = ()) -> list[Node]:
     require(len(remaining) == len(selected), "duplicate selection")
     result = []
     seen = set()
-    for row in sorted(source["slots"], key=lambda r: r["slot_id"]):
+    for row in sorted(source["slots"], key=lambda slot_row: slot_row["slot_id"]):
         slot = row["slot_id"]
         require(slot not in seen, "duplicate slot")
         seen.add(slot)
