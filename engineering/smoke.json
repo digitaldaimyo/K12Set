@@ -1,0 +1,43 @@
+{
+    "arms": {
+        "A": {
+            "active": 768,
+            "trace": "43efde8f23dfe56f723e1c1678365c8b4f8e3ffbe8b4b4bee8c1d24308afcbb9",
+            "updates": 64,
+            "violations": 1
+        },
+        "B": {
+            "active": 768,
+            "trace": "22ee2cbd5bdb9ba4aa494aea410e2130a3beeed93bf89875ba8b40f2a3792d38",
+            "updates": 64,
+            "violations": 1
+        },
+        "C": {
+            "active": 768,
+            "trace": "c113e6779f8a8d3340d33d735a80a5ed13d96ac33074f81f31a2ca15d12a8ba7",
+            "updates": 64,
+            "violations": 1
+        },
+        "D": {
+            "active": 768,
+            "trace": "196815e6fd12b51ca9be40367370ab10ba927871679bd47f0814896a9201a450",
+            "updates": 64,
+            "violations": 80
+        },
+        "E": {
+            "active": 768,
+            "trace": "053ea228ab41b5e5fdac85a855ae0264a01d25b17b48635dce17b41b39cd8a5f",
+            "updates": 64,
+            "violations": 16
+        },
+        "F": {
+            "active": 768,
+            "trace": "4c7639a37be6d87f71b9fa3f52a6c01cee9f1d79e49e6cff4367939f18f1a654",
+            "updates": 64,
+            "violations": 0
+        }
+    },
+    "inventory": "6778223182bd921acd6557b79865e1ffcbda6d138584ba92376d48520a78ada2",
+    "optimizer": "numpy-bigram-sgd",
+    "scope": "fixture_only"
+}

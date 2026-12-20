@@ -84,3 +84,9 @@ P1 contains the ontology and dependency semantics. P2 includes broad scope, long
 A future agent should be able to regenerate a versioned corpus, reproduce its curriculum schedules, audit provenance and prerequisite coverage, execute matched training experiments, and interpret results without relying on undocumented decisions or this chat.
 
 No training corpus, production implementation, actual assessment items or empirical result is included; isolated fixtures are not material for learning or evaluation. The small planning linter checks existing design records only.
+
+### Offline engineering follow-up
+
+See the [G0 runbook and evidence](engineering/G0.md) for the checkout-based CLI,
+fixture ledger, CPU smoke and pending independent review. The planning status
+above describes the 0.10.0 baseline. No live adapter or later gate is enabled.

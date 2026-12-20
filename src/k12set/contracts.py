@@ -1,0 +1,114 @@
+"""G0 checkout-relative, immutable P7 references."""
+import json
+import unicodedata
+from dataclasses import dataclass
+from hashlib import sha256
+from importlib.util import module_from_spec, spec_from_file_location
+from pathlib import Path
+from types import ModuleType
+
+
+def require(ok: bool, reason: str) -> None:
+    if not ok:
+        raise ValueError(reason)
+
+
+def canonical(value: object) -> bytes:
+    def check(x: object) -> None:
+        if isinstance(x, dict):
+            for key, item in x.items():
+                require(type(key) is str, "non-string key")
+                check(item)
+        elif isinstance(x, list):
+            for item in x:
+                check(item)
+        else:
+            require(type(x) in (str, int, float, bool, type(None)), "non-JSON value")
+
+    check(value)
+    data = json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"),
+                      allow_nan=False)
+    require(unicodedata.is_normalized("NFC", data), "expected NFC")
+    return data.encode()
+
+
+def digest(value: object) -> str:
+    return sha256(canonical(value)).hexdigest()
+
+
+def file_hash(path: Path) -> str:
+    return sha256(path.read_bytes()).hexdigest()
+
+
+def tensor_hash(data: bytes, shape: list[int], dtype: str, semantics: str) -> str:
+    from math import prod
+    widths = {"<i8": 8, "<f8": 8, "|u1": 1}
+    require(dtype in widths and all(type(i) is int and i > 0 for i in shape)
+            and len(data) == prod(shape) * widths[dtype] and bool(semantics), "tensor layout")
+    return digest([dtype, shape, "C", semantics, sha256(data).hexdigest()])
+
+
+PINS = "b6208c5b67d6aee29c21cf65814c6081e6005ceba39c5c717ac1058bab253c45"
+SLOTS = "curriculum/production/production_slot_plan.json"
+VECTOR = "curriculum/fixtures/operations/fixture.json"
+
+
+def verify() -> None:
+    lock = Path("g0.sha256")
+    require(file_hash(lock) == PINS, "unknown manifest version")
+    for line in lock.read_text().splitlines():
+        expected, name = line.split("  ")
+        require(file_hash(Path(name)) == expected, "stale baseline: " + name)
+
+
+def reference(name: str) -> ModuleType:
+    verify()
+    require(name in {"validate_operations_spec", "experiment_reference"}, "unknown reference")
+    spec = spec_from_file_location(name, Path("scripts", name + ".py"))
+    if not spec or not spec.loader:
+        raise ValueError("missing reference")
+    module = module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@dataclass(frozen=True)
+class Node:
+    slot: str
+    operation: str
+    parent: str
+    key: str
+    blocker: str | None
+
+
+def check_role(row: dict, pathway: str, evidence: frozenset[str]) -> None:
+    require(pathway in row["allowed_pathways"], "role shortage")
+    dependency = row["blocking_dependency"]
+    require(dependency is None or dependency in evidence, "missing prerequisite")
+
+
+def plan(selected: tuple[tuple[str, str], ...] = ()) -> list[Node]:
+    """Planning keys only. A simulated selection must reference the exact terminal node."""
+    verify()
+    source = json.loads(Path(SLOTS).read_bytes())
+    root = digest([PINS, digest(source)])
+    remaining = dict(selected)
+    require(len(remaining) == len(selected), "duplicate selection")
+    result = []
+    seen = set()
+    for row in sorted(source["slots"], key=lambda r: r["slot_id"]):
+        slot = row["slot_id"]
+        require(slot not in seen, "duplicate slot")
+        seen.add(slot)
+        parent = root
+        chain = []
+        for operation in ("check_requirement", "check_role", "check_selection"):
+            key = digest([parent, row, operation])
+            chain.append(Node(slot, operation, parent, key, row["blocking_dependency"]))
+            parent = key
+        if slot in remaining:
+            require(remaining.pop(slot) == parent, "stale selection")
+        else:
+            result.extend(chain)
+    require(not remaining and len(seen) == 1243, "unknown or missing slot")
+    return result

@@ -1,0 +1,10 @@
+attrs==26.1.0
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+numpy==2.3.5
+referencing==0.37.0
+rpds-py==2026.6.3
+typing_extensions==4.16.0
+packaging==26.3
+wheel==0.48.0
+setuptools==84.2.1

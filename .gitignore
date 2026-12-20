@@ -16,3 +16,8 @@ protected/
 private_assessment/
 assessment_vault/
 assessment_outputs/
+
+build/
+*.egg-info/
+*.sqlite*
+*.db*
