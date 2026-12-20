@@ -15,11 +15,14 @@ POLICY = Path("curriculum/operations/operations_policy.json")
 
 
 class Verifier(Protocol):
+    trust_root: str
     def permits(self, grant: dict, intent: dict, now: int) -> bool: ...
 
 
 class FixtureTrust:
     """Exact test vectors only. Time is seconds into the invented grant window."""
+    trust_root = "planning_fixture"
+
     def __init__(self, manifest: bytes | None = None) -> None:
         verify()
         vector = unpack(manifest) if manifest is not None else json.loads(Path(VECTOR).read_bytes())
@@ -59,7 +62,7 @@ class Ledger:
         self.grant = vector["approval"]
         self.intents = {j["job_id"]: j for j in vector["jobs"]}
         self.trust = trust
-        self.guard = FixtureTrust(manifest)
+        self.batch = frozenset(vector["proposal"].get("batch", self.intents))
         require(type(cap) is int and 0 <= cap <= 1800, "campaign limit")
         self.db = sqlite3.connect(path, isolation_level=None)
         self.db.row_factory = sqlite3.Row
@@ -150,9 +153,11 @@ class Ledger:
         verify()
         self.row(key)
         require(key not in self.blocked, "blocked prerequisite")
-        for verifier in (self.guard, self.trust):
-            require(self.campaign()["mode"] == "active" and verifier is not None
-                    and verifier.permits(self.grant, self.intents[key], now), "dispatch denied")
+        require(self.campaign()["mode"] == "active" and key in self.batch
+                and self.grant["artifact_scope"] == "planning_fixture"
+                and self.trust is not None
+                and getattr(self.trust, "trust_root", None) == self.grant["artifact_scope"]
+                and self.trust.permits(self.grant, self.intents[key], now), "dispatch denied")
         self.expected(key)
 
     def claim(self, key: str, now: int) -> Lease:

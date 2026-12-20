@@ -40,3 +40,32 @@ class Compilation(unittest.TestCase):
             ledger.finish(lease, tick+1, ledger.expected(key), 1)
         self.assertEqual(ledger.report()["states"], {"succeeded":30, "blocked":468, "pending":3231})
         self.assertEqual(ledger.db.execute("SELECT count(*) FROM attempts").fetchone()[0], 30)
+
+
+class Approval(unittest.TestCase):
+    def test_pairing(self):
+        class Stub:
+            trust_root = "live_operation"
+
+            def permits(self, grant, intent, now):
+                return True
+
+        ledger = Ledger(":memory:")
+        self.addCleanup(ledger.db.close)
+        first = next(iter(ledger.intents))
+        for verifier in (None, Stub()):
+            ledger.trust = verifier
+            self.assertRaisesRegex(ValueError, "dispatch denied", ledger.claim, first, 0)
+        ledger.trust.trust_root = "planning_fixture"
+        ledger.claim(first, 0)
+
+    def test_scope(self):
+        trust = FixtureTrust()
+        ledger = Ledger(":memory:", trust)
+        self.addCleanup(ledger.db.close)
+        job = next(iter(ledger.intents.values()))
+        for channel in ("development", "final", "training", "control", "release"):
+            self.assertFalse(trust.permits(ledger.grant, dict(job, channel=channel), 0))
+        for change in (dict(artifact_scope="live_operation"), dict(job_id="0"*64),
+                       dict(input_manifest_sha256="0"*64)):
+            self.assertFalse(trust.permits(ledger.grant, dict(job, **change), 0))
