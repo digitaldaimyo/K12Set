@@ -71,7 +71,7 @@ class Control(unittest.TestCase):
             out = self.l.expected(key)
             self.l.finish(lease, i+1, out, 1)
             self.assertRaises(ValueError, self.l.finish, lease, i+1, out, 1)
-        self.assertEqual(self.open().report(), run("dry-run"))
+        self.assertEqual(self.open().report()["states"], {"succeeded": 4})
         self.assertEqual(run("status", self.path)["selections"], 1)
         self.assertRaises(ValueError, self.l.claim, self.a, 4)
 

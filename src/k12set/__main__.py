@@ -4,6 +4,7 @@ import sqlite3
 from dataclasses import asdict
 from pathlib import Path
 
+from .compiler import COMPILED, compile_manifest, unpack
 from .contracts import PINS, digest, plan
 from .ledger import FixtureTrust, Ledger
 
@@ -21,7 +22,9 @@ def run(command: str, path: str | None = None) -> dict:
         return smoke()
     if path and not Path(path).is_file():
         raise ValueError("missing fixture database")
-    ledger = Ledger(":memory:", FixtureTrust())
+    manifest = compile_manifest() if command == "dry-run" else None
+    ledger = Ledger(":memory:", FixtureTrust(manifest), cap=60 if manifest else 10,
+                    manifest=manifest)
     try:
         if command == "validate":
             return dict(verified=PINS, intents=len(ledger.intents))
@@ -31,15 +34,22 @@ def run(command: str, path: str | None = None) -> dict:
                 source.backup(ledger.db)
             finally:
                 source.close()
-            if ledger.campaign()["pins"] != PINS:
+            pin = ledger.campaign()["pins"]
+            if pin == COMPILED:
+                vector = unpack(compile_manifest())
+                ledger.intents = {job["job_id"]: job for job in vector["jobs"]}
+            elif pin != PINS:
                 raise ValueError("unknown campaign")
+            if ledger.db.execute("SELECT count(*) FROM jobs").fetchone()[0] != len(ledger.intents):
+                raise ValueError("unexpected jobs")
             for key in ledger.intents:
                 ledger.row(key)
-        if command == "dry-run":
-            for now, key in enumerate(ledger.intents):
+        if manifest:
+            for now, key in enumerate(unpack(manifest)["proposal"]["batch"]):
                 lease = ledger.claim(key, now)
                 ledger.start(lease, now)
                 ledger.finish(lease, now+1, ledger.expected(key), 1)
+            return dict(ledger.report(), manifest=COMPILED)
         return ledger.report()
     finally:
         ledger.db.close()

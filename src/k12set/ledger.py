@@ -8,6 +8,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Iterator, Protocol
 
+from .compiler import COMPILED, unpack
 from .contracts import PINS, VECTOR, canonical, digest, reference, require, verify
 
 POLICY = Path("curriculum/operations/operations_policy.json")
@@ -19,11 +20,13 @@ class Verifier(Protocol):
 
 class FixtureTrust:
     """Exact test vectors only. Time is seconds into the invented grant window."""
-    def __init__(self) -> None:
+    def __init__(self, manifest: bytes | None = None) -> None:
         verify()
-        vector = json.loads(Path(VECTOR).read_bytes())
+        vector = unpack(manifest) if manifest is not None else json.loads(Path(VECTOR).read_bytes())
         self.receipt = digest(vector["approval"])
-        self.scope = frozenset(map(digest, vector["jobs"]))
+        batch = vector["proposal"].get("batch")
+        self.scope = frozenset(digest(job) for job in vector["jobs"]
+                               if batch is None or job["job_id"] in batch)
 
     def permits(self, grant: dict, intent: dict, now: int) -> bool:
         start, end = (datetime.fromisoformat(grant[k]) for k in ("not_before", "expires_at"))
@@ -43,16 +46,20 @@ def fake_provider(intent: dict, parents: list[str]) -> str:
 
 
 class Ledger:
-    def __init__(self, path: str, trust: Verifier | None = None, cap: int = 10):
+    def __init__(self, path: str, trust: Verifier | None = None, cap: int = 10,
+                 *, manifest: bytes | None = None):
         validator = reference("validate_operations_spec")
-        vector = json.loads(Path(VECTOR).read_bytes())
+        vector = unpack(manifest) if manifest is not None else json.loads(Path(VECTOR).read_bytes())
         policy = json.loads(POLICY.read_bytes())
-        validator.validate_fixture(vector, policy)
+        if manifest is None:
+            validator.validate_fixture(vector, policy)
+        self.pin = PINS if manifest is None else COMPILED
+        self.blocked = frozenset(vector.get("blocked", ()))
         self.transitions = policy["state_transitions"]
         self.grant = vector["approval"]
         self.intents = {j["job_id"]: j for j in vector["jobs"]}
         self.trust = trust
-        self.guard = FixtureTrust()
+        self.guard = FixtureTrust(manifest)
         require(type(cap) is int and 0 <= cap <= 1800, "campaign limit")
         self.db = sqlite3.connect(path, isolation_level=None)
         self.db.row_factory = sqlite3.Row
@@ -69,13 +76,14 @@ class Ledger:
         CREATE TABLE IF NOT EXISTS selections(slot TEXT PRIMARY KEY, job TEXT, output TEXT);
         """)
         with self.transaction():
-            self.db.execute("INSERT OR IGNORE INTO campaign VALUES(1,?,?,'active',0)", (PINS, cap))
+            self.db.execute("INSERT OR IGNORE INTO campaign VALUES(1,?,?,'active',0)", (self.pin, cap))
             c = self.campaign()
-            require((c["pins"], c["cap"]) == (PINS, cap), "campaign mismatch")
+            require((c["pins"], c["cap"]) == (self.pin, cap), "campaign mismatch")
             for key, intent in self.intents.items():
                 self.db.execute("INSERT OR IGNORE INTO jobs(id,intent,state) VALUES(?,?,'pending')",
                                 (key, canonical(intent)))
-                self.row(key)
+                if self.row(key)["state"] == "pending" and key in self.blocked:
+                    self.move(key, "blocked")
 
     @contextmanager
     def transaction(self, now: int | None = None) -> Iterator[None]:
@@ -141,6 +149,7 @@ class Ledger:
     def authorize(self, key: str, now: int) -> None:
         verify()
         self.row(key)
+        require(key not in self.blocked, "blocked prerequisite")
         for verifier in (self.guard, self.trust):
             require(self.campaign()["mode"] == "active" and verifier is not None
                     and verifier.permits(self.grant, self.intents[key], now), "dispatch denied")
