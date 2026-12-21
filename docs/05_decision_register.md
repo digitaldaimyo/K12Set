@@ -136,3 +136,10 @@ Statuses:
 | 0.10.0 | P8 operational architecture, approval/quota/quality scaling design, 24-operation catalog, two schemas, invented fixture and adversarial contract tests, owner-submitted Codex kickoff. No actual dispatcher, authenticated live grant or production authorized. |
 
 Future revisions should record resolved issues, alternatives considered, evidence, modified requirements, migration implications, and status. Do not silently convert PROPOSED into ALIGNED or approved.
+
+### G0 engineering record against 0.10.0
+
+The submitted owner instruction covers I00 and conditional fixture-only I03/I04.
+The [engineering record](../engineering/G0.md) documents reversible local choices,
+checks and deferred issues. No change to scientific decisions, operational gate
+records or approval status. I01 review and the G1 proposal remain pending.

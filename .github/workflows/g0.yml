@@ -1,0 +1,32 @@
+name: G0 offline checks
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.14"
+      - name: Install locked Linux wheels
+        run: python -m pip install --disable-pip-version-check --require-hashes --only-binary=:all: --ignore-installed -r requirements.lock
+      - name: Offline validators and tests
+        env:
+          PYTHONPATH: src
+          PIP_NO_INDEX: "1"
+        run: |
+          python scripts/validate_pilot_plan.py --self-test
+          python scripts/validate_acquisition_plan.py --self-test
+          python scripts/validate_production_plan.py --self-test
+          python scripts/validate_consolidated_spec.py --self-test --rebuild
+          python scripts/validate_operations_spec.py --self-test
+          python -m unittest discover -s tests
